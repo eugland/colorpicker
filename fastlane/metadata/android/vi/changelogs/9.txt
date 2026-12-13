@@ -1,0 +1,7 @@
+Giao diện mới, dịu mắt hơn và thêm nhiều cách chọn màu:
+• Chia sẻ ảnh từ bất kỳ ứng dụng nào thẳng vào công cụ chọn màu
+• Xem tên màu gần với màu của bạn đến mức nào (độ khớp %)
+• Sao chép bảng màu dưới dạng CSV, bên cạnh HEX và CSS
+• Lối tắt trên màn hình chính: chọn màu trực tiếp, màu đã lưu, thanh trượt màu
+• Khớp tên màu chính xác hơn
+• Sửa lỗi cho tiếng Do Thái, tiếng Indonesia và tiếng Trung phồn thể

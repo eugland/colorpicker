@@ -1,0 +1,7 @@
+Yeni, daha sakin bir görünüm ve renk seçmenin daha fazla yolu:
+• Herhangi bir uygulamadan fotoğrafı doğrudan renk seçiciye paylaşın
+• Renk adının renginize ne kadar yakın olduğunu görün (eşleşme %)
+• Paleti HEX ve CSS'in yanında CSV olarak kopyalayın
+• Ana ekran kısayolları: canlı seçim, kayıtlı renkler, renk kaydırıcı
+• Daha iyi renk adı eşleştirme
+• İbranice, Endonezce ve Geleneksel Çince için düzeltmeler

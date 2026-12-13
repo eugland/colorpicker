@@ -1,0 +1,7 @@
+Un aspetto nuovo e più rilassante e più modi per scegliere i colori:
+• Condividi una foto da qualsiasi app direttamente nel selettore colore
+• Scopri quanto il nome del colore è vicino al tuo colore (corrispondenza in %)
+• Copia una palette come CSV, oltre a HEX e CSS
+• Scorciatoie nella schermata Home: selezione dal vivo, colori salvati, cursore colore
+• Corrispondenza dei nomi dei colori migliorata
+• Correzioni per ebraico, indonesiano e cinese tradizionale

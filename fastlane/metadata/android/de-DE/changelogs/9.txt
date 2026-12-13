@@ -1,0 +1,7 @@
+Ein neuer, ruhigerer Look und mehr Wege, Farben auszuwählen:
+• Foto aus jeder App direkt an den Farbwähler teilen
+• Sehen, wie nah der Farbname an deiner Farbe liegt (Übereinstimmung in %)
+• Palette als CSV kopieren, zusätzlich zu HEX und CSS
+• Startbildschirm-Verknüpfungen: Live-Auswahl, gespeicherte Farben, Farbregler
+• Genauere Zuordnung von Farbnamen
+• Korrekturen für Hebräisch, Indonesisch und traditionelles Chinesisch
