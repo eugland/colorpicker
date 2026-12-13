@@ -8,12 +8,16 @@ Usage (from the repo root, with a debug build installed and the demo data in pla
 Output: build/store/raw/<play folder>/1.png ... 8.png. Run compose.py after this.
 See scripts/store/README.md for the demo data that the screens need.
 """
+import io
 import os
 import re
+import statistics
 import subprocess
 import sys
 import time
 import xml.etree.ElementTree as ET
+
+from PIL import Image, ImageOps
 
 PACKAGE = "com.primortex.color"
 ACTIVITY = PACKAGE + "/.MainActivity"
@@ -93,11 +97,25 @@ def tap_label(label, wait=2.0, last=False):
     tap(node[2], node[3], wait)
 
 
+def blank():
+    """True while the screen is one flat color: the splash screen, or a camera with no picture yet."""
+    image = Image.open(io.BytesIO(adb("exec-out", "screencap", "-p", raw=True))).convert("RGB").resize((54, 96))
+    pixels = list(image.getdata())
+    # A good screen has at most 54 % of one color; a camera screen with a black picture has 78 %.
+    return max(pixels.count(color) for color in set(pixels)) > 0.7 * len(pixels)
+
+
 def start(*intent_args, wait=5.0, fresh=True):
     if fresh:
         shell("am force-stop " + PACKAGE)
     shell("am start -n %s %s" % (ACTIVITY, " ".join(intent_args)))
     time.sleep(wait)
+    # A slow start once put the splash screen into 14 store screenshots.
+    for _ in range(10):
+        if not blank():
+            return
+        time.sleep(2)
+    raise SystemExit("The app still shows a blank screen after: am start %s" % " ".join(intent_args))
 
 
 def shot(folder, number):
@@ -173,6 +191,27 @@ def capture(folder):
     shot(folder, 8)
 
 
+def odd_screenshots():
+    """Screenshots that look unlike the same screen in most other languages: a wrong or empty screen."""
+    done = [f for f in sorted(os.listdir(OUT)) if os.path.exists(os.path.join(OUT, f, "8.png"))]
+    odd = []
+    for number in range(1, 9) if len(done) > 4 else ():
+        small = {}
+        for folder in done:
+            with Image.open(os.path.join(OUT, folder, "%d.png" % number)) as image:
+                small[folder] = image.convert("L").resize((27, 48))
+        median = [statistics.median(column) for column in zip(*(i.getdata() for i in small.values()))]
+
+        def distance(image):
+            return sum(abs(a - b) for a, b in zip(image.getdata(), median)) / len(median)
+
+        # A right-to-left screen is the mirror image of the others, but its photo is not.
+        distances = {f: min(distance(i), distance(ImageOps.mirror(i))) for f, i in small.items()}
+        limit = 4 * statistics.median(distances.values()) + 6
+        odd += ["%s/%d.png" % (f, number) for f in done if distances[f] > limit]
+    return odd
+
+
 def main():
     args = sys.argv[1:]
     scene = "--scene" in args
@@ -193,6 +232,9 @@ def main():
         demo_mode(False)
         shell("cmd locale set-app-locales %s --locales ''" % PACKAGE)
         shell("am force-stop " + PACKAGE)
+    odd = odd_screenshots()
+    if odd:
+        raise SystemExit("Look at these screenshots, they differ from the other languages: " + ", ".join(odd))
 
 
 if __name__ == "__main__":

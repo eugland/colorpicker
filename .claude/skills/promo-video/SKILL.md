@@ -11,9 +11,13 @@ Google Play shows a promo video only as a YouTube link. The video file is not in
 
 1. Prepare the emulator and the debug build as for the screenshots (skill `store-screenshots`,
    steps 1 to 3). You also need `ffmpeg`.
-2. Build the video: `python scripts/store/promo_video.py`. It records a demo in English and
-   writes `build/store/promo.mp4` (1920 × 1080, about 45 seconds).
-3. Watch the file, or look at some frames, before you upload it.
+2. Build the video: `python scripts/store/promo_video.py`. It records one short demo in English
+   for each scene and writes `build/store/promo.mp4` (1920 × 1080, about 35 seconds): a title
+   card, five feature scenes with their own caption and color, and an end card. To change only
+   texts, colors or layout, build again from the last recordings:
+   `python scripts/store/promo_video.py --compose`.
+3. Watch the file, or look at some frames, before you upload it. Check each scene: the recording
+   must show the feature that the caption names, and its corners must fit the phone frame.
 4. Upload it to the user's YouTube channel in YouTube Studio (Create > Upload videos). Ask the
    user first if they did not ask for the upload. Use these settings:
    - Title: the store title plus a short benefit. Description: one or two sentences and the

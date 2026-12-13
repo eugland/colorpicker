@@ -7,7 +7,7 @@ caption and one feature graphic for each language, and one promo video.
 | --- | --- | --- |
 | `capture.py` | Drives a debug build with `adb` and takes eight raw screenshots in each language. | `build/store/raw/<play folder>/1.png` … `8.png` |
 | `compose.py` | Puts each raw screenshot in a phone frame with its caption. Makes the feature graphic. | `fastlane/metadata/android/<play folder>/images/` |
-| `promo_video.py` | Records a short demo (English) and builds a 1920 × 1080 video. | `build/store/promo.mp4` |
+| `promo_video.py` | Records a short demo (English) for each scene and builds a 1920 × 1080 video. `--compose` builds it again from the last recordings. | `build/store/promo.mp4` |
 
 `captions.json` holds the eight captions for each language. Its keys are the Play folder names.
 
@@ -41,6 +41,10 @@ python scripts/store/promo_video.py
 ```
 
 Give Play folder names to do only some languages: `python scripts/store/capture.py en-US ja-JP`.
+
+When it ends, `capture.py` compares each screenshot with the same screen in the other languages and
+stops with a list of the ones that differ (an empty or a wrong screen). Look at each of them and
+capture those languages again.
 
 `--scene` is for the emulator. It hangs `assets/poster.png` on the wall of the virtual camera
 scene and walks the camera to it, so that the live camera screens show the flower and not an
