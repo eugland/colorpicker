@@ -24,3 +24,6 @@ __pycache__/
 
 # fastlane run report
 fastlane/report.xml
+
+# Output of IconXmlRenderExportUnitTest (one file is 67 MB)
+play_store/*-xml*.png

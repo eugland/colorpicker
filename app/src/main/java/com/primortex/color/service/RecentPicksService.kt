@@ -34,7 +34,8 @@ class RecentPicksService @Inject constructor(
     }
 
     private val appContext = context.applicationContext
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    // One write at a time, in call order: two quick picks must not swap places in the history.
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO.limitedParallelism(1))
     private val dao = appDatabase.recentPicksDao()
     private val prefs = appContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
     private val timestampCounter = AtomicLong(System.currentTimeMillis())

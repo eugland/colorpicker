@@ -1,5 +1,6 @@
 package com.primortex.color.service
 
+import androidx.room.Room
 import com.primortex.color.analytics.AnalyticsClient
 import com.primortex.color.analytics.AnalyticsTracker
 import com.primortex.color.app.Palette
@@ -22,7 +23,8 @@ class RecentPicksServiceUnitTest {
         val events = mutableListOf<String>()
         val service = RecentPicksService(
             context = RuntimeEnvironment.getApplication(),
-            analyticsTracker = AnalyticsTracker(testAnalyticsClient(events))
+            analyticsTracker = AnalyticsTracker(testAnalyticsClient(events)),
+            appDatabase = newDatabase()
         )
         waitForInit()
         service.clear()
@@ -44,7 +46,8 @@ class RecentPicksServiceUnitTest {
     fun toggleSaved_addsAndRemovesSavedColor() {
         val service = RecentPicksService(
             context = RuntimeEnvironment.getApplication(),
-            analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf()))
+            analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf())),
+            appDatabase = newDatabase()
         )
         waitForInit()
         service.clearSaved()
@@ -64,7 +67,8 @@ class RecentPicksServiceUnitTest {
     fun clear_andClearSaved_emptyLists() {
         val service = RecentPicksService(
             context = RuntimeEnvironment.getApplication(),
-            analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf()))
+            analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf())),
+            appDatabase = newDatabase()
         )
         waitForInit()
 
@@ -75,6 +79,9 @@ class RecentPicksServiceUnitTest {
         assertFalse(service.history.value.isNotEmpty())
         assertFalse(service.saved.value.isNotEmpty())
     }
+
+    private fun newDatabase(): AppDatabase =
+        Room.inMemoryDatabaseBuilder(RuntimeEnvironment.getApplication(), AppDatabase::class.java).build()
 
     private fun waitForInit() {
         Thread.sleep(300)

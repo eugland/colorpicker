@@ -1,0 +1,7 @@
+Ett nytt, lugnare utseende och fler sätt att välja färger:
+• Dela ett foto från valfri app direkt till färgväljaren
+• Se hur nära färgnamnet ligger din färg (matchning i %)
+• Kopiera en palett som CSV, utöver HEX och CSS
+• Genvägar på startskärmen: livefångst, sparade färger, färgreglage
+• Bättre matchning av färgnamn
+• Rättningar för hebreiska, indonesiska och traditionell kinesiska

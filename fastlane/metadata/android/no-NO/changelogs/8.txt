@@ -1,0 +1,7 @@
+Et nytt, roligere utseende og flere måter å velge farger på:
+• Del et bilde fra hvilken som helst app rett til fargevelgeren
+• Se hvor nær fargenavnet er fargen din (treff i %)
+• Kopier en palett som CSV, i tillegg til HEX og CSS
+• Snarveier på startskjermen: direktevalg, lagrede farger, fargeglidebryter
+• Bedre treff på fargenavn
+• Rettelser for hebraisk, indonesisk og tradisjonell kinesisk

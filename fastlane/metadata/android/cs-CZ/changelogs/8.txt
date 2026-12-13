@@ -1,0 +1,7 @@
+Nový, klidnější vzhled a více způsobů, jak vybírat barvy:
+• Sdílejte fotku z libovolné aplikace přímo do výběru barev
+• Zjistěte, jak blízko je název barvy vaší barvě (shoda v %)
+• Zkopírujte paletu jako CSV, vedle HEX a CSS
+• Zkratky na ploše: živý výběr, uložené barvy, posuvník barev
+• Přesnější přiřazování názvů barev
+• Opravy pro hebrejštinu, indonéštinu a tradiční čínštinu

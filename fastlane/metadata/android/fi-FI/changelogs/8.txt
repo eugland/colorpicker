@@ -1,0 +1,7 @@
+Uusi, rauhallisempi ulkoasu ja lisää tapoja poimia värejä:
+• Jaa kuva mistä tahansa sovelluksesta suoraan värinpoimijaan
+• Näe, kuinka lähellä värin nimi on väriäsi (vastaavuus %)
+• Kopioi paletti CSV-muodossa HEXin ja CSS:n lisäksi
+• Aloitusnäytön pikakuvakkeet: livepoiminta, tallennetut värit, väriliukusäädin
+• Tarkempi värinimien vastaavuus
+• Korjauksia hepreaan, indonesiaan ja perinteiseen kiinaan
