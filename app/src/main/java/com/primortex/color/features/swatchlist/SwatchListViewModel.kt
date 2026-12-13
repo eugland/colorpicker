@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.primortex.color.app.PickedColor
 import com.primortex.color.data.enums.SwatchListType
+import com.primortex.color.service.ColorService
 import com.primortex.color.service.RecentPicksService
 import com.primortex.color.service.argbToHex
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -21,7 +22,8 @@ import kotlinx.coroutines.launch
 
 @HiltViewModel
 class SwatchListViewModel @Inject constructor(
-    private val recentPicksService: RecentPicksService
+    private val recentPicksService: RecentPicksService,
+    private val colorService: ColorService
 ) : ViewModel() {
     private val type = MutableStateFlow(SwatchListType.RECENT)
     private val query = MutableStateFlow("")
@@ -80,6 +82,7 @@ class SwatchListViewModel @Inject constructor(
         if (lowered.isBlank()) return picks
         return picks.filter {
             it.name.lowercase().contains(lowered) ||
+                colorService.englishNameFromArgb(it.argb).lowercase().contains(lowered) ||
                 argbToHex(it.argb).lowercase().contains(lowered)
         }
     }

@@ -23,6 +23,7 @@ class PaletteServiceUnitTest {
         val service = PaletteService(
             context = RuntimeEnvironment.getApplication(),
             analyticsTracker = AnalyticsTracker(testAnalyticsClient(events)),
+            colorService = ColorService(),
             appDatabase = newDatabase()
         )
         waitForInit()
@@ -50,6 +51,7 @@ class PaletteServiceUnitTest {
         val service = PaletteService(
             context = RuntimeEnvironment.getApplication(),
             analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf())),
+            colorService = ColorService(),
             appDatabase = newDatabase()
         )
         waitForInit()
@@ -79,6 +81,7 @@ class PaletteServiceUnitTest {
         val service = PaletteService(
             context = RuntimeEnvironment.getApplication(),
             analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf())),
+            colorService = ColorService(),
             appDatabase = newDatabase()
         )
         waitForInit()

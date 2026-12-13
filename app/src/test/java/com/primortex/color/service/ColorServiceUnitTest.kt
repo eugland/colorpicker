@@ -1,5 +1,6 @@
 package com.primortex.color.service
 
+import com.primortex.color.app.PickedColor
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -111,6 +112,44 @@ class ColorServiceUnitTest {
         )
 
         assertTrue(service.search("   ").isEmpty())
+    }
+
+    @Test
+    fun search_findsEnglishNames_afterNamesInTheCurrentLanguage() {
+        val service = ColorService(
+            colors = listOf(
+                ColorSeed(name = "Rot", hex = "#FF0000"),
+                ColorSeed(name = "Rostrot", hex = "#B7410E")
+            ),
+            english = listOf(
+                ColorSeed(name = "Red", hex = "#FF0000"),
+                ColorSeed(name = "Rose", hex = "#FF007F"),
+                ColorSeed(name = "Burnt Sienna", hex = "#E97451")
+            )
+        )
+
+        assertEquals(listOf("Burnt Sienna"), service.search("sienna").map { it.name })
+        // "ro" matches two German names and one English name. German names come first.
+        assertEquals(listOf("Rot", "Rostrot", "Rose"), service.search("ro").map { it.name })
+        // The English name of a color that the current language also has: one result.
+        assertEquals(listOf(0xFFFF0000.toInt()), service.search("re").map { it.argb })
+    }
+
+    @Test
+    fun localized_usesTheCurrentCatalog_andKeepsTheStoredNameWithoutCatalog() {
+        val pick = PickedColor(0xFFFF0000.toInt(), "Red")
+        val service = ColorService()
+        assertEquals("Red", service.localized(pick).name)
+        assertEquals(0, service.catalogVersion.value)
+
+        service.setColors(
+            colors = listOf(ColorSeed(name = "Rot", hex = "#FF0000")),
+            english = listOf(ColorSeed(name = "Red", hex = "#FF0000"))
+        )
+
+        assertEquals("Rot", service.localized(pick).name)
+        assertEquals("Red", service.englishNameFromArgb(pick.argb))
+        assertEquals(1, service.catalogVersion.value)
     }
 
     @Test

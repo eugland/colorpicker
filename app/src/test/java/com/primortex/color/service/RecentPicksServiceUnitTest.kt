@@ -24,6 +24,7 @@ class RecentPicksServiceUnitTest {
         val service = RecentPicksService(
             context = RuntimeEnvironment.getApplication(),
             analyticsTracker = AnalyticsTracker(testAnalyticsClient(events)),
+            colorService = ColorService(),
             appDatabase = newDatabase()
         )
         waitForInit()
@@ -47,6 +48,7 @@ class RecentPicksServiceUnitTest {
         val service = RecentPicksService(
             context = RuntimeEnvironment.getApplication(),
             analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf())),
+            colorService = ColorService(),
             appDatabase = newDatabase()
         )
         waitForInit()
@@ -68,6 +70,7 @@ class RecentPicksServiceUnitTest {
         val service = RecentPicksService(
             context = RuntimeEnvironment.getApplication(),
             analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf())),
+            colorService = ColorService(),
             appDatabase = newDatabase()
         )
         waitForInit()
@@ -78,6 +81,29 @@ class RecentPicksServiceUnitTest {
         waitUntil { service.history.value.isEmpty() && service.saved.value.isEmpty() }
         assertFalse(service.history.value.isNotEmpty())
         assertFalse(service.saved.value.isNotEmpty())
+    }
+
+    @Test
+    fun savedColorName_followsTheCatalogLanguage() {
+        val red = 0xFFFF0000.toInt()
+        val colorService = ColorService(listOf(ColorSeed(name = "Rot", hex = "#FF0000")))
+        val service = RecentPicksService(
+            context = RuntimeEnvironment.getApplication(),
+            analyticsTracker = AnalyticsTracker(testAnalyticsClient(mutableListOf())),
+            colorService = colorService,
+            appDatabase = newDatabase()
+        )
+        waitForInit()
+
+        // The name stored with the color is English. The list shows the catalog language.
+        service.addSaved(PickedColor(red, "Red"))
+        service.addPick(PickedColor(red, "Red"), source = "unit")
+        waitUntil { service.saved.value == listOf(PickedColor(red, "Rot")) }
+        waitUntil { service.history.value == listOf(PickedColor(red, "Rot")) }
+
+        colorService.setColors(listOf(ColorSeed(name = "Rouge", hex = "#FF0000")))
+        waitUntil { service.saved.value == listOf(PickedColor(red, "Rouge")) }
+        waitUntil { service.history.value == listOf(PickedColor(red, "Rouge")) }
     }
 
     private fun newDatabase(): AppDatabase =

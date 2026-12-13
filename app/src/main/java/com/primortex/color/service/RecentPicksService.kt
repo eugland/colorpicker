@@ -15,7 +15,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.util.concurrent.atomic.AtomicLong
@@ -24,6 +24,7 @@ import java.util.concurrent.atomic.AtomicLong
 class RecentPicksService @Inject constructor(
     @ApplicationContext context: Context,
     private val analyticsTracker: AnalyticsTracker,
+    private val colorService: ColorService,
     appDatabase: AppDatabase
 ) {
     private companion object {
@@ -41,11 +42,11 @@ class RecentPicksService @Inject constructor(
     private val timestampCounter = AtomicLong(System.currentTimeMillis())
 
     val history: StateFlow<List<PickedColor>> = dao.observeHistory(MAX)
-        .map { rows -> rows.map { it.toPickedColor() } }
+        .combine(colorService.catalogVersion) { rows, _ -> rows.map { colorService.localized(it.toPickedColor()) } }
         .stateIn(scope, SharingStarted.Eagerly, emptyList())
 
     val saved: StateFlow<List<PickedColor>> = dao.observeSaved(MAX)
-        .map { rows -> rows.map { it.toPickedColor() } }
+        .combine(colorService.catalogVersion) { rows, _ -> rows.map { colorService.localized(it.toPickedColor()) } }
         .stateIn(scope, SharingStarted.Eagerly, emptyList())
 
     private var firstPickLogged = false

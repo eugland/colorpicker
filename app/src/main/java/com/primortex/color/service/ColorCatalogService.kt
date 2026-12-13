@@ -28,6 +28,10 @@ class ColorCatalogRepository @Inject constructor(
     fun loadSelectedColors(): List<ColorSeed> {
         return colorCatalogImportService.loadLocaleSeeds(context, languageOverrideTag)
     }
+
+    private val englishColors by lazy { colorCatalogImportService.loadLocaleSeeds(context, "en") }
+
+    fun loadEnglishColors(): List<ColorSeed> = englishColors
 }
 
 /**
@@ -39,6 +43,9 @@ class ColorCatalogCoordinator @Inject constructor(
     val colorService: ColorService
 ) {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+
+    // One load at a time. A slow earlier load must not replace the catalog of a later language.
+    private val applyLock = Any()
 
     init {
         refreshColors()
@@ -52,15 +59,15 @@ class ColorCatalogCoordinator @Inject constructor(
 
     suspend fun loadNow(languageTag: String? = null) {
         repository.setLanguageOverride(languageTag)
-        withContext(Dispatchers.Default) {
-            colorService.setColors(repository.loadSelectedColors())
-        }
+        withContext(Dispatchers.Default) { applyCatalog() }
     }
 
     private fun refreshColors() {
-        scope.launch {
-            colorService.setColors(repository.loadSelectedColors())
-        }
+        scope.launch { applyCatalog() }
+    }
+
+    private fun applyCatalog() = synchronized(applyLock) {
+        colorService.setColors(repository.loadSelectedColors(), repository.loadEnglishColors())
     }
 }
 

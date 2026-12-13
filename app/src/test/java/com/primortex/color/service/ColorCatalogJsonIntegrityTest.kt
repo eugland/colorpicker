@@ -88,16 +88,20 @@ class ColorCatalogJsonIntegrityTest {
         assertEquals(165, counts.getValue("raw-zh-rCN"))
         assertEquals(165, counts.getValue("raw-zh-rTW"))
 
+        assertEquals("Arabic has a name for each base color", base, counts.getValue("raw-ar"))
+
+        // Each other language has its own names for the same 150 common colors.
         counts
             .filterKeys {
                 it != "raw" &&
+                    it != "raw-ar" &&
                     it != "raw-ja" &&
                     it != "raw-zh" &&
                     it != "raw-zh-rCN" &&
                     it != "raw-zh-rTW"
             }
             .forEach { (dir, count) ->
-                assertEquals("Expected full catalog parity for $dir", base, count)
+                assertEquals("Expected the 150 common colors for $dir", 150, count)
             }
     }
 

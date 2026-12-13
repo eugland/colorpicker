@@ -16,7 +16,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.security.MessageDigest
@@ -26,6 +26,7 @@ import java.util.UUID
 class PaletteService @Inject constructor(
     @ApplicationContext context: Context,
     private val analyticsTracker: AnalyticsTracker,
+    private val colorService: ColorService,
     appDatabase: AppDatabase
 ) {
     sealed interface AddColorResult {
@@ -46,7 +47,9 @@ class PaletteService @Inject constructor(
     private val prefs = appContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
     val palettes: StateFlow<List<Palette>> = dao.observeAll()
-        .map { rows -> rows.map { it.toDomain() } }
+        .combine(colorService.catalogVersion) { rows, _ ->
+            rows.map { row -> row.toDomain().let { it.copy(colors = it.colors.map(colorService::localized)) } }
+        }
         .stateIn(scope, SharingStarted.Eagerly, emptyList())
 
     private var firstPaletteLogged = false

@@ -45,8 +45,14 @@ The app currently includes localized `strings.xml` files for these locales:
 
 Color catalog JSON maps currently available:
 
-- `res/raw/colors.json`: default catalog map (used as fallback for most locales)
-- `res/raw-ja/colors.json`: Japanese catalog map
+- `res/raw/colors.json`: English catalog, 1013 colors (default, and searched in every language)
+- `res/raw-ar/colors.json`: Arabic names for the same 1013 colors
+- `res/raw-ja/colors.json`, `res/raw-zh*/colors.json`: Japanese and Chinese traditional colors
+- `res/raw-<other language>/colors.json`: 150 common colors with names in that language.
+  All these files have the same 150 color values, in the same order.
+
+The app shows the nearest name from the catalog of the current language. A saved color keeps
+only its value, so its name follows the language.
 
 ## Project Docs
 
@@ -107,8 +113,9 @@ Run after editing any `res/raw*/colors.json`:
 - verify JSON parseability for all locale files
 - verify UTF-8 without BOM
 - verify expected entry counts for locale strategy:
-  - full locales match base catalog size
-  - copied/specialized locales match their source strategy by design
+  - Arabic matches base catalog size
+  - Japanese and Chinese have their own lists
+  - each other language has the same 150 common colors
 - verify duplicate policy:
   - names and hex duplicates are either intentionally allowed or explicitly resolved
 
