@@ -22,6 +22,9 @@ sealed interface LaunchRequest {
             Intent.ACTION_SEND ->
                 IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)
                     ?.takeIf { intent.type?.startsWith("image/") == true }
+                    // Only an image on the device. Another app must not make this app load an
+                    // address on the internet. The store screenshot script shares a file path.
+                    ?.takeIf { it.scheme == "content" || it.scheme == "file" }
                     ?.let { Photo(it.toString()) }
 
             ACTION_LIVE_CAMERA -> LiveCamera

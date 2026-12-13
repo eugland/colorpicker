@@ -27,3 +27,6 @@ fastlane/report.xml
 
 # Output of IconXmlRenderExportUnitTest (one file is 67 MB)
 play_store/*-xml*.png
+
+# Device bug reports hold logs and device details; never publish them.
+bugreport-*.zip
