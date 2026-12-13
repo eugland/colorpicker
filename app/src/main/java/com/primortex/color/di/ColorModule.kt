@@ -5,6 +5,7 @@ import android.os.Build
 import androidx.room.Room
 import com.primortex.color.service.AppDatabase
 import com.primortex.color.service.ColorService
+import com.primortex.color.service.LegacyDatabaseImport
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -29,6 +30,6 @@ object ColorModule {
         } else {
             Room.databaseBuilder(context, AppDatabase::class.java, "color_app.db")
         }
-        return builder.build()
+        return builder.addCallback(LegacyDatabaseImport(context)).build()
     }
 }
