@@ -1,0 +1,7 @@
+Új, nyugodtabb megjelenés és több mód a színek kiválasztására:
+• Ossz meg fotót bármely alkalmazásból közvetlenül a színválasztóba
+• Nézd meg, mennyire közelít a színnév a színedhez (egyezés %)
+• Másold a palettát CSV-ként is, a HEX és a CSS mellett
+• Kezdőképernyő-parancsikonok: élő színválasztás, mentett színek, színcsúszka
+• Pontosabb színnév-egyeztetés
+• Javítások a héber, az indonéz és a hagyományos kínai nyelvhez

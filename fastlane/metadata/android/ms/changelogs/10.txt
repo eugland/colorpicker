@@ -1,0 +1,7 @@
+Rupa baharu yang lebih tenang, dan lebih banyak cara memilih warna:
+• Kongsi foto daripada mana-mana aplikasi terus ke pemilih warna
+• Lihat sejauh mana nama warna hampir dengan warna anda (padanan %)
+• Salin palet sebagai CSV, selain HEX dan CSS
+• Pintasan skrin utama: pemilihan langsung, warna disimpan, peluncur warna
+• Padanan nama warna yang lebih baik
+• Pembetulan untuk bahasa Ibrani, Indonesia dan Cina Tradisional

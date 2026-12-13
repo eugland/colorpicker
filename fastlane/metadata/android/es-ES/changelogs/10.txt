@@ -1,0 +1,7 @@
+Un aspecto nuevo y más tranquilo, y más formas de elegir colores:
+• Comparte una foto desde cualquier app directamente al selector de color
+• Comprueba cuánto se acerca el nombre del color a tu color (coincidencia en %)
+• Copia una paleta como CSV, además de HEX y CSS
+• Accesos directos de inicio: captura en vivo, colores guardados, deslizador
+• Mejor coincidencia de nombres de color
+• Correcciones para hebreo, indonesio y chino tradicional

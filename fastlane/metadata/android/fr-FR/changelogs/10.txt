@@ -1,0 +1,7 @@
+Un nouveau look plus apaisant et plus de façons de choisir des couleurs :
+• Partagez une photo depuis n'importe quelle appli directement vers la pipette
+• Voyez si le nom de la couleur est proche de la vôtre (correspondance en %)
+• Copiez une palette en CSV, en plus de HEX et CSS
+• Raccourcis d'accueil : capture en direct, couleurs enregistrées, curseur
+• Meilleure correspondance des noms de couleurs
+• Corrections pour l'hébreu, l'indonésien et le chinois traditionnel

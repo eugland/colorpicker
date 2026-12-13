@@ -1,0 +1,7 @@
+Bago at mas kalmadong hitsura, at mas maraming paraan para pumili ng kulay:
+• Mag-share ng larawan mula sa anumang app diretso sa color picker
+• Tingnan kung gaano kalapit ang pangalan ng kulay sa kulay mo (tugma %)
+• Kopyahin ang palette bilang CSV, bukod sa HEX at CSS
+• Mga shortcut sa home screen: live na pagpili, mga naka-save na kulay, color slider
+• Mas mahusay na pagtutugma ng pangalan ng kulay
+• Mga pag-aayos para sa Hebrew, Indonesian at Traditional Chinese

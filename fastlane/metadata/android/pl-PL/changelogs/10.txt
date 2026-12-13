@@ -1,0 +1,7 @@
+Nowy, spokojniejszy wygląd i więcej sposobów wybierania kolorów:
+• Udostępnij zdjęcie z dowolnej aplikacji prosto do próbnika kolorów
+• Sprawdź, jak blisko nazwa koloru jest Twojego koloru (zgodność w %)
+• Skopiuj paletę jako CSV, oprócz HEX i CSS
+• Skróty na ekranie głównym: wybieranie na żywo, zapisane kolory, suwak kolorów
+• Lepsze dopasowanie nazw kolorów
+• Poprawki dla języka hebrajskiego, indonezyjskiego i chińskiego tradycyjnego

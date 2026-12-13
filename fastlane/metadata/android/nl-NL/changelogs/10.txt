@@ -1,0 +1,7 @@
+Een nieuwe, rustigere look en meer manieren om kleuren te kiezen:
+• Deel een foto vanuit elke app rechtstreeks naar de kleurkiezer
+• Zie hoe dicht de kleurnaam bij jouw kleur ligt (overeenkomst in %)
+• Kopieer een palet als CSV, naast HEX en CSS
+• Snelkoppelingen op het startscherm: live kiezen, opgeslagen kleuren, kleurschuif
+• Betere herkenning van kleurnamen
+• Oplossingen voor Hebreeuws, Indonesisch en Traditioneel Chinees

@@ -1,0 +1,7 @@
+Un aspect nou, mai liniștit, și mai multe moduri de a alege culori:
+• Distribuie o fotografie din orice aplicație direct în selectorul de culori
+• Vezi cât de aproape este numele culorii de culoarea ta (potrivire în %)
+• Copiază o paletă ca CSV, pe lângă HEX și CSS
+• Comenzi rapide pe ecranul principal: selectare live, culori salvate, glisor
+• Potrivire mai bună a numelor de culori
+• Corecturi pentru ebraică, indoneziană și chineză tradițională
