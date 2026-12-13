@@ -3,8 +3,8 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Peach ground of the "Live picking" card. -->
+    <!-- Oat ground of the app screens. -->
     <path
         android:pathData="M0,0H108V108H0Z"
-        android:fillColor="#F7D9CC" />
+        android:fillColor="#F3EADB" />
 </vector>

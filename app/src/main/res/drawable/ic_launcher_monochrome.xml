@@ -3,15 +3,61 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- One mascot as a silhouette; eyes and mouth are holes (even-odd). -->
+    <!-- One-color version for themed icons: wheel outline with three spokes, and the eyedropper. -->
     <group
-        android:translateX="24"
-        android:translateY="24"
-        android:scaleX="0.714286"
-        android:scaleY="0.714286">
+        android:translateX="7.3544"
+        android:translateY="11.5949"
+        android:scaleX="0.84810"
+        android:scaleY="0.84810">
         <path
-            android:fillType="evenOdd"
-            android:pathData="M42,6C61,6 76,19 76,40C76,62 63,78 42,78C21,78 8,62 8,40C8,19 23,6 42,6ZM31,40m-4.5,0a4.5,4.5 0,1 1,9,0a4.5,4.5 0,1 1,-9,0M53,40m-4.5,0a4.5,4.5 0,1 1,9,0a4.5,4.5 0,1 1,-9,0M32,50L52,50C52,62 32,62 32,50Z"
-            android:fillColor="#FF000000" />
+            android:pathData="M46,62 m-23,0 a23,23 0 1 0 46,0 a23,23 0 1 0 -46,0"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="4.0"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M46,62 L62.263,78.263"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M46,62 L29.737,78.263"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M46,62 L29.737,45.737"
+            android:strokeColor="#FF000000"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <group
+            android:translateX="47"
+            android:translateY="61"
+            android:rotation="40">
+            <path
+                android:pathData="M0,0 L-4,-8 V-25 H4 V-8 Z"
+                android:fillColor="#FF000000"
+                android:strokeColor="#FF000000"
+                android:strokeWidth="4.0"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+            <path
+                android:pathData="M-6.4,-31 H6.4 A2.6,2.6 0 0 1 9,-28.4 V-26.6 A2.6,2.6 0 0 1 6.4,-24 H-6.4 A2.6,2.6 0 0 1 -9,-26.6 V-28.4 A2.6,2.6 0 0 1 -6.4,-31 Z"
+                android:fillColor="#FF000000"
+                android:strokeColor="#FF000000"
+                android:strokeWidth="4.0"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+            <path
+                android:pathData="M0.0,-48 H0.0 A6.5,6.5 0 0 1 6.5,-41.5 V-35.5 A6.5,6.5 0 0 1 0.0,-29 H0.0 A6.5,6.5 0 0 1 -6.5,-35.5 V-41.5 A6.5,6.5 0 0 1 0.0,-48 Z"
+                android:fillColor="#FF000000"
+                android:strokeColor="#FF000000"
+                android:strokeWidth="4.0"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round" />
+        </group>
     </group>
 </vector>
