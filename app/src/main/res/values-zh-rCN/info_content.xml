@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3（用于 UI 组件）</string>
     <string name="info_copyright_third_party_b2">CameraX（用于相机集成）</string>
     <string name="info_copyright_third_party_b3">Coil（用于图片加载）</string>
-    <string name="info_copyright_third_party_b4">Ktor（用于轻量网络请求）</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose 与 Accompanist Navigation Animation（用于应用内导航）</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics（用于使用统计）</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose（用于应用内导航）</string>
+    <string name="info_copyright_third_party_b6">Fredoka 和 Nunito 字体（遵循 SIL Open Font License）</string>
 
     <string name="info_copyright_license_notes_heading">许可证说明</string>
     <string name="info_copyright_license_notes_p1">所有第三方库仍归其各自所有者所有。其原始许可证会被保留并标注，便于你查看详细条款。</string>
@@ -22,14 +23,14 @@
     <string name="info_privacy_permissions_b2">照片权限仅在你选择图片取色时使用。</string>
 
     <string name="info_privacy_network_heading">网络使用</string>
-    <string name="info_privacy_network_p1">网络请求仅用于获取可选辅助数据（如调色板名称或使用指南）。不会上传个人图片或相机帧。</string>
-    <string name="info_privacy_network_b1">如果你希望完全离线体验，可在系统层面禁用网络访问。</string>
+    <string name="info_privacy_network_p1">本应用使用 Google Analytics for Firebase 来了解应用的使用情况。它会向 Google 发送使用事件：你打开的屏幕、你取色或保存的颜色的值和名称，以及你创建的调色板的名称和大小。Google 还会接收设备信息（如型号、系统版本、语言和国家/地区），以及应用标识符和广告标识符。照片和相机帧绝不会被上传。</string>
+    <string name="info_privacy_network_b1">反馈、评分和分享操作会打开你的邮件应用、Google Play 或你选择的应用。这些服务遵循各自的隐私政策。</string>
 
     <string name="info_privacy_retention_heading">数据保留</string>
     <string name="info_privacy_retention_p1">已保存的颜色和调色板会保留在你的设备上，直到你删除。清除应用数据或卸载应用会移除这些已保存项目。</string>
 
     <string name="info_privacy_contact_heading">联系与反馈</string>
-    <string name="info_privacy_contact_p1">如果你联系支持，我们仅会使用你提供的信息来回复你的请求。</string>
+    <string name="info_privacy_contact_p1">反馈会通过你自己的邮件应用以电子邮件形式发送。草稿中包含你的应用版本、Android 版本和设备型号，你可以在发送前删除这些信息。我们仅会将你发送的内容用于回复你的请求。</string>
 
     <string name="info_terms_acceptance_heading">条款接受</string>
     <string name="info_terms_acceptance_p1">使用 Color Picker 即表示你同意本服务条款。如不同意，请停止使用本应用。</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">Color Picker 按“现状”提供，不附带任何形式的保证。在法律允许范围内，我们不对因使用本应用产生的损害承担责任。</string>
 
     <string name="info_terms_contact_heading">联系方式</string>
-    <string name="info_terms_contact_p1">如对本条款有疑问，请通过应用内反馈表单联系我们。</string>
-
-    <string name="info_usage_quick_index_heading">快速索引</string>
-    <string name="info_usage_quick_index_p1">快速跳转到你需要的任务。</string>
-    <string name="info_usage_quick_index_b1">从实时相机取色</string>
-    <string name="info_usage_quick_index_b2">从照片取色</string>
-    <string name="info_usage_quick_index_b3">将色样保存到调色板</string>
-    <string name="info_usage_quick_index_b4">比较并复制颜色值</string>
-    <string name="info_usage_quick_index_b5">整理调色板</string>
-    <string name="info_usage_quick_index_b6">分享或导出颜色值</string>
+    <string name="info_terms_contact_p1">如对本条款有疑问，请使用应用设置中的“%1$s”给我们发送电子邮件。</string>
 
     <string name="info_usage_live_camera_heading">从实时相机取色</string>
-    <string name="info_usage_live_camera_p1">在 Explore 或 Camera 标签页打开实时相机。将准星对准目标，双指缩放以提高精度，然后点击色样预览进行锁定。</string>
-    <string name="info_usage_live_camera_b1">可在 Explore &gt; Settings 中调整准星大小和形状以提升准确性。</string>
+    <string name="info_usage_live_camera_p1">打开“%1$s”标签页并点击“%2$s”。将准星对准目标，双指缩放以提高精度。点击“%3$s”收集颜色，再点击“%4$s”将所选颜色保存为调色板。</string>
+    <string name="info_usage_live_camera_b1">可在“%1$s”&gt;“%2$s”中更改准星的大小和形状。</string>
     <string name="info_usage_live_camera_b2">在弱光场景建议手持稳定或使用三脚架。</string>
+    <string name="info_usage_live_camera_b3">颜色仅供参考。相机、光线和屏幕都会改变颜色的显示效果，因此结果可能与真实物体有所不同。</string>
 
     <string name="info_usage_photo_heading">从照片取色</string>
-    <string name="info_usage_photo_p1">选择 Photo Pick，从图库选择图片，然后点击照片任意位置即可采样该点颜色。</string>
-    <string name="info_usage_photo_b1">点击前先放大照片，可更精确地选取细小区域。</string>
+    <string name="info_usage_photo_p1">在“%1$s”标签页中点击“%2$s”并选择一张图片。然后点击照片上的任意位置，即可采样该点的颜色。</string>
     <string name="info_usage_photo_b2">若仅想查看颜色，可直接返回而不保存。</string>
 
     <string name="info_usage_save_reuse_heading">保存并复用色样</string>
-    <string name="info_usage_save_reuse_p1">捕获颜色后，点击 Save 将其存入调色板。每个已保存色样都会记录 HEX、RGB 和 HSL，便于复制。</string>
-    <string name="info_usage_save_reuse_b1">点击任一已保存色样可复制 HEX，或打开详情查看更多格式。</string>
-    <string name="info_usage_save_reuse_b2">可长按或使用编辑操作（如可用）删除不再需要的颜色。</string>
+    <string name="info_usage_save_reuse_p1">取色时，点击“%1$s”收集颜色，再点击“%2$s”将其保存为调色板。若只想保存单个颜色，请打开该颜色并点击心形图标。已保存的项目会显示在“%3$s”标签页中。</string>
+    <string name="info_usage_save_reuse_b1">点击任一已保存的颜色可打开其详情，并复制其 HEX、RGB、HSV 或 HSL 值。</string>
+    <string name="info_usage_save_reuse_b2">要移除已保存的颜色，请打开该颜色并再次点击心形图标。</string>
 
-    <string name="info_usage_compare_share_heading">比较与分享数值</string>
-    <string name="info_usage_compare_share_p1">打开已保存色样可并排比较不同格式。使用复制或分享功能将数值发送到你的设计或开发工具。</string>
+    <string name="info_usage_compare_share_heading">比较并复制数值</string>
+    <string name="info_usage_compare_share_p1">打开一个颜色，可并排查看其各种格式、它与白色和黑色文字的对比度，以及与之匹配的配色。使用复制按钮可将数值粘贴到你的设计或开发工具中。</string>
 
     <string name="info_usage_organize_heading">整理调色板</string>
-    <string name="info_usage_organize_p1">打开 Palette 标签页，将相关色样分组。通过重排或删除项目，让调色板更聚焦当前项目。</string>
+    <string name="info_usage_organize_p1">在“%1$s”标签页中打开一个调色板，然后点击编辑按钮。拖动可重新排序颜色，滑动可将其移除，还可以添加名称、标签或描述。</string>
 </resources>
 

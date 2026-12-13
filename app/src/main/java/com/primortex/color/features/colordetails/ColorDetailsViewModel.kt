@@ -50,8 +50,14 @@ class ColorDetailsViewModel @Inject constructor(
     fun onAction(action: ColorDetailsUiAction) {
         when (action) {
             ColorDetailsUiAction.CopyHexClicked -> viewModelScope.launch {
-                _effects.emit(ColorDetailsEffect.CopyHex(details.hex))
-                _effects.emit(ColorDetailsEffect.ShowMessage(AppStrings.get(R.string.hex_copied)))
+                _effects.emit(
+                    ColorDetailsEffect.CopyText(details.hex, AppStrings.get(R.string.hex_copied))
+                )
+            }
+
+            is ColorDetailsUiAction.CopyValueClicked -> viewModelScope.launch {
+                // No localized "copied" string exists for arbitrary values, so echo the value itself.
+                _effects.emit(ColorDetailsEffect.CopyText(action.value, "\u2713 ${action.value}"))
             }
 
             ColorDetailsUiAction.ToggleSavedClicked -> {

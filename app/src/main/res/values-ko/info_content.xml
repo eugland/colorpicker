@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">UI 구성 요소용 Jetpack Compose Material 3</string>
     <string name="info_copyright_third_party_b2">카메라 통합용 CameraX</string>
     <string name="info_copyright_third_party_b3">이미지 로딩용 Coil</string>
-    <string name="info_copyright_third_party_b4">경량 네트워킹용 Ktor</string>
-    <string name="info_copyright_third_party_b5">앱 내 내비게이션용 Navigation Compose 및 Accompanist Navigation Animation</string>
+    <string name="info_copyright_third_party_b4">사용 통계를 위한 Firebase Analytics</string>
+    <string name="info_copyright_third_party_b5">앱 내 탐색을 위한 Navigation Compose</string>
+    <string name="info_copyright_third_party_b6">SIL Open Font License에 따라 사용하는 Fredoka 및 Nunito 글꼴</string>
 
     <string name="info_copyright_license_notes_heading">라이선스 안내</string>
     <string name="info_copyright_license_notes_p1">모든 타사 라이브러리는 각 권리자의 자산입니다. 원본 라이선스는 유지되고 명시되어 상세 내용을 확인할 수 있습니다.</string>
@@ -22,14 +23,14 @@
     <string name="info_privacy_permissions_b2">사진 접근은 샘플링할 이미지를 선택할 때에만 사용됩니다.</string>
 
     <string name="info_privacy_network_heading">네트워크 사용</string>
-    <string name="info_privacy_network_p1">네트워크 요청은 팔레트 이름이나 사용 가이드 같은 선택적 보조 데이터 조회로 제한됩니다. 개인 이미지나 카메라 프레임은 업로드되지 않습니다.</string>
-    <string name="info_privacy_network_b1">완전 오프라인 사용을 원하면 시스템 수준에서 네트워크 접근을 차단할 수 있습니다.</string>
+    <string name="info_privacy_network_p1">앱은 사용 방식을 파악하기 위해 Google Analytics for Firebase를 사용합니다. 사용 이벤트를 Google로 전송하며, 여기에는 사용자가 연 화면, 선택하거나 저장한 색상의 값과 이름, 만든 팔레트의 이름과 크기가 포함됩니다. 또한 Google은 모델, 시스템 버전, 언어, 국가 같은 기기 정보와 앱 식별자 및 광고 식별자를 수신합니다. 사진과 카메라 프레임은 절대 업로드되지 않습니다.</string>
+    <string name="info_privacy_network_b1">의견 보내기, 평가, 공유 동작은 이메일 앱, Google Play 또는 직접 선택한 앱을 엽니다. 해당 서비스는 각자의 개인정보 처리방침을 따릅니다.</string>
 
     <string name="info_privacy_retention_heading">데이터 보관</string>
     <string name="info_privacy_retention_p1">저장한 색상과 팔레트는 직접 삭제할 때까지 기기에 보관됩니다. 앱 데이터 삭제 또는 앱 제거 시 저장 항목이 삭제됩니다.</string>
 
     <string name="info_privacy_contact_heading">문의 및 피드백</string>
-    <string name="info_privacy_contact_p1">지원팀에 문의할 경우, 요청에 답변하기 위해 제공한 정보만 사용합니다.</string>
+    <string name="info_privacy_contact_p1">의견은 사용 중인 이메일 앱에서 이메일로 전송됩니다. 초안에는 앱 버전, Android 버전, 기기 모델이 포함되며, 보내기 전에 이 정보를 삭제할 수 있습니다. 보내 주신 내용은 문의에 답변하는 용도로만 사용합니다.</string>
 
     <string name="info_terms_acceptance_heading">약관 동의</string>
     <string name="info_terms_acceptance_p1">Color Picker를 사용하면 본 서비스 약관에 동의한 것으로 간주됩니다. 동의하지 않으면 앱 사용을 중단해 주세요.</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">Color Picker는 어떠한 보증도 없이 있는 그대로 제공됩니다. 법이 허용하는 범위에서 당사는 앱 사용으로 인한 손해에 대해 책임을 지지 않습니다.</string>
 
     <string name="info_terms_contact_heading">연락처</string>
-    <string name="info_terms_contact_p1">약관 관련 문의는 앱 내 피드백 양식을 통해 연락해 주세요.</string>
-
-    <string name="info_usage_quick_index_heading">빠른 색인</string>
-    <string name="info_usage_quick_index_p1">필요한 작업으로 바로 이동하세요.</string>
-    <string name="info_usage_quick_index_b1">실시간 카메라에서 색상 선택</string>
-    <string name="info_usage_quick_index_b2">사진에서 색상 선택</string>
-    <string name="info_usage_quick_index_b3">스와치를 팔레트에 저장</string>
-    <string name="info_usage_quick_index_b4">색상 값 비교 및 복사</string>
-    <string name="info_usage_quick_index_b5">팔레트 정리</string>
-    <string name="info_usage_quick_index_b6">색상 값 공유 또는 내보내기</string>
+    <string name="info_terms_contact_p1">약관 관련 문의는 앱 설정의 “%1$s” 메뉴를 이용해 이메일로 보내 주세요.</string>
 
     <string name="info_usage_live_camera_heading">실시간 카메라에서 색상 선택</string>
-    <string name="info_usage_live_camera_p1">Explore 또는 Camera 탭에서 Live Camera를 엽니다. 십자선을 대상에 맞추고 핀치 줌으로 정밀도를 높인 뒤, 스와치 미리보기를 눌러 고정합니다.</string>
-    <string name="info_usage_live_camera_b1">정확도를 높이려면 Explore &gt; Settings에서 십자선 크기와 모양을 조정하세요.</string>
+    <string name="info_usage_live_camera_p1">“%1$s” 탭을 열고 “%2$s”을(를) 누르세요. 십자선을 대상에 맞추고 핀치 줌으로 정밀도를 높이세요. “%3$s”을(를) 눌러 색상을 모으고, “%4$s”을(를) 눌러 선택한 색상을 팔레트로 저장하세요.</string>
+    <string name="info_usage_live_camera_b1">십자선의 크기와 모양은 “%1$s” &gt; “%2$s”에서 변경할 수 있습니다.</string>
     <string name="info_usage_live_camera_b2">저조도 환경에서는 손떨림을 줄이거나 삼각대를 사용하세요.</string>
+    <string name="info_usage_live_camera_b3">색상은 참고용입니다. 카메라, 조명, 화면에 따라 색이 다르게 보일 수 있어 결과가 실제 물체와 다를 수 있습니다.</string>
 
     <string name="info_usage_photo_heading">사진에서 색상 선택</string>
-    <string name="info_usage_photo_p1">Photo Pick을 선택하고 갤러리에서 이미지를 고른 다음, 사진의 원하는 지점을 눌러 해당 위치의 색상을 샘플링하세요.</string>
-    <string name="info_usage_photo_b1">작은 디테일을 정확히 잡으려면 탭하기 전에 사진을 확대하세요.</string>
+    <string name="info_usage_photo_p1">“%1$s” 탭에서 “%2$s”을(를) 누르고 이미지를 선택하세요. 그런 다음 사진의 원하는 지점을 누르면 해당 위치의 색상을 샘플링합니다.</string>
     <string name="info_usage_photo_b2">색상 확인만 하려면 저장하지 않고 뒤로 돌아가세요.</string>
 
     <string name="info_usage_save_reuse_heading">스와치 저장 및 재사용</string>
-    <string name="info_usage_save_reuse_p1">색상을 캡처한 후 Save를 눌러 팔레트에 저장하세요. 저장된 각 스와치에는 복사용 HEX, RGB, HSL 값이 기록됩니다.</string>
-    <string name="info_usage_save_reuse_b1">저장된 스와치를 누르면 HEX 코드를 복사하거나 자세한 형식을 확인할 수 있습니다.</string>
-    <string name="info_usage_save_reuse_b2">길게 누르기 또는 편집 기능(지원 시)으로 필요 없는 색상을 제거하세요.</string>
+    <string name="info_usage_save_reuse_p1">색상을 선택하는 동안 “%1$s”을(를) 눌러 색상을 모은 다음 “%2$s”을(를) 눌러 팔레트로 저장하세요. 색상 하나만 저장하려면 해당 색상을 열고 하트를 누르세요. 저장한 항목은 “%3$s” 탭에 표시됩니다.</string>
+    <string name="info_usage_save_reuse_b1">저장한 색상을 누르면 상세 정보가 열리며 HEX, RGB, HSV, HSL 값을 복사할 수 있습니다.</string>
+    <string name="info_usage_save_reuse_b2">저장한 색상을 제거하려면 해당 색상을 열고 하트를 다시 누르세요.</string>
 
-    <string name="info_usage_compare_share_heading">값 비교 및 공유</string>
-    <string name="info_usage_compare_share_p1">저장된 스와치를 열어 형식을 나란히 비교하세요. 복사 또는 공유 기능으로 디자인/개발 도구에 값을 보낼 수 있습니다.</string>
+    <string name="info_usage_compare_share_heading">값 비교 및 복사</string>
+    <string name="info_usage_compare_share_p1">색상을 열면 여러 형식의 값을 나란히 보고, 흰색 및 검은색 텍스트와의 대비와 어울리는 조화 색상도 확인할 수 있습니다. 복사 버튼으로 값을 디자인 또는 개발 도구에 붙여 넣으세요.</string>
 
     <string name="info_usage_organize_heading">팔레트 정리</string>
-    <string name="info_usage_organize_p1">Palette 탭을 열어 관련 스와치를 그룹화하세요. 항목을 재정렬하거나 제거해 현재 프로젝트에 맞게 팔레트를 유지할 수 있습니다.</string>
+    <string name="info_usage_organize_p1">“%1$s” 탭에서 팔레트를 열고 편집 버튼을 누르세요. 드래그하여 색상 순서를 바꾸고, 스와이프하여 제거하며, 이름, 태그 또는 설명을 추가할 수 있습니다.</string>
 </resources>
 

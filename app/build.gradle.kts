@@ -19,8 +19,9 @@ android {
         applicationId = "com.primortex.color"
         minSdk = 26
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.0.0"
+        // A release script can give a higher code: ./gradlew bundleRelease -PversionCode=8
+        versionCode = (findProperty("versionCode") as String?)?.toInt() ?: 7
+        versionName = "1.1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -77,10 +78,8 @@ dependencies {
     implementation(libs.androidx.compose.material.icons.core)
     implementation(libs.androidx.compose.material.icons.extended)
     implementation(libs.androidx.browser)
-    implementation(libs.ktor.client.core)
-    implementation(libs.ktor.client.okhttp)
-    implementation(libs.ktor.client.content.negotiation)
-    implementation(libs.ktor.serialization.kotlinx.json)
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.play.review.ktx)
 
     // CameraX
     implementation(libs.androidx.camera.core)
@@ -109,15 +108,11 @@ dependencies {
 
     // Coil for image loading (photo pick screen)
     implementation(libs.coil.compose)
-    implementation(libs.volley)
     implementation(libs.androidx.compose.foundation.layout)
     implementation(libs.androidx.appcompat)
     testImplementation(kotlin("test"))
     testImplementation(libs.junit)
     testImplementation("org.robolectric:robolectric:4.13")
-    testImplementation(libs.ktor.client.mock)                  // MockEngine
-    testImplementation(libs.ktor.client.content.negotiation)   // needed by test HttpClient
-    testImplementation(libs.ktor.serialization.kotlinx.json)   // needed by test HttpClient
     testImplementation(libs.kotlinx.coroutines.test)           // runTest()
 
     androidTestImplementation(libs.androidx.junit)

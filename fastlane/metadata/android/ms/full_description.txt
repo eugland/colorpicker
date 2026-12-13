@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture ialah pemilih warna, pengesan warna dan pembuat palet untuk telefon anda. Halakan kamera ke mana-mana objek, atau buka foto, dan lihat nama warna serta kod HEX, RGB, HSV dan HSL sekaligus. Simpan warna kegemaran anda dan bina palet untuk projek seterusnya.
+
+Tiada iklan. Tiada akaun. Reka bentuk yang ringkas dan tenang.
+
+KENALI WARNA DENGAN KAMERA
+• Pemilih warna langsung: halakan garis silang dan baca nama serta kod warna secara masa nyata
+• Cubit untuk zum bagi butiran kecil
+• Ubah saiz dan bentuk garis silang
+• Setiap hasil menunjukkan betapa hampirnya nama itu dengan warna sebenar
+
+PILIH WARNA DARIPADA FOTO
+• Buka mana-mana imej daripada galeri anda dan ketik untuk mengambil warna, seperti penitis mata
+• Kongsi gambar daripada apl lain terus ke pemilih warna
+• Kumpulkan beberapa warna daripada satu foto dan simpan sebagai palet
+
+NAMA DAN KOD WARNA
+• Lebih 1,000 nama warna
+• Nilai HEX, RGB, HSV dan HSL, sedia untuk disalin
+• Cari warna mengikut nama atau kod HEX
+• Kontras dengan teks putih dan hitam
+• Warna yang serupa, teduhan, rona dan ton
+
+PENJANA PALET
+• Idea harmoni warna: pelengkap, analog, triadik, pelengkap terpisah, tetradik dan segi empat sama
+• Palet dengan nama, tag dan nota
+• Susun semula, edit dan buang warna
+• Salin semua nilai HEX, atau eksport palet sebagai pemboleh ubah CSS atau CSV
+
+LEBIH BANYAK ALATAN
+• Gelangsar warna: campurkan warna dengan gelangsar RGB, HSL, HSV atau CMYK dan lihat namanya secara langsung
+• Penambah baik buta warna: paparan kamera langsung yang memudahkan warna dibezakan (Android 13 dan ke atas)
+• Tema cerah dan gelap
+• 34 bahasa
+
+UNTUK SIAPA
+• Pereka dan artis: tangkap warna dari dunia sekeliling dan jadikannya palet
+• Pembangun web dan apl: dapatkan kod HEX dan RGB serta salin CSS dengan satu ketikan
+• Projek rumah dan DIY: cari nama dan kod warna dinding, kain atau objek dan bawa ke kedai sebagai rujukan
+• Orang yang buta warna: baca nama warna yang sukar anda bezakan
+• Sesiapa sahaja yang bertanya "warna apakah ini?"
+
+PRIVASI
+• Bingkai kamera dan foto diproses pada peranti anda dan tidak pernah dimuat naik
+• Warna dan palet yang disimpan kekal pada peranti anda
+• Tiada akaun dan tiada log masuk
+• Apl ini mengumpul statistik penggunaan tanpa nama untuk membantu kami menambah baik
+
+Nota: warna adalah untuk rujukan sahaja. Kamera, cahaya dan skrin mengubah rupa sesuatu warna, jadi hasilnya mungkin berbeza daripada objek sebenar.

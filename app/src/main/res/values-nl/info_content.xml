@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 voor UI-componenten</string>
     <string name="info_copyright_third_party_b2">CameraX voor camera-integratie</string>
     <string name="info_copyright_third_party_b3">Coil voor het laden van afbeeldingen</string>
-    <string name="info_copyright_third_party_b4">Ktor voor lichtgewicht netwerkverkeer</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose en Accompanist Navigation Animation voor in-app navigatie</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics voor gebruiksstatistieken</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose voor navigatie in de app</string>
+    <string name="info_copyright_third_party_b6">Lettertypen Fredoka en Nunito, onder de SIL Open Font License</string>
 
     <string name="info_copyright_license_notes_heading">Licentie-opmerkingen</string>
     <string name="info_copyright_license_notes_p1">Alle bibliotheken van derden blijven eigendom van hun respectieve eigenaren. Hun originele licenties blijven behouden en worden vermeld voor gedetailleerde inzage.</string>
@@ -22,14 +23,14 @@
     <string name="info_privacy_permissions_b2">Foto-toegang wordt alleen gebruikt wanneer je een afbeelding kiest om te bemonsteren.</string>
 
     <string name="info_privacy_network_heading">Netwerkgebruik</string>
-    <string name="info_privacy_network_p1">Netwerkverzoeken zijn beperkt tot optionele ondersteunende gegevens zoals paletnamen of gebruiksgidsen. Er worden geen persoonlijke afbeeldingen of cameraframes geupload.</string>
-    <string name="info_privacy_network_b1">Als je een volledig offline ervaring wilt, kun je netwerktoegang op systeemniveau intrekken.</string>
+    <string name="info_privacy_network_p1">De app gebruikt Google Analytics for Firebase om te leren hoe de app wordt gebruikt. Daarbij worden gebruiksgebeurtenissen naar Google verzonden: de schermen die je opent, de waarden en namen van kleuren die je kiest of opslaat, en de namen en groottes van paletten die je maakt. Google ontvangt ook apparaatgegevens zoals model, systeemversie, taal en land, plus app- en advertentie-ID\'s. Foto\'s en camerabeelden worden nooit geüpload.</string>
+    <string name="info_privacy_network_b1">De acties voor feedback, beoordelen en delen openen je e-mailapp, Google Play of een app die je kiest. Die diensten hanteren hun eigen privacybeleid.</string>
 
     <string name="info_privacy_retention_heading">Gegevensbewaring</string>
     <string name="info_privacy_retention_p1">Opgeslagen kleuren en paletten blijven op je apparaat totdat je ze verwijdert. App-gegevens wissen of de app verwijderen verwijdert je opgeslagen items.</string>
 
     <string name="info_privacy_contact_heading">Contact en feedback</string>
-    <string name="info_privacy_contact_p1">Als je contact opneemt met ondersteuning, gebruiken we alleen de door jou verstrekte informatie om te reageren op je verzoek.</string>
+    <string name="info_privacy_contact_p1">Feedback wordt als e-mail verstuurd vanuit je eigen e-mailapp. Het concept bevat je appversie, Android-versie en apparaatmodel, en je kunt deze gegevens verwijderen voordat je verstuurt. Wat je verstuurt, gebruiken we alleen om op je verzoek te reageren.</string>
 
     <string name="info_terms_acceptance_heading">Acceptatie van voorwaarden</string>
     <string name="info_terms_acceptance_p1">Door Color Picker te gebruiken, ga je akkoord met deze servicevoorwaarden. Als je niet akkoord gaat, stop dan met het gebruik van de app.</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">Color Picker wordt geleverd zoals deze is, zonder enige garanties. Voor zover wettelijk toegestaan zijn wij niet aansprakelijk voor schade door gebruik van de app.</string>
 
     <string name="info_terms_contact_heading">Contact</string>
-    <string name="info_terms_contact_p1">Als je vragen hebt over deze voorwaarden, neem dan contact op via het feedbackformulier in de app.</string>
+    <string name="info_terms_contact_p1">Als je vragen hebt over deze voorwaarden, gebruik dan “%1$s” in de app-instellingen om ons te mailen.</string>
 
-    <string name="info_usage_quick_index_heading">Snelle index</string>
-    <string name="info_usage_quick_index_p1">Ga direct naar de taak die je nodig hebt.</string>
-    <string name="info_usage_quick_index_b1">Kies een kleur vanuit Live Camera</string>
-    <string name="info_usage_quick_index_b2">Kies een kleur vanuit een foto</string>
-    <string name="info_usage_quick_index_b3">Sla een swatch op in je palet</string>
-    <string name="info_usage_quick_index_b4">Vergelijk en kopieer kleurwaarden</string>
-    <string name="info_usage_quick_index_b5">Paletten organiseren</string>
-    <string name="info_usage_quick_index_b6">Kleurwaarden delen of exporteren</string>
-
-    <string name="info_usage_live_camera_heading">Kies een kleur vanuit Live Camera</string>
-    <string name="info_usage_live_camera_p1">Open Live Camera via het tabblad Explore of Camera. Richt het richtkruis op het doel, knijp om te zoomen voor precisie en tik daarna op de swatch-preview om vast te zetten.</string>
-    <string name="info_usage_live_camera_b1">Pas grootte en vorm van het richtkruis aan in Explore &gt; Settings voor betere nauwkeurigheid.</string>
+    <string name="info_usage_live_camera_heading">Kies een kleur met de live camera</string>
+    <string name="info_usage_live_camera_p1">Open het tabblad “%1$s” en tik op “%2$s”. Richt het kruisdraad op het doel en knijp om te zoomen voor extra precisie. Tik op “%3$s” om de kleur te verzamelen en daarna op “%4$s” om je keuzes als palet te bewaren.</string>
+    <string name="info_usage_live_camera_b1">Wijzig de grootte en vorm van het kruisdraad onder “%1$s” &gt; “%2$s”.</string>
     <string name="info_usage_live_camera_b2">Gebruik een stabiele hand of statief bij weinig licht.</string>
+    <string name="info_usage_live_camera_b3">Kleuren zijn alleen ter referentie. De camera, het licht en het scherm veranderen hoe een kleur eruitziet, dus resultaten kunnen afwijken van het echte object.</string>
 
     <string name="info_usage_photo_heading">Kies een kleur vanuit een foto</string>
-    <string name="info_usage_photo_p1">Kies Photo Pick, selecteer een afbeelding uit je galerij en tik ergens op de foto om daar de kleur te bemonsteren.</string>
-    <string name="info_usage_photo_b1">Zoom in op de foto voordat je tikt om kleine details te isoleren.</string>
+    <string name="info_usage_photo_p1">Tik op het tabblad “%1$s” op “%2$s” en selecteer een afbeelding. Tik daarna ergens op de foto om de kleur op dat punt te bemonsteren.</string>
     <string name="info_usage_photo_b2">Gebruik terug om zonder opslaan terug te gaan als je alleen een kleur wilt controleren.</string>
 
     <string name="info_usage_save_reuse_heading">Swatches opslaan en hergebruiken</string>
-    <string name="info_usage_save_reuse_p1">Nadat je een kleur hebt vastgelegd, tik op Save om op te slaan in je palet. Elke opgeslagen swatch bevat HEX-, RGB- en HSL-waarden om te kopieren.</string>
-    <string name="info_usage_save_reuse_b1">Tik op een opgeslagen swatch om de HEX-code te kopieren of open details voor meer formaten.</string>
-    <string name="info_usage_save_reuse_b2">Houd ingedrukt of gebruik bewerkingsacties (indien beschikbaar) om kleuren te verwijderen die je niet meer nodig hebt.</string>
+    <string name="info_usage_save_reuse_p1">Tik tijdens het kiezen op “%1$s” om kleuren te verzamelen en daarna op “%2$s” om ze als palet te bewaren. Wil je één enkele kleur bewaren, open die dan en tik op het hartje. Opgeslagen items verschijnen op het tabblad “%3$s”.</string>
+    <string name="info_usage_save_reuse_b1">Tik op een opgeslagen kleur om de details te openen en de HEX-, RGB-, HSV- of HSL-waarden te kopiëren.</string>
+    <string name="info_usage_save_reuse_b2">Om een opgeslagen kleur te verwijderen, open je die en tik je opnieuw op het hartje.</string>
 
-    <string name="info_usage_compare_share_heading">Waarden vergelijken en delen</string>
-    <string name="info_usage_compare_share_p1">Open een opgeslagen swatch om formaten naast elkaar te vergelijken. Gebruik kopieren of delen om waarden naar je ontwerp- of ontwikkeltools te sturen.</string>
+    <string name="info_usage_compare_share_heading">Waarden vergelijken en kopiëren</string>
+    <string name="info_usage_compare_share_p1">Open een kleur om de notaties naast elkaar te zien, het contrast met witte en zwarte tekst en bijpassende harmonieën. Gebruik de kopieerknoppen om waarden te plakken in je ontwerp- of ontwikkeltools.</string>
 
     <string name="info_usage_organize_heading">Paletten organiseren</string>
-    <string name="info_usage_organize_p1">Open het tabblad Palette om gerelateerde swatches te groeperen. Orden opnieuw of verwijder items om je palet gericht te houden op het huidige project.</string>
+    <string name="info_usage_organize_p1">Open een palet op het tabblad “%1$s” en tik op de knop Bewerken. Sleep om kleuren te herschikken, veeg om ze te verwijderen en voeg een naam, tags of een beschrijving toe.</string>
 </resources>
 

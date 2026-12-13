@@ -9,7 +9,7 @@ Your app is a **color discovery and palette tool** with a camera-driven picker, 
 - **Color metadata**: Name lookup, conversions, similar colors, and color relationships (complements/triads/analogous).【F:app/src/main/java/com/primortex/color/service/ColorService.kt†L1-L199】【F:app/src/main/java/com/primortex/color/service/ColorDetailsService.kt†L1-L79】
 - **Recent picks & saved colors** with persistence and analytics events for user actions.【F:app/src/main/java/com/primortex/color/service/RecentPicksService.kt†L1-L200】【F:app/src/main/java/com/primortex/color/analytics/AnalyticsTracker.kt†L1-L51】
 - **Settings** including theme mode, picker sensitivity, crosshair options, and language selection with cached locale override.【F:app/src/main/java/com/primortex/color/service/SettingsService.kt†L1-L205】【F:app/src/main/java/com/primortex/color/i18n/LocaleUtil.kt†L1-L28】【F:app/src/main/java/com/primortex/color/i18n/LanguageCache.kt†L1-L18】
-- **Info/Legal content** (privacy, terms, usage, copyright) fetched remotely with local caching + TTL.【F:app/src/main/java/com/primortex/color/info/InfoContentService.kt†L1-L160】
+- **Info/Legal content** (privacy, terms, usage, copyright) bundled as localized string resources; no network fetch.【F:app/src/main/java/com/primortex/color/info/InfoContent.kt】
 
 ---
 
@@ -76,14 +76,11 @@ struct Palette: Codable, Identifiable {
 ## 4. Core Services (iOS Equivalents)
 
 ### 4.1 Color Dataset + Naming Service
-**Android:** `ColorService` loads bundled `colors.json`, can refresh from remote, caches with TTL, and does nearest‑name lookup (LAB distance).【F:app/src/main/java/com/primortex/color/service/ColorService.kt†L1-L199】  
+**Android:** `ColorCatalogImportService` loads the bundled `res/raw/colors.json` (localized copies in `res/raw-<lang>/`) and `ColorService` does nearest‑name lookup (LAB distance). Nothing is fetched from the network.【F:app/src/main/java/com/primortex/color/service/ColorCatalogImportService.kt】  
 **iOS Proposal:**
 
 - `ColorNameService`
-  - Load from bundled `colors.json`.
-  - Fetch from remote URL (same base):  
-    `https://eugland.github.io/color-picker-pages/colors/<lang>.json`.【F:app/src/main/java/com/primortex/color/service/ColorService.kt†L80-L126】
-  - Store cached payload in disk (e.g., `FileManager` or `UserDefaults`) with `fetchedAt`.
+  - Load from bundled `colors.json` (one file per language).
   - Maintain in-memory dataset for fast lookups.
   - Nearest color uses CIE Lab ΔE (port from `ColorService` + `ColorMath`).【F:app/src/main/java/com/primortex/color/service/ColorService.kt†L137-L199】
 
@@ -129,13 +126,11 @@ struct Palette: Codable, Identifiable {
   - Apply `Locale` by providing environment `Locale` in SwiftUI when user selects language.
 
 ### 4.6 Info Content Service
-**Android:** `InfoContentService` fetches legal/usage content from remote URLs with caching + TTL.【F:app/src/main/java/com/primortex/color/info/InfoContentService.kt†L1-L160】  
+**Android:** `InfoContent` builds the legal and usage pages from localized string resources (`res/values-<lang>/info_content.xml`). Nothing is fetched from the network.【F:app/src/main/java/com/primortex/color/info/InfoContent.kt】  
 **iOS Proposal:**
 
-- `InfoContentService`
-  - Fetch JSON for the selected language:
-    `https://eugland.github.io/color-picker-pages/<page>/<lang>.json`.【F:app/src/main/java/com/primortex/color/info/InfoContentService.kt†L52-L70】
-  - Cache by page + language; update if stale.
+- `InfoContent`
+  - Read the page sections from the app's localized strings (String Catalog).
 
 ### 4.7 Analytics
 **Android:** `AnalyticsTracker` sends events to Firebase for color picks, saves, and palette creates.【F:app/src/main/java/com/primortex/color/analytics/AnalyticsTracker.kt†L1-L51】  
@@ -208,7 +203,7 @@ struct Palette: Codable, Identifiable {
 - `ExploreView` with links to:
   - `InfoDetailView`
   - `LanguageSelectionView`
-- Content fetched via `InfoContentService` with caching.
+- Content read from bundled localized strings via `InfoContent`.
 
 ---
 
@@ -237,7 +232,7 @@ Mirror Android’s DataStore usage:
 | Palettes | DataStore JSON | JSON file in App Support or `UserDefaults` |
 | Recents/Saved | DataStore JSON | JSON file or `UserDefaults` |
 | Settings | DataStore | `AppStorage` / `UserDefaults` |
-| Cached content | SharedPreferences | File cache with TTL |
+| Language tag cache | SharedPreferences | `UserDefaults` |
 
 Settings and cached content are already structured in Android as simple string payloads, making JSON file storage in iOS straightforward.【F:app/src/main/java/com/primortex/color/service/PaletteService.kt†L1-L200】【F:app/src/main/java/com/primortex/color/service/RecentPicksService.kt†L1-L200】
 
@@ -258,13 +253,10 @@ Settings and cached content are already structured in Android as simple string p
 
 ## 9. Networking & Caching
 
-**Endpoints in Android:**
-- Colors dataset: `https://eugland.github.io/color-picker-pages/colors/<lang>.json`【F:app/src/main/java/com/primortex/color/service/ColorService.kt†L80-L126】
-- Info content: `https://eugland.github.io/color-picker-pages/<page>/<lang>.json`【F:app/src/main/java/com/primortex/color/info/InfoContentService.kt†L52-L70】
+The Android app makes no content requests: color catalogs and info pages ship inside the app. The only network use is Firebase Analytics, plus links that open outside the app (Play Store, feedback email draft).
 
 **iOS Implementation:**
-- `URLSession` (async/await).
-- Cache payload with TTL (7 days as in Android).【F:app/src/main/java/com/primortex/color/service/ColorService.kt†L126-L130】【F:app/src/main/java/com/primortex/color/info/InfoContentService.kt†L112-L119】
+- Bundle the same JSON color catalogs and localized strings. No `URLSession` content fetch is needed.
 
 ---
 

@@ -1,0 +1,1 @@
+Rozpoznejte barvy fotoaparátem nebo z fotek. Název barvy, HEX, RGB. Palety.

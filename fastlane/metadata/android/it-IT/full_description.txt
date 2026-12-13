@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture è un selettore di colori, un rilevatore di colori e un creatore di palette per il tuo telefono. Punta la fotocamera su qualsiasi oggetto, oppure apri una foto, e vedi subito il nome del colore e i suoi codici HEX, RGB, HSV e HSL. Salva i colori che ti piacciono e crea palette per il tuo prossimo progetto.
+
+Niente pubblicità. Nessun account. Design semplice e rilassante.
+
+RICONOSCI I COLORI CON LA FOTOCAMERA
+• Selettore di colori dal vivo: inquadra con il mirino e leggi in tempo reale il nome e il codice del colore
+• Pizzica per ingrandire i piccoli dettagli
+• Cambia la dimensione e la forma del mirino
+• Ogni risultato mostra quanto il nome è vicino al colore reale
+
+SCEGLI I COLORI DALLE FOTO
+• Apri qualsiasi immagine dalla galleria e tocca per campionare un colore, come con un contagocce
+• Condividi un'immagine da un'altra app direttamente nel selettore di colori
+• Raccogli più colori da una sola foto e conservali come palette
+
+NOMI E CODICI DEI COLORI
+• Più di 1.000 nomi di colori
+• Valori HEX, RGB, HSV e HSL, pronti da copiare
+• Cerca i colori per nome o per codice HEX
+• Contrasto con testo bianco e nero
+• Colori simili, sfumature, tinte e toni
+
+GENERATORE DI PALETTE
+• Idee di armonia dei colori: complementari, analoghi, triadici, complementari divisi, tetradici e quadrati
+• Palette con nomi, tag e note
+• Riordina, modifica e rimuovi i colori
+• Copia tutti i valori HEX, oppure esporta una palette come variabili CSS o CSV
+
+ALTRI STRUMENTI
+• Slider colore: mescola un colore con gli slider RGB, HSL, HSV o CMYK e guarda il suo nome in tempo reale
+• Potenziamento per daltonici: una vista fotocamera dal vivo che rende i colori più facili da distinguere (Android 13 e versioni successive)
+• Tema chiaro e scuro
+• 34 lingue
+
+PER CHI È
+• Designer e artisti: cattura i colori del mondo e trasformali in palette
+• Sviluppatori web e app: ottieni i codici HEX e RGB e copia il CSS con un tocco
+• Casa e fai da te: trova il nome e il codice del colore di una parete, di un tessuto o di un oggetto e portalo con te in negozio come riferimento
+• Persone daltoniche: leggi il nome di un colore che non riesci a distinguere
+• Chiunque si chieda «che colore è questo?»
+
+PRIVACY
+• I fotogrammi della fotocamera e le foto vengono elaborati sul tuo dispositivo e non vengono mai caricati
+• I colori e le palette salvati restano sul tuo dispositivo
+• Nessun account e nessun accesso
+• L'app raccoglie statistiche d'uso anonime per aiutarci a migliorarla
+
+Nota: i colori sono solo di riferimento. La fotocamera, la luce e lo schermo cambiano l'aspetto di un colore, quindi i risultati possono differire dall'oggetto reale.

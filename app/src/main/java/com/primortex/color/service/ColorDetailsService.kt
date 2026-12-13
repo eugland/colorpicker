@@ -26,7 +26,10 @@ data class ColorDetails(
     val squares: List<Int>,
     val tints: List<Int>,
     val shades: List<Int>,
-    val tones: List<Int>
+    val tones: List<Int>,
+
+    /** How close [name] is to the color, from 0 to 100. */
+    val matchPercent: Int = 100
 )
 
 @Singleton
@@ -77,7 +80,8 @@ class ColorDetailsService @Inject constructor(
             squares = squares,
             tints = tints,
             shades = shades,
-            tones = tones
+            tones = tones,
+            matchPercent = colorService.matchPercentFromArgb(argb)
         )
     }
 

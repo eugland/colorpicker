@@ -1,5 +1,6 @@
 package com.primortex.color.features.colordetails
 
+import android.os.Build
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -23,7 +24,13 @@ fun ColorDetailsRoute(
     LaunchedEffect(viewModel, clipboard, snackbarController) {
         viewModel.effects.collectLatest { effect ->
             when (effect) {
-                is ColorDetailsEffect.CopyHex -> clipboard.setText(AnnotatedString(effect.hex))
+                is ColorDetailsEffect.CopyText -> {
+                    clipboard.setText(AnnotatedString(effect.text))
+                    // Android 13+ shows its own clipboard preview; a second message is noise.
+                    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
+                        snackbarController.showMessage(effect.confirmation)
+                    }
+                }
                 is ColorDetailsEffect.ShowMessage -> snackbarController.showMessage(effect.message)
             }
         }

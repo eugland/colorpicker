@@ -113,6 +113,11 @@ fun ColorDetailsBottomSheet(
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         fontFamily = FontFamily.Monospace
                     )
+                    Text(
+                        stringResource(R.string.color_match_percent, details.matchPercent),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
 
                 IconButton(

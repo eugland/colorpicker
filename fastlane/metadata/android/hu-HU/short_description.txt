@@ -1,0 +1,1 @@
+Ismerd fel a színeket kamerával vagy fotóról. Színnév, HEX, RGB. Palettamentés.

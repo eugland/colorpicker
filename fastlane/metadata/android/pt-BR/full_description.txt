@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture é um seletor de cores, detector de cores e criador de paletas para o seu celular. Aponte a câmera para qualquer objeto, ou abra uma foto, e veja de uma vez o nome da cor e os códigos HEX, RGB, HSV e HSL. Salve as cores de que você gosta e monte paletas para o seu próximo projeto.
+
+Sem anúncios. Sem conta. Design simples e tranquilo.
+
+IDENTIFIQUE CORES COM A CÂMERA
+• Seletor de cores ao vivo: mire a cruz e leia o nome e o código da cor em tempo real
+• Use o gesto de pinça para dar zoom em pequenos detalhes
+• Mude o tamanho e o formato da cruz
+• Cada resultado mostra o quanto o nome se aproxima da cor real
+
+SELECIONE CORES EM FOTOS
+• Abra qualquer imagem da galeria e toque para amostrar uma cor, como um conta-gotas
+• Compartilhe uma imagem de outro app direto para o seletor de cores
+• Reúna várias cores de uma foto e guarde-as como paleta
+
+NOMES E CÓDIGOS DE CORES
+• Mais de 1.000 nomes de cores
+• Valores HEX, RGB, HSV e HSL prontos para copiar
+• Pesquise cores por nome ou código HEX
+• Contraste com texto branco e preto
+• Cores semelhantes, sombras, tons claros e tons
+
+GERADOR DE PALETAS
+• Ideias de harmonia de cores: complementar, análoga, triádica, complementar dividida, tetrádica e quadrada
+• Paletas com nomes, tags e anotações
+• Reordene, edite e remova cores
+• Copie todos os valores HEX ou exporte uma paleta como variáveis CSS ou CSV
+
+MAIS FERRAMENTAS
+• Controle deslizante de cor: misture uma cor com controles RGB, HSL, HSV ou CMYK e veja o nome ao vivo
+• Realce para daltonismo: uma visualização ao vivo da câmera que facilita distinguir as cores (Android 13 e posterior)
+• Tema claro e escuro
+• 34 idiomas
+
+PARA QUEM É
+• Designers e artistas: capture cores do mundo e transforme-as em paletas
+• Desenvolvedores web e de apps: obtenha códigos HEX e RGB e copie CSS com um toque
+• Casa e faça você mesmo: encontre o nome e o código da cor de uma parede, tecido ou objeto e leve para a loja como referência
+• Pessoas com daltonismo: leia o nome de uma cor que você não consegue distinguir
+• Qualquer pessoa que pergunta "que cor é essa?"
+
+PRIVACIDADE
+• Quadros da câmera e fotos são processados no seu dispositivo e nunca são enviados
+• Cores e paletas salvas ficam no seu dispositivo
+• Sem conta e sem login
+• O app coleta estatísticas de uso anônimas para nos ajudar a melhorá-lo
+
+Observação: as cores são apenas para referência. A câmera, a luz e a tela mudam a aparência de uma cor, então os resultados podem diferir do objeto real.

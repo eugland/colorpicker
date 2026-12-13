@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture est un sélecteur de couleur, un détecteur de couleur et un créateur de palettes pour votre téléphone. Pointez l'appareil photo vers n'importe quel objet, ou ouvrez une photo, et voyez aussitôt le nom de la couleur et ses codes HEX, RGB, HSV et HSL. Enregistrez les couleurs que vous aimez et créez des palettes pour votre prochain projet.
+
+Sans publicité. Sans compte. Un design simple et apaisant.
+
+IDENTIFIER LES COULEURS AVEC L'APPAREIL PHOTO
+• Sélecteur de couleur en direct : visez avec le réticule et lisez le nom et le code de la couleur en temps réel
+• Pincez pour zoomer sur les petits détails
+• Modifiez la taille et la forme du réticule
+• Chaque résultat indique à quel point le nom est proche de la vraie couleur
+
+PRÉLEVER DES COULEURS DANS VOS PHOTOS
+• Ouvrez n'importe quelle image de votre galerie et touchez pour prélever une couleur, comme avec une pipette
+• Partagez une image depuis une autre application directement vers le sélecteur de couleur
+• Récupérez plusieurs couleurs d'une même photo et conservez-les sous forme de palette
+
+NOMS ET CODES DES COULEURS
+• Plus de 1 000 noms de couleurs
+• Valeurs HEX, RGB, HSV et HSL, prêtes à copier
+• Recherchez les couleurs par nom ou par code HEX
+• Contraste avec du texte blanc et noir
+• Couleurs similaires, nuances, teintes et tons
+
+GÉNÉRATEUR DE PALETTES
+• Idées d'harmonies de couleurs : complémentaires, analogues, triadiques, complémentaires adjacentes, tétradiques et carrées
+• Palettes avec noms, étiquettes et notes
+• Réorganisez, modifiez et supprimez des couleurs
+• Copiez toutes les valeurs HEX, ou exportez une palette en variables CSS ou en CSV
+
+PLUS D'OUTILS
+• Curseur de couleur : mélangez une couleur avec des curseurs RGB, HSL, HSV ou CMYK et voyez son nom en direct
+• Amplificateur pour daltonisme : une vue caméra en direct qui aide à mieux distinguer les couleurs (Android 13 et versions ultérieures)
+• Thème clair et thème sombre
+• 34 langues
+
+À QUI S'ADRESSE-T-ELLE ?
+• Designers et artistes : capturez les couleurs du monde qui vous entoure et transformez-les en palettes
+• Développeurs web et d'applications : obtenez les codes HEX et RGB et copiez le CSS en un geste
+• Maison et bricolage : trouvez le nom et le code de la couleur d'un mur, d'un tissu ou d'un objet et emportez-les en magasin comme référence
+• Personnes daltoniennes : lisez le nom d'une couleur que vous ne distinguez pas
+• Toute personne qui se demande « de quelle couleur est-ce ? »
+
+CONFIDENTIALITÉ
+• Les images de la caméra et les photos sont traitées sur votre appareil et ne sont jamais envoyées
+• Les couleurs et palettes enregistrées restent sur votre appareil
+• Aucun compte ni connexion
+• L'application collecte des statistiques d'utilisation anonymes pour nous aider à l'améliorer
+
+Remarque : les couleurs sont données à titre indicatif. L'appareil photo, la lumière et l'écran modifient l'apparence d'une couleur, les résultats peuvent donc différer de l'objet réel.

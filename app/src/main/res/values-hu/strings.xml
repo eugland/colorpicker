@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">szín</string>
+    <string name="app_name">Színválasztó</string>
 
     <string name="back">Vissza</string>
     <string name="clear">Törlés</string>
@@ -13,15 +13,13 @@
 
     <string name="more_options">További lehetőségek</string>
     <string name="palette">Paletta</string>
-    <string name="camera">Picker</string>
-    <string name="explore">Felfedezés</string>
+    <string name="camera">Színválasztó</string>
 
     <string name="follows_your_device_language">A készülék nyelvét követi</string>
     <string name="choose_language">Nyelv kiválasztása</string>
     <string name="choose_language_description">Válaszd ki az alkalmazásban használt nyelvet.</string>
 
     <string name="recent_colors">Legutóbbi színek</string>
-    <string name="view_more">Továbbiak</string>
     <string name="show_less">Kevesebb</string>
     <string name="show_more">Több</string>
 
@@ -42,7 +40,7 @@
     <string name="picker_sensitivity_medium">Közepes</string>
     <string name="picker_sensitivity_high">Magas</string>
 
-    <string name="language_system_default">System default</string>
+    <string name="language_system_default">Rendszer alapértelmezett</string>
 
     <string name="language_english">English</string>
     <string name="language_spanish">Español</string>
@@ -98,6 +96,7 @@
     <string name="color_slider">Színcsúszka</string>
     <string name="removed_from_my_colors">Eltávolítva a Saját színekből</string>
     <string name="saved_to_my_colors">Elmentve a Saját színekhez</string>
+    <string name="my_colors">Saját színek</string>
     <string name="no_palettes_available">Nincs elérhető paletta. Előbb hozz létre egyet.</string>
     <string name="add_to_palette">Hozzáadás a palettához</string>
     <string name="palette_scheme_square">Négyzetes paletta</string>
@@ -133,13 +132,10 @@
     <string name="similar_colors">Hasonló színek</string>
 
     <string name="pick_color_here_description">Érintse meg az élő színválasztáshoz</string>
-    <string name="from_album">Albumból</string>
     <string name="from_album_subtitle">Válassz fotóból</string>
     <string name="from_gallery">Galériából</string>
-    <string name="tools">Eszközök</string>
     <string name="color_slider_description">Állítsd az RGB-t vagy HSL-t, és nézd az élő neveket és HEX-et. Ments vagy építs palettákat.</string>
     <string name="color_blind_enhancer_description">Élő kameranézet színlátási problémákhoz igazítva</string>
-    <string name="open">Megnyitás</string>
 
     <string name="filter_selector_label">Szűrő</string>
     <string name="settings_title">Beállítások</string>
@@ -170,8 +166,7 @@
     <string name="rate_us_description">Adj gyors értékelést a Play Áruházban.</string>
 
     <string name="share_app_text">Nézze meg a Color Picker alkalmazást a Google Playen: %1$s</string>
-    <string name="camera_title">Picker</string>
-    <string name="camera_intro">Válassz színeket élőben vagy fotóról. Koppints bármely mintára a másoláshoz.</string>
+    <string name="camera_title">Színválasztó</string>
 
     <string name="photo_picking">Fotó kiválasztása</string>
     <string name="more_info">További info</string>
@@ -205,7 +200,6 @@
 
     <string name="no_matching_colors">Nincs megfelelő szín</string>
     <string name="palette_bar_clear">Paletta törlése</string>
-    <string name="palette_bar_palette">Paletta</string>
     <string name="palette_bar_add_color">Szín hozzáadása</string>
     <string name="palette_details">Paletta részletei</string>
     <string name="palette_missing">Ez a paletta már nem elérhető.</string>
@@ -214,12 +208,14 @@
     <string name="palette_description_label">Leírás</string>
     <string name="copy_all_hex">HEX másolása</string>
     <string name="export_css">CSS másolása</string>
-    <string name="view_more_indicator">Továbbiak ›</string>
     <string name="save_changes">Változások mentése</string>
     <string name="edit_palette">Szerkesztés</string>
     <string name="palette_updated">Paletta frissítve</string>
     <string name="copied_all_hex">Összes HEX érték másolva</string>
     <string name="exported_css">A CSS a vágólapra másolva</string>
+    <string name="export_csv">CSV másolása</string>
+    <string name="exported_csv">A CSV a vágólapra másolva</string>
+    <string name="color_match_percent">%1$d%%-os egyezés</string>
     <string name="splash_loading_message">Paletta előkészítése…</string>
     <string name="create_new_palette">Új paletta létrehozása</string>
     <string name="palette_name_with_color">%1$s paletta</string>
@@ -237,7 +233,6 @@
     <string name="magenta_label">Magenta</string>
     <string name="value_label">Érték</string>
     <string name="cmyk_label">CMYK</string>
-    <string name="pick_color_here">Kezdje el a kiválasztást!</string>
     <string name="color_blind_enhancer">Színtévesztés javítása</string>
     <string name="color_blind_enhancer_title">Színtévesztés javítása</string>
     <string name="monochrome_mode">Monokróm mód</string>

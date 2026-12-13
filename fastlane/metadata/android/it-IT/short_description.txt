@@ -1,0 +1,1 @@
+Riconosci i colori con fotocamera o foto. Nome, HEX, RGB. Salva le palette.

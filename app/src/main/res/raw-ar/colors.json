@@ -1,214 +1,214 @@
 [
     {
-        "name":  "Absolute Zero",
+        "name":  "الصفر المطلق",
         "hex":  "#0048BA"
     },
     {
-        "name":  "Acid",
+        "name":  "أخضر حمضي",
         "hex":  "#B0BF1A"
     },
     {
-        "name":  "Aero",
+        "name":  "إيرو",
         "hex":  "#7CB9E8"
     },
     {
-        "name":  "Air Superiority أزرق",
+        "name":  "أزرق التفوق الجوي",
         "hex":  "#72A0C1"
     },
     {
-        "name":  "Alabaster",
+        "name":  "المرمر",
         "hex":  "#EDEAE0"
     },
     {
-        "name":  "Alice أزرق",
+        "name":  "أزرق أليس",
         "hex":  "#F0F8FF"
     },
     {
-        "name":  "Alloy برتقالي",
+        "name":  "برتقالي معدني",
         "hex":  "#C46210"
     },
     {
-        "name":  "Almond",
+        "name":  "لوزي",
         "hex":  "#EFDECD"
     },
     {
-        "name":  "Amber",
+        "name":  "عنبري",
         "hex":  "#FFBF00"
     },
     {
-        "name":  "Amethyst",
+        "name":  "جمشتي",
         "hex":  "#9966CC"
     },
     {
-        "name":  "Anti Flash أبيض",
+        "name":  "أبيض مضاد للوميض",
         "hex":  "#F2F3F4"
     },
     {
-        "name":  "Antique Brass",
+        "name":  "نحاسي أصفر عتيق",
         "hex":  "#CD9575"
     },
     {
-        "name":  "Antique Bronze",
+        "name":  "برونزي عتيق",
         "hex":  "#665D1E"
     },
     {
-        "name":  "Antique Fuchsia",
+        "name":  "فوشيا عتيق",
         "hex":  "#915C83"
     },
     {
-        "name":  "Antique Ruby",
+        "name":  "ياقوتي عتيق",
         "hex":  "#841B2D"
     },
     {
-        "name":  "Antique أبيض",
+        "name":  "أبيض عتيق",
         "hex":  "#FAEBD7"
     },
     {
-        "name":  "Ao إنجليزي",
+        "name":  "أخضر آو إنجليزي",
         "hex":  "#008000"
     },
     {
-        "name":  "Apple أخضر",
+        "name":  "أخضر تفاحي",
         "hex":  "#8DB600"
     },
     {
-        "name":  "Apricot",
+        "name":  "مشمشي",
         "hex":  "#FBCEB1"
     },
     {
-        "name":  "Aqua",
+        "name":  "أزرق مائي",
         "hex":  "#00FFFF"
     },
     {
-        "name":  "Aquamarine",
+        "name":  "زبرجدي",
         "hex":  "#7FFFD4"
     },
     {
-        "name":  "Arctic Lime",
+        "name":  "ليموني قطبي",
         "hex":  "#D0FF14"
     },
     {
-        "name":  "Army أخضر",
+        "name":  "أخضر عسكري",
         "hex":  "#4B5320"
     },
     {
-        "name":  "Artichoke",
+        "name":  "خرشوفي",
         "hex":  "#8F9779"
     },
     {
-        "name":  "Arylide أصفر",
+        "name":  "أصفر أريليد",
         "hex":  "#E9D66B"
     },
     {
-        "name":  "Ash رمادي",
+        "name":  "رمادي رماد",
         "hex":  "#B2BEB5"
     },
     {
-        "name":  "Asparagus",
+        "name":  "هليوني",
         "hex":  "#87A96B"
     },
     {
-        "name":  "Atomic Tangerine",
+        "name":  "يوسفي ذري",
         "hex":  "#FF9966"
     },
     {
-        "name":  "Auburn",
+        "name":  "كستنائي محمر",
         "hex":  "#A52A2A"
     },
     {
-        "name":  "Aureolin",
+        "name":  "أصفر أوريولين",
         "hex":  "#FDEE00"
     },
     {
-        "name":  "Avocado",
+        "name":  "أفوكادو",
         "hex":  "#568203"
     },
     {
-        "name":  "Azure",
+        "name":  "لازوردي",
         "hex":  "#007FFF"
     },
     {
-        "name":  "B Dazzled أزرق",
+        "name":  "أزرق مبهر",
         "hex":  "#2E5894"
     },
     {
-        "name":  "Baby أزرق",
+        "name":  "أزرق طفولي",
         "hex":  "#89CFF0"
     },
     {
-        "name":  "Baby أزرق Eyes",
+        "name":  "أزرق عيون الطفل",
         "hex":  "#A1CAF1"
     },
     {
-        "name":  "Baby وردي",
+        "name":  "وردي طفولي",
         "hex":  "#F4C2C2"
     },
     {
-        "name":  "Baker Miller وردي",
+        "name":  "وردي بيكر ميلر",
         "hex":  "#FF91AF"
     },
     {
-        "name":  "Banana Mania",
+        "name":  "موز مانيا",
         "hex":  "#FAE7B5"
     },
     {
-        "name":  "Barbie وردي",
+        "name":  "وردي باربي",
         "hex":  "#E94196"
     },
     {
-        "name":  "Barbie وردي Pantone",
+        "name":  "وردي باربي (بانتون)",
         "hex":  "#E0218A"
     },
     {
-        "name":  "Barn أحمر",
+        "name":  "أحمر إسطبل",
         "hex":  "#7C0A02"
     },
     {
-        "name":  "Battleship رمادي",
+        "name":  "رمادي بارجة حربية",
         "hex":  "#848482"
     },
     {
-        "name":  "Beau أزرق",
+        "name":  "أزرق بو",
         "hex":  "#BCD4E6"
     },
     {
-        "name":  "Beaver",
+        "name":  "قندسي",
         "hex":  "#9F8170"
     },
     {
-        "name":  "Beige",
+        "name":  "بيج",
         "hex":  "#F5F5DC"
     },
     {
-        "name":  "Big Dip O Rsquo Ruby",
+        "name":  "ياقوتي كبير",
         "hex":  "#9C2542"
     },
     {
-        "name":  "Bisque",
+        "name":  "بسكويتي",
         "hex":  "#FFE4C4"
     },
     {
-        "name":  "Bistre",
+        "name":  "بيستر",
         "hex":  "#3D2B1F"
     },
     {
-        "name":  "Bistre بني",
+        "name":  "بني بيستر",
         "hex":  "#967117"
     },
     {
-        "name":  "Bitter Lemon",
+        "name":  "ليموني مر",
         "hex":  "#CAE00D"
     },
     {
-        "name":  "Bitter Lime",
+        "name":  "أخضر ليموني مر",
         "hex":  "#BFFF00"
     },
     {
-        "name":  "Bittersweet",
+        "name":  "حلو ومر",
         "hex":  "#FE6F5E"
     },
     {
-        "name":  "Bittersweet Shimmer",
+        "name":  "حلو ومر لامع",
         "hex":  "#BF4F51"
     },
     {
@@ -216,7 +216,7 @@
         "hex":  "#000000"
     },
     {
-        "name":  "أسود Bean",
+        "name":  "أسود فاصولياء",
         "hex":  "#3D0C02"
     },
     {
@@ -228,39 +228,39 @@
         "hex":  "#3B2F2F"
     },
     {
-        "name":  "أسود Coral",
+        "name":  "أسود مرجاني",
         "hex":  "#54626F"
     },
     {
-        "name":  "أسود Olive",
+        "name":  "أسود زيتوني",
         "hex":  "#3B3C36"
     },
     {
-        "name":  "أسود Shadows",
+        "name":  "أسود ظليل",
         "hex":  "#BFAFB2"
     },
     {
-        "name":  "Blanched Almond",
+        "name":  "لوزي مقشر",
         "hex":  "#FFEBCD"
     },
     {
-        "name":  "Blast Off Bronze",
+        "name":  "برونزي الإقلاع",
         "hex":  "#A57164"
     },
     {
-        "name":  "Bleu De France",
+        "name":  "أزرق فرنسا",
         "hex":  "#318CE7"
     },
     {
-        "name":  "Blizzard أزرق",
+        "name":  "أزرق عاصفة ثلجية",
         "hex":  "#ACE5EE"
     },
     {
-        "name":  "Blond",
+        "name":  "أشقر",
         "hex":  "#FAF0BE"
     },
     {
-        "name":  "Blood أحمر",
+        "name":  "أحمر دموي",
         "hex":  "#660000"
     },
     {
@@ -268,43 +268,43 @@
         "hex":  "#0000FF"
     },
     {
-        "name":  "أزرق Crayola",
+        "name":  "أزرق (كرايولا)",
         "hex":  "#1F75FE"
     },
     {
-        "name":  "أزرق Munsell",
+        "name":  "أزرق (مونسيل)",
         "hex":  "#0093AF"
     },
     {
-        "name":  "أزرق Ncs",
+        "name":  "أزرق (NCS)",
         "hex":  "#0087BD"
     },
     {
-        "name":  "أزرق Pantone",
+        "name":  "أزرق (بانتون)",
         "hex":  "#0018A8"
     },
     {
-        "name":  "أزرق Pigment",
+        "name":  "أزرق (صبغة)",
         "hex":  "#333399"
     },
     {
-        "name":  "أزرق Ryb",
+        "name":  "أزرق (RYB)",
         "hex":  "#0247FE"
     },
     {
-        "name":  "أزرق Bell",
+        "name":  "أزرق جرسي",
         "hex":  "#A2A2D0"
     },
     {
-        "name":  "أزرق Jeans",
+        "name":  "أزرق جينز",
         "hex":  "#5DADEC"
     },
     {
-        "name":  "أزرق Sapphire",
+        "name":  "أزرق ياقوتي",
         "hex":  "#126180"
     },
     {
-        "name":  "أزرق Yonder",
+        "name":  "أزرق الأفق البعيد",
         "hex":  "#5072A7"
     },
     {
@@ -312,11 +312,11 @@
         "hex":  "#6699CC"
     },
     {
-        "name":  "أزرق أخضر",
+        "name":  "أزرق مخضر",
         "hex":  "#0D98BA"
     },
     {
-        "name":  "أزرق أخضر Color Wheel",
+        "name":  "أزرق مخضر (دولاب الألوان)",
         "hex":  "#064E40"
     },
     {
@@ -324,83 +324,83 @@
         "hex":  "#8A2BE2"
     },
     {
-        "name":  "أزرق بنفسجي Color Wheel",
+        "name":  "أزرق بنفسجي (دولاب الألوان)",
         "hex":  "#4D1A7F"
     },
     {
-        "name":  "أزرق بنفسجي Crayola",
+        "name":  "أزرق بنفسجي (كرايولا)",
         "hex":  "#7366BD"
     },
     {
-        "name":  "Bluetiful",
+        "name":  "أزرق رائع",
         "hex":  "#3C69E7"
     },
     {
-        "name":  "Blush",
+        "name":  "وردي خجول",
         "hex":  "#DE5D83"
     },
     {
-        "name":  "Bole",
+        "name":  "طين أرمني",
         "hex":  "#79443B"
     },
     {
-        "name":  "Bondi أزرق",
+        "name":  "أزرق بوندي",
         "hex":  "#0095B6"
     },
     {
-        "name":  "Bone",
+        "name":  "عاجي عظمي",
         "hex":  "#E3DAC9"
     },
     {
-        "name":  "Bottle أخضر",
+        "name":  "أخضر زجاجي",
         "hex":  "#006A4E"
     },
     {
-        "name":  "Brandy",
+        "name":  "براندي",
         "hex":  "#87413F"
     },
     {
-        "name":  "Brick أحمر",
+        "name":  "أحمر قرميدي",
         "hex":  "#CB4154"
     },
     {
-        "name":  "زاهٍ أخضر",
+        "name":  "أخضر ساطع",
         "hex":  "#66FF00"
     },
     {
-        "name":  "زاهٍ Lilac",
+        "name":  "ليلكي ساطع",
         "hex":  "#D891EF"
     },
     {
-        "name":  "زاهٍ maroon",
+        "name":  "كستنائي ساطع",
         "hex":  "#C32148"
     },
     {
-        "name":  "زاهٍ navy أزرق",
+        "name":  "أزرق كحلي ساطع",
         "hex":  "#1974D2"
     },
     {
-        "name":  "زاهٍ وردي",
+        "name":  "وردي ساطع",
         "hex":  "#FF007F"
     },
     {
-        "name":  "زاهٍ أصفر Crayola",
+        "name":  "أصفر ساطع (كرايولا)",
         "hex":  "#FFAA1D"
     },
     {
-        "name":  "Brilliant rose",
+        "name":  "وردي لامع",
         "hex":  "#FF55A3"
     },
     {
-        "name":  "Brink وردي",
+        "name":  "وردي حافة",
         "hex":  "#FB607F"
     },
     {
-        "name":  "British Racing أخضر",
+        "name":  "أخضر سباق بريطاني",
         "hex":  "#004225"
     },
     {
-        "name":  "Bronze",
+        "name":  "برونزي",
         "hex":  "#CD7F32"
     },
     {
@@ -408,327 +408,327 @@
         "hex":  "#88540B"
     },
     {
-        "name":  "بني Sugar",
+        "name":  "سكر بني",
         "hex":  "#AF6E4D"
     },
     {
-        "name":  "Brunswick أخضر",
+        "name":  "أخضر برونزويك",
         "hex":  "#1B4D3E"
     },
     {
-        "name":  "Bubbles",
+        "name":  "فقاعات",
         "hex":  "#E7FEFF"
     },
     {
-        "name":  "Bud أخضر",
+        "name":  "أخضر برعمي",
         "hex":  "#7BB661"
     },
     {
-        "name":  "Buff",
+        "name":  "بيج مصفر",
         "hex":  "#F0DC82"
     },
     {
-        "name":  "Burgundy",
+        "name":  "بورغندي",
         "hex":  "#800020"
     },
     {
-        "name":  "Burlywood",
+        "name":  "خشبي بُرلي",
         "hex":  "#DEB887"
     },
     {
-        "name":  "Burnished بني",
+        "name":  "بني مصقول",
         "hex":  "#A17A74"
     },
     {
-        "name":  "Burnt برتقالي",
+        "name":  "برتقالي محروق",
         "hex":  "#CC5500"
     },
     {
-        "name":  "Burnt Sienna",
+        "name":  "سيينا محروق",
         "hex":  "#E97451"
     },
     {
-        "name":  "Burnt Umber",
+        "name":  "أمبر محروق",
         "hex":  "#8A3324"
     },
     {
-        "name":  "Byzantine",
+        "name":  "بيزنطي",
         "hex":  "#BD33A4"
     },
     {
-        "name":  "Byzantium",
+        "name":  "بيزنطة",
         "hex":  "#702963"
     },
     {
-        "name":  "Cadet",
+        "name":  "كاديت",
         "hex":  "#536872"
     },
     {
-        "name":  "Cadet أزرق",
+        "name":  "أزرق كاديت",
         "hex":  "#5F9EA0"
     },
     {
-        "name":  "Cadet أزرق Crayola",
+        "name":  "أزرق كاديت (كرايولا)",
         "hex":  "#A9B2C3"
     },
     {
-        "name":  "Cadet رمادي",
+        "name":  "رمادي كاديت",
         "hex":  "#91A3B0"
     },
     {
-        "name":  "Cadmium أخضر",
+        "name":  "أخضر كادميوم",
         "hex":  "#006B3C"
     },
     {
-        "name":  "Cadmium برتقالي",
+        "name":  "برتقالي كادميوم",
         "hex":  "#ED872D"
     },
     {
-        "name":  "Cadmium أحمر",
+        "name":  "أحمر كادميوم",
         "hex":  "#E30022"
     },
     {
-        "name":  "Cadmium أصفر",
+        "name":  "أصفر كادميوم",
         "hex":  "#FFF600"
     },
     {
-        "name":  "Café Au Lait",
+        "name":  "قهوة بالحليب",
         "hex":  "#A67B5B"
     },
     {
-        "name":  "Café Noir",
+        "name":  "قهوة سوداء",
         "hex":  "#4B3621"
     },
     {
-        "name":  "Cal Poly Pomona أخضر",
+        "name":  "أخضر كال بولي بوموما",
         "hex":  "#1E4D2B"
     },
     {
-        "name":  "Cambridge أزرق",
+        "name":  "أزرق كامبريدج",
         "hex":  "#A3C1AD"
     },
     {
-        "name":  "Camel",
+        "name":  "جملي",
         "hex":  "#C19A6B"
     },
     {
-        "name":  "Cameo وردي",
+        "name":  "وردي كاميو",
         "hex":  "#EFBBCC"
     },
     {
-        "name":  "Canary",
+        "name":  "كناري",
         "hex":  "#FFFF99"
     },
     {
-        "name":  "Canary أصفر",
+        "name":  "أصفر كناري",
         "hex":  "#FFEF00"
     },
     {
-        "name":  "Candy Apple أحمر",
+        "name":  "أحمر تفاحة الحلوى",
         "hex":  "#FF0800"
     },
     {
-        "name":  "Candy وردي",
+        "name":  "وردي حلوى",
         "hex":  "#E4717A"
     },
     {
-        "name":  "Capri",
+        "name":  "كابري",
         "hex":  "#00BFFF"
     },
     {
-        "name":  "Caput Mortuum",
+        "name":  "كابوت مورتوم",
         "hex":  "#592720"
     },
     {
-        "name":  "Cardinal",
+        "name":  "قرمزي كاردينال",
         "hex":  "#C41E3A"
     },
     {
-        "name":  "Caribbean أخضر",
+        "name":  "أخضر كاريبي",
         "hex":  "#00CC99"
     },
     {
-        "name":  "Carmine",
+        "name":  "كارمين",
         "hex":  "#960018"
     },
     {
-        "name":  "Carmine M Amp P",
+        "name":  "كارمين (إم آند بي)",
         "hex":  "#D70040"
     },
     {
-        "name":  "Carnation وردي",
+        "name":  "وردي قرنفلي",
         "hex":  "#FFA6C9"
     },
     {
-        "name":  "Carnelian",
+        "name":  "عقيقي",
         "hex":  "#B31B1B"
     },
     {
-        "name":  "Carolina أزرق",
+        "name":  "أزرق كارولاينا",
         "hex":  "#56A0D3"
     },
     {
-        "name":  "Carrot برتقالي",
+        "name":  "برتقالي جزري",
         "hex":  "#ED9121"
     },
     {
-        "name":  "Castleton أخضر",
+        "name":  "أخضر كاسلتون",
         "hex":  "#00563F"
     },
     {
-        "name":  "Catawba",
+        "name":  "كاتوبا",
         "hex":  "#703642"
     },
     {
-        "name":  "Cedar Chest",
+        "name":  "صندوق أرز",
         "hex":  "#C95A49"
     },
     {
-        "name":  "Celadon",
+        "name":  "سلادوني",
         "hex":  "#ACE1AF"
     },
     {
-        "name":  "Celadon أزرق",
+        "name":  "أزرق سلادوني",
         "hex":  "#007BA7"
     },
     {
-        "name":  "Celadon أخضر",
+        "name":  "أخضر سلادوني",
         "hex":  "#2F847C"
     },
     {
-        "name":  "Celeste",
+        "name":  "سماوي سيليست",
         "hex":  "#B2FFFF"
     },
     {
-        "name":  "Celtic أزرق",
+        "name":  "أزرق سلتي",
         "hex":  "#246BCE"
     },
     {
-        "name":  "Cerise",
+        "name":  "كرزي",
         "hex":  "#DE3163"
     },
     {
-        "name":  "Cerulean",
+        "name":  "سماوي",
         "hex":  "#007BA7"
     },
     {
-        "name":  "Cerulean Crayola",
+        "name":  "سماوي (كرايولا)",
         "hex":  "#1DACD6"
     },
     {
-        "name":  "Cerulean أزرق",
+        "name":  "أزرق سيرولين",
         "hex":  "#2A52BE"
     },
     {
-        "name":  "Cerulean Frost",
+        "name":  "سماوي صقيعي",
         "hex":  "#6D9BC3"
     },
     {
-        "name":  "CG أزرق",
+        "name":  "أزرق (CG)",
         "hex":  "#007AA5"
     },
     {
-        "name":  "CG أحمر",
+        "name":  "أحمر (CG)",
         "hex":  "#E03C31"
     },
     {
-        "name":  "Champagne",
+        "name":  "شمبانيا",
         "hex":  "#F7E7CE"
     },
     {
-        "name":  "Champagne وردي",
+        "name":  "وردي شمبانيا",
         "hex":  "#F1DDCF"
     },
     {
-        "name":  "Charcoal",
+        "name":  "فحمي",
         "hex":  "#36454F"
     },
     {
-        "name":  "Charleston أخضر",
+        "name":  "أخضر تشارلستون",
         "hex":  "#232B2B"
     },
     {
-        "name":  "Charm وردي",
+        "name":  "وردي ساحر",
         "hex":  "#E68FAC"
     },
     {
-        "name":  "Chartreuse Traditional",
+        "name":  "شارتروز (تقليدي)",
         "hex":  "#DFFF00"
     },
     {
-        "name":  "Chartreuse Web",
+        "name":  "شارتروز (ويب)",
         "hex":  "#7FFF00"
     },
     {
-        "name":  "Cherry Blossom وردي",
+        "name":  "وردي زهر الكرز",
         "hex":  "#FFB7C5"
     },
     {
-        "name":  "Chestnut",
+        "name":  "كستنائي",
         "hex":  "#954535"
     },
     {
-        "name":  "China وردي",
+        "name":  "وردي صيني",
         "hex":  "#DE6FA1"
     },
     {
-        "name":  "China rose",
+        "name":  "ورد صيني",
         "hex":  "#A8516E"
     },
     {
-        "name":  "Chinese أحمر",
+        "name":  "أحمر صيني",
         "hex":  "#AA381E"
     },
     {
-        "name":  "Chinese بنفسجي",
+        "name":  "بنفسجي صيني",
         "hex":  "#856088"
     },
     {
-        "name":  "Chinese أصفر",
+        "name":  "أصفر صيني",
         "hex":  "#FFB200"
     },
     {
-        "name":  "شوكولاتة Traditional",
+        "name":  "شوكولاتة (تقليدي)",
         "hex":  "#7B3F00"
     },
     {
-        "name":  "شوكولاتة Web",
+        "name":  "شوكولاتة (ويب)",
         "hex":  "#D2691E"
     },
     {
-        "name":  "Chrome أصفر",
+        "name":  "أصفر كروم",
         "hex":  "#FFA700"
     },
     {
-        "name":  "Cinereous",
+        "name":  "سينيريوس",
         "hex":  "#98817B"
     },
     {
-        "name":  "Cinnabar",
+        "name":  "زنجفر",
         "hex":  "#E34234"
     },
     {
-        "name":  "Cinnamon Satin",
+        "name":  "قرفة ساتان",
         "hex":  "#CD607E"
     },
     {
-        "name":  "Citrine",
+        "name":  "أصفر ستريني",
         "hex":  "#E4D00A"
     },
     {
-        "name":  "Citron",
+        "name":  "أصفر ليموني حامض",
         "hex":  "#9FA91F"
     },
     {
-        "name":  "Claret",
+        "name":  "أحمر كلاريت",
         "hex":  "#7F1734"
     },
     {
-        "name":  "Cobalt أزرق",
+        "name":  "أزرق كوبالتي",
         "hex":  "#0047AB"
     },
     {
-        "name":  "Cocoa بني",
+        "name":  "بني كاكاو",
         "hex":  "#D2691E"
     },
     {
@@ -736,615 +736,615 @@
         "hex":  "#6F4E37"
     },
     {
-        "name":  "Columbia أزرق",
+        "name":  "أزرق كولومبيا",
         "hex":  "#B9D9EB"
     },
     {
-        "name":  "Congo وردي",
+        "name":  "وردي الكونغو",
         "hex":  "#F88379"
     },
     {
-        "name":  "Cool رمادي",
+        "name":  "رمادي بارد",
         "hex":  "#8C92AC"
     },
     {
-        "name":  "Copper",
+        "name":  "نحاسي",
         "hex":  "#B87333"
     },
     {
-        "name":  "Copper Crayola",
+        "name":  "نحاسي (كرايولا)",
         "hex":  "#DA8A67"
     },
     {
-        "name":  "Copper Penny",
+        "name":  "نحاسي بنس",
         "hex":  "#AD6F69"
     },
     {
-        "name":  "Copper أحمر",
+        "name":  "أحمر نحاسي",
         "hex":  "#CB6D51"
     },
     {
-        "name":  "Copper rose",
+        "name":  "ورد نحاسي",
         "hex":  "#996666"
     },
     {
-        "name":  "Coquelicot",
+        "name":  "خشخاشي",
         "hex":  "#FF3800"
     },
     {
-        "name":  "Coral",
+        "name":  "مرجاني",
         "hex":  "#FF7F50"
     },
     {
-        "name":  "Coral وردي",
+        "name":  "وردي مرجاني",
         "hex":  "#F88379"
     },
     {
-        "name":  "Cordovan",
+        "name":  "قرطبي",
         "hex":  "#893F45"
     },
     {
-        "name":  "Corn",
+        "name":  "ذرة",
         "hex":  "#FBEC5D"
     },
     {
-        "name":  "Cornflower أزرق",
+        "name":  "أزرق عنبري",
         "hex":  "#6495ED"
     },
     {
-        "name":  "Cornsilk",
+        "name":  "حرير الذرة",
         "hex":  "#FFF8DC"
     },
     {
-        "name":  "Cosmic Cobalt",
+        "name":  "كوبالتي كوني",
         "hex":  "#2E2D88"
     },
     {
-        "name":  "Cosmic Latte",
+        "name":  "لاتيه كوني",
         "hex":  "#FFF8E7"
     },
     {
-        "name":  "Cosmos وردي",
+        "name":  "وردي كوني",
         "hex":  "#FEBCFF"
     },
     {
-        "name":  "Cotton Candy",
+        "name":  "غزل البنات",
         "hex":  "#FFBCD9"
     },
     {
-        "name":  "Coyote بني",
+        "name":  "بني ذئب البراري",
         "hex":  "#81613C"
     },
     {
-        "name":  "Cream",
+        "name":  "كريمي",
         "hex":  "#FFFDD0"
     },
     {
-        "name":  "Crimson",
+        "name":  "قرمزي",
         "hex":  "#DC143C"
     },
     {
-        "name":  "Cultured",
+        "name":  "مصقول",
         "hex":  "#F5F5F5"
     },
     {
-        "name":  "cyan",
+        "name":  "سماوي مزرق",
         "hex":  "#00FFFF"
     },
     {
-        "name":  "cyan Process",
+        "name":  "سماوي (CMYK)",
         "hex":  "#00B7EB"
     },
     {
-        "name":  "Cyber Grape",
+        "name":  "عنب سيبراني",
         "hex":  "#58427C"
     },
     {
-        "name":  "Cyber أصفر",
+        "name":  "أصفر سيبراني",
         "hex":  "#FFD300"
     },
     {
-        "name":  "Cyclamen",
+        "name":  "سيكلامين",
         "hex":  "#F56FA1"
     },
     {
-        "name":  "داكن أزرق رمادي",
+        "name":  "رمادي مزرق داكن",
         "hex":  "#666699"
     },
     {
-        "name":  "داكن بني",
+        "name":  "بني داكن",
         "hex":  "#654321"
     },
     {
-        "name":  "داكن Byzantium",
+        "name":  "بيزنطي داكن",
         "hex":  "#5D3954"
     },
     {
-        "name":  "داكن Cornflower أزرق",
+        "name":  "أزرق عنبري داكن",
         "hex":  "#26428B"
     },
     {
-        "name":  "داكن cyan",
+        "name":  "سماوي داكن",
         "hex":  "#008B8B"
     },
     {
-        "name":  "داكن electric أزرق",
+        "name":  "أزرق كهربائي داكن",
         "hex":  "#536878"
     },
     {
-        "name":  "داكن Goldenrod",
+        "name":  "ذهبي داكن",
         "hex":  "#B8860B"
     },
     {
-        "name":  "داكن أخضر",
+        "name":  "أخضر داكن",
         "hex":  "#013220"
     },
     {
-        "name":  "داكن أخضر X 11",
+        "name":  "أخضر داكن (X11)",
         "hex":  "#006400"
     },
     {
-        "name":  "داكن Jungle أخضر",
+        "name":  "أخضر أدغال داكن",
         "hex":  "#1A2421"
     },
     {
-        "name":  "داكن Khaki",
+        "name":  "كاكي داكن",
         "hex":  "#BDB76B"
     },
     {
-        "name":  "داكن Lava",
+        "name":  "حمم داكنة",
         "hex":  "#483C32"
     },
     {
-        "name":  "داكن Liver",
+        "name":  "كبدي داكن",
         "hex":  "#534B4F"
     },
     {
-        "name":  "داكن Liver Horses",
+        "name":  "كبدي داكن (خيول)",
         "hex":  "#543D37"
     },
     {
-        "name":  "داكن magenta",
+        "name":  "ماجنتا داكنة",
         "hex":  "#8B008B"
     },
     {
-        "name":  "داكن Medium رمادي",
+        "name":  "رمادي متوسط داكن",
         "hex":  "#A9A9A9"
     },
     {
-        "name":  "داكن Moss أخضر",
+        "name":  "أخضر طحلبي داكن",
         "hex":  "#4A5D23"
     },
     {
-        "name":  "داكن Olive أخضر",
+        "name":  "أخضر زيتوني داكن",
         "hex":  "#556B2F"
     },
     {
-        "name":  "داكن برتقالي",
+        "name":  "برتقالي داكن",
         "hex":  "#FF8C00"
     },
     {
-        "name":  "داكن Orchid",
+        "name":  "أوركيد داكن",
         "hex":  "#9932CC"
     },
     {
-        "name":  "داكن Pastel أخضر",
+        "name":  "أخضر باستيل داكن",
         "hex":  "#03C03C"
     },
     {
-        "name":  "داكن أرجواني",
+        "name":  "أرجواني داكن",
         "hex":  "#301934"
     },
     {
-        "name":  "داكن أحمر",
+        "name":  "أحمر داكن",
         "hex":  "#8B0000"
     },
     {
-        "name":  "داكن Salmon",
+        "name":  "سلموني داكن",
         "hex":  "#E9967A"
     },
     {
-        "name":  "داكن بحري أخضر",
+        "name":  "أخضر بحري داكن",
         "hex":  "#8FBC8F"
     },
     {
-        "name":  "داكن Sienna",
+        "name":  "سيينا داكن",
         "hex":  "#3C1414"
     },
     {
-        "name":  "داكن sky أزرق",
+        "name":  "أزرق سماوي داكن",
         "hex":  "#8CBED6"
     },
     {
-        "name":  "داكن Slate أزرق",
+        "name":  "أزرق أردوازي داكن",
         "hex":  "#483D8B"
     },
     {
-        "name":  "داكن Slate رمادي",
+        "name":  "رمادي أردوازي داكن",
         "hex":  "#2F4F4F"
     },
     {
-        "name":  "داكن ربيع أخضر",
+        "name":  "أخضر ربيعي داكن",
         "hex":  "#177245"
     },
     {
-        "name":  "داكن Turquoise",
+        "name":  "فيروزي داكن",
         "hex":  "#00CED1"
     },
     {
-        "name":  "داكن بنفسجي",
+        "name":  "بنفسجي داكن",
         "hex":  "#9400D3"
     },
     {
-        "name":  "Dartmouth أخضر",
+        "name":  "أخضر دارتموث",
         "hex":  "#00703C"
     },
     {
-        "name":  "Davy S رمادي",
+        "name":  "رمادي ديفي",
         "hex":  "#555555"
     },
     {
-        "name":  "عميق Cerise",
+        "name":  "كرزي عميق",
         "hex":  "#DA3287"
     },
     {
-        "name":  "عميق Champagne",
+        "name":  "شمبانيا عميق",
         "hex":  "#FAD6A5"
     },
     {
-        "name":  "عميق Chestnut",
+        "name":  "كستنائي عميق",
         "hex":  "#B94E48"
     },
     {
-        "name":  "عميق Fuchsia",
+        "name":  "فوشيا عميق",
         "hex":  "#C154C1"
     },
     {
-        "name":  "عميق Jungle أخضر",
+        "name":  "أخضر أدغال عميق",
         "hex":  "#004B49"
     },
     {
-        "name":  "عميق وردي",
+        "name":  "وردي عميق",
         "hex":  "#FF1493"
     },
     {
-        "name":  "عميق Saffron",
+        "name":  "زعفراني عميق",
         "hex":  "#FF9933"
     },
     {
-        "name":  "عميق sky أزرق",
+        "name":  "أزرق سماوي عميق",
         "hex":  "#00BFFF"
     },
     {
-        "name":  "عميق Space Sparkle",
+        "name":  "بريق الفضاء العميق",
         "hex":  "#4A646C"
     },
     {
-        "name":  "عميق Taupe",
+        "name":  "رمادي بني عميق",
         "hex":  "#7E5E60"
     },
     {
-        "name":  "Denim",
+        "name":  "دنيم",
         "hex":  "#1560BD"
     },
     {
-        "name":  "Denim أزرق",
+        "name":  "أزرق دنيم",
         "hex":  "#2243B6"
     },
     {
-        "name":  "Desert",
+        "name":  "صحراوي",
         "hex":  "#C19A6B"
     },
     {
-        "name":  "Desert Sand",
+        "name":  "رمل الصحراء",
         "hex":  "#EDC9AF"
     },
     {
-        "name":  "Dim رمادي",
+        "name":  "رمادي خافت",
         "hex":  "#696969"
     },
     {
-        "name":  "Dodger أزرق",
+        "name":  "أزرق دودجر",
         "hex":  "#1E90FF"
     },
     {
-        "name":  "Dogwood rose",
+        "name":  "ورد القرانيا",
         "hex":  "#D71868"
     },
     {
-        "name":  "Drab",
+        "name":  "بني باهت",
         "hex":  "#967117"
     },
     {
-        "name":  "Duke أزرق",
+        "name":  "أزرق ديوك",
         "hex":  "#00009C"
     },
     {
-        "name":  "Dutch أبيض",
+        "name":  "أبيض هولندي",
         "hex":  "#EFDFBB"
     },
     {
-        "name":  "Earth أصفر",
+        "name":  "أصفر ترابي",
         "hex":  "#E1A95F"
     },
     {
-        "name":  "Ebony",
+        "name":  "أبنوسي",
         "hex":  "#555D50"
     },
     {
-        "name":  "Ecru",
+        "name":  "إكرو",
         "hex":  "#C2B280"
     },
     {
-        "name":  "Eerie أسود",
+        "name":  "أسود غريب",
         "hex":  "#1B1B1B"
     },
     {
-        "name":  "Eggplant",
+        "name":  "باذنجاني",
         "hex":  "#614051"
     },
     {
-        "name":  "Eggshell",
+        "name":  "قشر البيض",
         "hex":  "#F0EAD6"
     },
     {
-        "name":  "Egyptian أزرق",
+        "name":  "أزرق مصري",
         "hex":  "#1034A6"
     },
     {
-        "name":  "electric أزرق",
+        "name":  "أزرق كهربائي",
         "hex":  "#7DF9FF"
     },
     {
-        "name":  "electric أخضر",
+        "name":  "أخضر كهربائي",
         "hex":  "#00FF00"
     },
     {
-        "name":  "electric Indigo",
+        "name":  "نيلي كهربائي",
         "hex":  "#6F00FF"
     },
     {
-        "name":  "electric Lime",
+        "name":  "ليموني كهربائي",
         "hex":  "#CCFF00"
     },
     {
-        "name":  "electric أرجواني",
+        "name":  "أرجواني كهربائي",
         "hex":  "#BF00FF"
     },
     {
-        "name":  "electric بنفسجي",
+        "name":  "بنفسجي كهربائي",
         "hex":  "#8F00FF"
     },
     {
-        "name":  "Emerald",
+        "name":  "زمردي",
         "hex":  "#50C878"
     },
     {
-        "name":  "Eminence",
+        "name":  "أرجواني فاخر",
         "hex":  "#6C3082"
     },
     {
-        "name":  "إنجليزي أخضر",
+        "name":  "أخضر إنجليزي",
         "hex":  "#1B4D3E"
     },
     {
-        "name":  "إنجليزي Lavender",
+        "name":  "لافندر إنجليزي",
         "hex":  "#B48395"
     },
     {
-        "name":  "إنجليزي أحمر",
+        "name":  "أحمر إنجليزي",
         "hex":  "#AB4B52"
     },
     {
-        "name":  "إنجليزي Vermillion",
+        "name":  "زنجفري إنجليزي",
         "hex":  "#CC474B"
     },
     {
-        "name":  "إنجليزي بنفسجي",
+        "name":  "بنفسجي إنجليزي",
         "hex":  "#563C5C"
     },
     {
-        "name":  "Erin",
+        "name":  "أخضر إيرين",
         "hex":  "#00FF40"
     },
     {
-        "name":  "Eton أزرق",
+        "name":  "أزرق إيتون",
         "hex":  "#96C8A2"
     },
     {
-        "name":  "Fallow",
+        "name":  "بور",
         "hex":  "#C19A6B"
     },
     {
-        "name":  "Falu أحمر",
+        "name":  "أحمر فالو",
         "hex":  "#801818"
     },
     {
-        "name":  "Fandango",
+        "name":  "فاندانغو",
         "hex":  "#B53389"
     },
     {
-        "name":  "Fandango وردي",
+        "name":  "وردي فاندانغو",
         "hex":  "#DE5285"
     },
     {
-        "name":  "Fashion Fuchsia",
+        "name":  "فوشيا عصري",
         "hex":  "#F400A1"
     },
     {
-        "name":  "Fawn",
+        "name":  "أيلي",
         "hex":  "#E5AA70"
     },
     {
-        "name":  "Feldgrau",
+        "name":  "رمادي عسكري ألماني",
         "hex":  "#4D5D53"
     },
     {
-        "name":  "Fern أخضر",
+        "name":  "أخضر سرخسي",
         "hex":  "#4F7942"
     },
     {
-        "name":  "Field Drab",
+        "name":  "بني ميداني",
         "hex":  "#6C541E"
     },
     {
-        "name":  "Fiery rose",
+        "name":  "ورد ناري",
         "hex":  "#FF5470"
     },
     {
-        "name":  "Fire Engine أحمر",
+        "name":  "أحمر سيارة الإطفاء",
         "hex":  "#CE2029"
     },
     {
-        "name":  "Fire Opal",
+        "name":  "أوبال ناري",
         "hex":  "#E95C4B"
     },
     {
-        "name":  "Firebrick",
+        "name":  "قرميدي ناري",
         "hex":  "#B22222"
     },
     {
-        "name":  "Flame",
+        "name":  "لهبي",
         "hex":  "#E25822"
     },
     {
-        "name":  "Flavescent",
+        "name":  "مصفر",
         "hex":  "#F7E98E"
     },
     {
-        "name":  "Flax",
+        "name":  "كتاني",
         "hex":  "#EEDC82"
     },
     {
-        "name":  "Flesh",
+        "name":  "لون البشرة",
         "hex":  "#FFE9D1"
     },
     {
-        "name":  "Flirt",
+        "name":  "غزل",
         "hex":  "#A2006D"
     },
     {
-        "name":  "Floral أبيض",
+        "name":  "أبيض زهري",
         "hex":  "#FFFAF0"
     },
     {
-        "name":  "Fluorescent أزرق",
+        "name":  "أزرق فلوري",
         "hex":  "#15F4EE"
     },
     {
-        "name":  "غابة أخضر Crayola",
+        "name":  "أخضر غابات (كرايولا)",
         "hex":  "#5FA777"
     },
     {
-        "name":  "غابة أخضر Traditional",
+        "name":  "أخضر غابات (تقليدي)",
         "hex":  "#014421"
     },
     {
-        "name":  "غابة أخضر Web",
+        "name":  "أخضر غابات (ويب)",
         "hex":  "#228B22"
     },
     {
-        "name":  "فرنسي Beige",
+        "name":  "بيج فرنسي",
         "hex":  "#A67B5B"
     },
     {
-        "name":  "فرنسي Bistre",
+        "name":  "بيستر فرنسي",
         "hex":  "#856D4D"
     },
     {
-        "name":  "فرنسي أزرق",
+        "name":  "أزرق فرنسي",
         "hex":  "#0072BB"
     },
     {
-        "name":  "فرنسي Fuchsia",
+        "name":  "فوشيا فرنسي",
         "hex":  "#FD3F92"
     },
     {
-        "name":  "فرنسي Lilac",
+        "name":  "ليلكي فرنسي",
         "hex":  "#86608E"
     },
     {
-        "name":  "فرنسي Lime",
+        "name":  "ليموني فرنسي",
         "hex":  "#9EFD38"
     },
     {
-        "name":  "فرنسي Mauve",
+        "name":  "موف فرنسي",
         "hex":  "#D473D4"
     },
     {
-        "name":  "فرنسي وردي",
+        "name":  "وردي فرنسي",
         "hex":  "#FD6C9E"
     },
     {
-        "name":  "فرنسي Raspberry",
+        "name":  "توت فرنسي",
         "hex":  "#C72C48"
     },
     {
-        "name":  "فرنسي rose",
+        "name":  "ورد فرنسي",
         "hex":  "#F64A8A"
     },
     {
-        "name":  "فرنسي sky أزرق",
+        "name":  "أزرق سماوي فرنسي",
         "hex":  "#77B5FE"
     },
     {
-        "name":  "فرنسي بنفسجي",
+        "name":  "بنفسجي فرنسي",
         "hex":  "#8806CE"
     },
     {
-        "name":  "Frostbite",
+        "name":  "لسعة الصقيع",
         "hex":  "#E936A7"
     },
     {
-        "name":  "Fuchsia",
+        "name":  "فوشيا",
         "hex":  "#FF00FF"
     },
     {
-        "name":  "Fuchsia Crayola",
+        "name":  "فوشيا (كرايولا)",
         "hex":  "#C154C1"
     },
     {
-        "name":  "Fuchsia أرجواني",
+        "name":  "أرجواني فوشيا",
         "hex":  "#CC397B"
     },
     {
-        "name":  "Fuchsia rose",
+        "name":  "ورد فوشيا",
         "hex":  "#C74375"
     },
     {
-        "name":  "Fulvous",
+        "name":  "أصفر محمر",
         "hex":  "#E48400"
     },
     {
-        "name":  "Fuzzy Wuzzy",
+        "name":  "وبر ناعم",
         "hex":  "#CC6666"
     },
     {
-        "name":  "Gainsboro",
+        "name":  "غينزبورو",
         "hex":  "#DCDCDC"
     },
     {
-        "name":  "Gamboge",
+        "name":  "غمبوج",
         "hex":  "#E49B0F"
     },
     {
-        "name":  "Generic Viridian",
+        "name":  "فيريديان عام",
         "hex":  "#007F66"
     },
     {
-        "name":  "Ghost أبيض",
+        "name":  "أبيض شبحي",
         "hex":  "#F8F8FF"
     },
     {
-        "name":  "Glaucous",
+        "name":  "أزرق مغبر",
         "hex":  "#6082B6"
     },
     {
-        "name":  "Glossy Grape",
+        "name":  "عنب لامع",
         "hex":  "#AB92B3"
     },
     {
-        "name":  "Go أخضر",
+        "name":  "انطلق أخضر",
         "hex":  "#00AB66"
     },
     {
@@ -1352,51 +1352,51 @@
         "hex":  "#A57C00"
     },
     {
-        "name":  "ذهبي Crayola",
+        "name":  "ذهبي (كرايولا)",
         "hex":  "#E6BE8A"
     },
     {
-        "name":  "ذهبي metallic",
+        "name":  "ذهبي معدني",
         "hex":  "#D4AF37"
     },
     {
-        "name":  "ذهبي Web golden",
+        "name":  "ذهبي (ويب)",
         "hex":  "#FFD700"
     },
     {
-        "name":  "ذهبي Fusion",
+        "name":  "ذهبي مندمج",
         "hex":  "#85754E"
     },
     {
-        "name":  "golden بني",
+        "name":  "بني ذهبي",
         "hex":  "#996515"
     },
     {
-        "name":  "golden Poppy",
+        "name":  "خشخاش ذهبي",
         "hex":  "#FCC200"
     },
     {
-        "name":  "golden أصفر",
+        "name":  "أصفر ذهبي",
         "hex":  "#FFDF00"
     },
     {
-        "name":  "Goldenrod",
+        "name":  "عصا الذهب",
         "hex":  "#DAA520"
     },
     {
-        "name":  "Granite رمادي",
+        "name":  "رمادي جرانيتي",
         "hex":  "#676767"
     },
     {
-        "name":  "Granny Smith Apple",
+        "name":  "تفاح غراني سميث",
         "hex":  "#A8E4A0"
     },
     {
-        "name":  "رمادي HTML CSS رمادي",
+        "name":  "رمادي",
         "hex":  "#808080"
     },
     {
-        "name":  "رمادي X 11 رمادي",
+        "name":  "رمادي (X11)",
         "hex":  "#BEBEBE"
     },
     {
@@ -1404,939 +1404,939 @@
         "hex":  "#00FF00"
     },
     {
-        "name":  "أخضر Crayola",
+        "name":  "أخضر (كرايولا)",
         "hex":  "#1CAC78"
     },
     {
-        "name":  "أخضر HTML CSS Color",
+        "name":  "أخضر (ويب)",
         "hex":  "#008000"
     },
     {
-        "name":  "أخضر Munsell",
+        "name":  "أخضر (مونسيل)",
         "hex":  "#00A877"
     },
     {
-        "name":  "أخضر Ncs",
+        "name":  "أخضر (NCS)",
         "hex":  "#009F6B"
     },
     {
-        "name":  "أخضر Pantone",
+        "name":  "أخضر (بانتون)",
         "hex":  "#00AD43"
     },
     {
-        "name":  "أخضر Pigment",
+        "name":  "أخضر (صبغة)",
         "hex":  "#00A550"
     },
     {
-        "name":  "أخضر Ryb",
+        "name":  "أخضر (RYB)",
         "hex":  "#66B032"
     },
     {
-        "name":  "أخضر X 11 Color Wheel",
+        "name":  "أخضر (X11، دولاب الألوان)",
         "hex":  "#00FF00"
     },
     {
-        "name":  "أخضر Lizard",
+        "name":  "أخضر سحلية",
         "hex":  "#A7F432"
     },
     {
-        "name":  "أخضر Sheen",
+        "name":  "أخضر بريق",
         "hex":  "#6EAEA1"
     },
     {
-        "name":  "أخضر أزرق",
+        "name":  "أخضر مزرق",
         "hex":  "#1164B4"
     },
     {
-        "name":  "أخضر أزرق Crayola",
+        "name":  "أخضر مزرق (كرايولا)",
         "hex":  "#2887C8"
     },
     {
-        "name":  "أخضر cyan",
+        "name":  "أخضر سماوي",
         "hex":  "#009966"
     },
     {
-        "name":  "أخضر أصفر",
+        "name":  "أخضر مصفر",
         "hex":  "#ADFF2F"
     },
     {
-        "name":  "أخضر أصفر Crayola",
+        "name":  "أخضر مصفر (كرايولا)",
         "hex":  "#F0E891"
     },
     {
-        "name":  "Grullo",
+        "name":  "غرولو",
         "hex":  "#A99A86"
     },
     {
-        "name":  "Gunmetal",
+        "name":  "معدني رمادي داكن",
         "hex":  "#2A3439"
     },
     {
-        "name":  "Han أزرق",
+        "name":  "أزرق هان",
         "hex":  "#446CCF"
     },
     {
-        "name":  "Han أرجواني",
+        "name":  "بنفسجي هان",
         "hex":  "#5218FA"
     },
     {
-        "name":  "Hansa أصفر",
+        "name":  "أصفر هانزا",
         "hex":  "#E9D66B"
     },
     {
-        "name":  "Harlequin",
+        "name":  "أرلكان",
         "hex":  "#3FFF00"
     },
     {
-        "name":  "Harvest ذهبي",
+        "name":  "ذهبي حصاد",
         "hex":  "#DA9100"
     },
     {
-        "name":  "Heat Wave",
+        "name":  "موجة حر",
         "hex":  "#FF7A00"
     },
     {
-        "name":  "Heliotrope",
+        "name":  "هليوتروب",
         "hex":  "#DF73FF"
     },
     {
-        "name":  "Heliotrope رمادي",
+        "name":  "رمادي هليوتروب",
         "hex":  "#AA98A9"
     },
     {
-        "name":  "Hollywood Cerise",
+        "name":  "كرزي هوليوود",
         "hex":  "#F400A1"
     },
     {
-        "name":  "Honeydew",
+        "name":  "شهد العسل",
         "hex":  "#F0FFF0"
     },
     {
-        "name":  "Honolulu أزرق",
+        "name":  "أزرق هونولولو",
         "hex":  "#006DB0"
     },
     {
-        "name":  "Hooker S أخضر",
+        "name":  "أخضر هوكر",
         "hex":  "#49796B"
     },
     {
-        "name":  "Hot magenta",
+        "name":  "ماجنتا حارة",
         "hex":  "#FF1DCE"
     },
     {
-        "name":  "Hot وردي",
+        "name":  "وردي فاقع",
         "hex":  "#FF69B4"
     },
     {
-        "name":  "Hunter أخضر",
+        "name":  "أخضر صياد",
         "hex":  "#355E3B"
     },
     {
-        "name":  "Iceberg",
+        "name":  "جبل جليدي",
         "hex":  "#71A6D2"
     },
     {
-        "name":  "Icterine",
+        "name":  "أصفر إيكتيريني",
         "hex":  "#FCF75E"
     },
     {
-        "name":  "Illuminating Emerald",
+        "name":  "زمردي مضيء",
         "hex":  "#319177"
     },
     {
-        "name":  "Imperial أحمر",
+        "name":  "أحمر إمبراطوري",
         "hex":  "#ED2939"
     },
     {
-        "name":  "Inchworm",
+        "name":  "دودة قياس",
         "hex":  "#B2EC5D"
     },
     {
-        "name":  "Independence",
+        "name":  "استقلال",
         "hex":  "#4C516D"
     },
     {
-        "name":  "India أخضر",
+        "name":  "أخضر هندي",
         "hex":  "#138808"
     },
     {
-        "name":  "Indian أحمر",
+        "name":  "أحمر هندي",
         "hex":  "#CD5C5C"
     },
     {
-        "name":  "Indian أصفر",
+        "name":  "أصفر هندي",
         "hex":  "#E3A857"
     },
     {
-        "name":  "Indigo",
+        "name":  "نيلي",
         "hex":  "#4B0082"
     },
     {
-        "name":  "Indigo أزرق",
+        "name":  "أزرق نيلي",
         "hex":  "#00416A"
     },
     {
-        "name":  "Indigo Dye",
+        "name":  "صبغة نيلية",
         "hex":  "#091F92"
     },
     {
-        "name":  "International Klein أزرق",
+        "name":  "أزرق كلاين الدولي",
         "hex":  "#002FA7"
     },
     {
-        "name":  "International برتقالي Aerospace",
+        "name":  "برتقالي دولي (الطيران)",
         "hex":  "#FF4F00"
     },
     {
-        "name":  "International برتقالي Engineering",
+        "name":  "برتقالي دولي (الهندسة)",
         "hex":  "#BA160C"
     },
     {
-        "name":  "International برتقالي golden Gate Bridge",
+        "name":  "برتقالي دولي (جسر البوابة الذهبية)",
         "hex":  "#C0362C"
     },
     {
-        "name":  "Iris",
+        "name":  "سوسني",
         "hex":  "#5A4FCF"
     },
     {
-        "name":  "Irresistible",
+        "name":  "لا يقاوم",
         "hex":  "#B3446C"
     },
     {
-        "name":  "Isabelline",
+        "name":  "إيزابيلا",
         "hex":  "#F4F0EC"
     },
     {
-        "name":  "Islamic أخضر",
+        "name":  "أخضر إسلامي",
         "hex":  "#009000"
     },
     {
-        "name":  "Italian sky أزرق",
+        "name":  "أزرق سماوي إيطالي",
         "hex":  "#B2FFFF"
     },
     {
-        "name":  "Ivory",
+        "name":  "عاجي",
         "hex":  "#FFFFF0"
     },
     {
-        "name":  "Jade",
+        "name":  "يشمي",
         "hex":  "#00A86B"
     },
     {
-        "name":  "Jasmine",
+        "name":  "ياسميني",
         "hex":  "#F8DE7E"
     },
     {
-        "name":  "Jazzberry Jam",
+        "name":  "مربى جازبيري",
         "hex":  "#A50B5E"
     },
     {
-        "name":  "Jet",
+        "name":  "أسود فحمي",
         "hex":  "#343434"
     },
     {
-        "name":  "Jonquil",
+        "name":  "نرجسي",
         "hex":  "#F4CA16"
     },
     {
-        "name":  "June Bud",
+        "name":  "برعم يونيو",
         "hex":  "#BDDA57"
     },
     {
-        "name":  "Jungle أخضر",
+        "name":  "أخضر أدغال",
         "hex":  "#29AB87"
     },
     {
-        "name":  "Kelly أخضر",
+        "name":  "أخضر كيلي",
         "hex":  "#4CBB17"
     },
     {
-        "name":  "Keppel",
+        "name":  "كيبل",
         "hex":  "#3AB09E"
     },
     {
-        "name":  "Key Lime",
+        "name":  "ليمون كي",
         "hex":  "#E8F48C"
     },
     {
-        "name":  "Khaki HTML CSS Khaki",
+        "name":  "كاكي",
         "hex":  "#C3B091"
     },
     {
-        "name":  "Khaki X 11 فاتح Khaki",
+        "name":  "كاكي فاتح (X11)",
         "hex":  "#F0E68C"
     },
     {
-        "name":  "Kobe",
+        "name":  "كوبي",
         "hex":  "#882D17"
     },
     {
-        "name":  "Kobi",
+        "name":  "كوبي أحمر",
         "hex":  "#E79FC4"
     },
     {
-        "name":  "Kobicha",
+        "name":  "كوبيتشا",
         "hex":  "#6B4423"
     },
     {
-        "name":  "Kombu أخضر",
+        "name":  "أخضر كومبو",
         "hex":  "#354230"
     },
     {
-        "name":  "Ksu أرجواني",
+        "name":  "بنفسجي جامعة ولاية كانساس",
         "hex":  "#512888"
     },
     {
-        "name":  "Languid Lavender",
+        "name":  "لافندر فاتر",
         "hex":  "#D6CADD"
     },
     {
-        "name":  "Lapis Lazuli",
+        "name":  "لازورد",
         "hex":  "#26619C"
     },
     {
-        "name":  "Laser Lemon",
+        "name":  "ليموني ليزري",
         "hex":  "#FFFF66"
     },
     {
-        "name":  "Laurel أخضر",
+        "name":  "أخضر غار",
         "hex":  "#A9BA9D"
     },
     {
-        "name":  "Lava",
+        "name":  "حمم",
         "hex":  "#CF1020"
     },
     {
-        "name":  "Lavender Floral",
+        "name":  "لافندر زهري",
         "hex":  "#B57EDC"
     },
     {
-        "name":  "Lavender Web",
+        "name":  "لافندر (ويب)",
         "hex":  "#E6E6FA"
     },
     {
-        "name":  "Lavender أزرق",
+        "name":  "أزرق لافندر",
         "hex":  "#CCCCFF"
     },
     {
-        "name":  "Lavender Blush",
+        "name":  "لافندر محمر",
         "hex":  "#FFF0F5"
     },
     {
-        "name":  "Lavender رمادي",
+        "name":  "رمادي لافندر",
         "hex":  "#C4C3D0"
     },
     {
-        "name":  "Lavender magenta",
+        "name":  "ماجنتا لافندر",
         "hex":  "#EE82EE"
     },
     {
-        "name":  "Lawn أخضر",
+        "name":  "أخضر عشبي",
         "hex":  "#7CFC00"
     },
     {
-        "name":  "Lemon",
+        "name":  "ليموني",
         "hex":  "#FFF700"
     },
     {
-        "name":  "Lemon Chiffon",
+        "name":  "شيفون الليمون",
         "hex":  "#FFFACD"
     },
     {
-        "name":  "Lemon Curry",
+        "name":  "كاري الليمون",
         "hex":  "#CCA01D"
     },
     {
-        "name":  "Lemon Glacier",
+        "name":  "ليموني جليدي",
         "hex":  "#FDFF00"
     },
     {
-        "name":  "Lemon Meringue",
+        "name":  "ميرينغ الليمون",
         "hex":  "#F6EABE"
     },
     {
-        "name":  "Lemon أصفر",
+        "name":  "أصفر ليموني",
         "hex":  "#FFF44F"
     },
     {
-        "name":  "Lemon أصفر Crayola",
+        "name":  "أصفر ليموني (كرايولا)",
         "hex":  "#FFFF9F"
     },
     {
-        "name":  "Liberty",
+        "name":  "ليبرتي",
         "hex":  "#545AA7"
     },
     {
-        "name":  "فاتح Apricot",
+        "name":  "مشمشي فاتح",
         "hex":  "#FDD5B1"
     },
     {
-        "name":  "فاتح أزرق",
+        "name":  "أزرق فاتح",
         "hex":  "#ADD8E6"
     },
     {
-        "name":  "فاتح بني",
+        "name":  "بني فاتح",
         "hex":  "#B5651D"
     },
     {
-        "name":  "فاتح شوكولاتة Cosmos",
+        "name":  "كوزموس شوكولاتة فاتح",
         "hex":  "#551F2F"
     },
     {
-        "name":  "فاتح Cobalt أزرق",
+        "name":  "أزرق كوبالتي فاتح",
         "hex":  "#88ACE0"
     },
     {
-        "name":  "فاتح Coral",
+        "name":  "مرجاني فاتح",
         "hex":  "#F08080"
     },
     {
-        "name":  "فاتح Cornflower أزرق",
+        "name":  "أزرق عنبري فاتح",
         "hex":  "#93CCEA"
     },
     {
-        "name":  "فاتح Crimson",
+        "name":  "قرمزي فاتح",
         "hex":  "#F56991"
     },
     {
-        "name":  "فاتح cyan",
+        "name":  "سماوي فاتح",
         "hex":  "#E0FFFF"
     },
     {
-        "name":  "فاتح عميق وردي",
+        "name":  "وردي عميق فاتح",
         "hex":  "#FF5CCD"
     },
     {
-        "name":  "فاتح فرنسي Beige",
+        "name":  "بيج فرنسي فاتح",
         "hex":  "#C8AD7F"
     },
     {
-        "name":  "فاتح Fuchsia وردي",
+        "name":  "وردي فوشيا فاتح",
         "hex":  "#F984EF"
     },
     {
-        "name":  "فاتح ذهبي",
+        "name":  "ذهبي فاتح",
         "hex":  "#B29700"
     },
     {
-        "name":  "فاتح Goldenrod أصفر",
+        "name":  "أصفر عصا الذهب فاتح",
         "hex":  "#FAFAD2"
     },
     {
-        "name":  "فاتح رمادي",
+        "name":  "رمادي فاتح",
         "hex":  "#D3D3D3"
     },
     {
-        "name":  "فاتح Grayish magenta",
+        "name":  "ماجنتا رمادية فاتحة",
         "hex":  "#CC99CC"
     },
     {
-        "name":  "فاتح أخضر",
+        "name":  "أخضر فاتح",
         "hex":  "#90EE90"
     },
     {
-        "name":  "فاتح Hot وردي",
+        "name":  "وردي فاقع فاتح",
         "hex":  "#FFB3DE"
     },
     {
-        "name":  "فاتح Khaki",
+        "name":  "كاكي فاتح",
         "hex":  "#F0E68C"
     },
     {
-        "name":  "فاتح magenta",
+        "name":  "ماجنتا فاتحة",
         "hex":  "#FF80FF"
     },
     {
-        "name":  "فاتح Medium Orchid",
+        "name":  "أوركيد متوسط فاتح",
         "hex":  "#D39BCB"
     },
     {
-        "name":  "فاتح Moss أخضر",
+        "name":  "أخضر طحلبي فاتح",
         "hex":  "#ADDFAD"
     },
     {
-        "name":  "فاتح برتقالي",
+        "name":  "برتقالي فاتح",
         "hex":  "#FED8B1"
     },
     {
-        "name":  "فاتح Orchid",
+        "name":  "أوركيد فاتح",
         "hex":  "#E6A8D7"
     },
     {
-        "name":  "فاتح Pastel أرجواني",
+        "name":  "بنفسجي باستيل فاتح",
         "hex":  "#B19CD9"
     },
     {
-        "name":  "فاتح Periwinkle",
+        "name":  "بريوينكل فاتح",
         "hex":  "#C5CBE1"
     },
     {
-        "name":  "فاتح وردي",
+        "name":  "وردي فاتح",
         "hex":  "#FFB6C1"
     },
     {
-        "name":  "فاتح أحمر",
+        "name":  "أحمر فاتح",
         "hex":  "#FFCCCB"
     },
     {
-        "name":  "فاتح أحمر Ochre",
+        "name":  "مغرة حمراء فاتحة",
         "hex":  "#E97451"
     },
     {
-        "name":  "فاتح Salmon",
+        "name":  "سلموني فاتح",
         "hex":  "#FFA07A"
     },
     {
-        "name":  "فاتح Salmon وردي",
+        "name":  "وردي سلموني فاتح",
         "hex":  "#FF9999"
     },
     {
-        "name":  "فاتح بحري أخضر",
+        "name":  "أخضر بحري فاتح",
         "hex":  "#20B2AA"
     },
     {
-        "name":  "فاتح فضي",
+        "name":  "فضي فاتح",
         "hex":  "#D8D8D8"
     },
     {
-        "name":  "فاتح sky أزرق",
+        "name":  "أزرق سماوي فاتح",
         "hex":  "#87CEFA"
     },
     {
-        "name":  "فاتح Slate رمادي",
+        "name":  "رمادي أردوازي فاتح",
         "hex":  "#778899"
     },
     {
-        "name":  "فاتح Steel أزرق",
+        "name":  "أزرق فولاذي فاتح",
         "hex":  "#B0C4DE"
     },
     {
-        "name":  "فاتح Taupe",
+        "name":  "رمادي بني فاتح",
         "hex":  "#B38B6D"
     },
     {
-        "name":  "فاتح أصفر",
+        "name":  "أصفر فاتح",
         "hex":  "#FFFFE0"
     },
     {
-        "name":  "Lilac",
+        "name":  "ليلكي",
         "hex":  "#C8A2C8"
     },
     {
-        "name":  "Lilac Luster",
+        "name":  "ليلكي لامع",
         "hex":  "#AE98AA"
     },
     {
-        "name":  "Lime Color Wheel",
+        "name":  "ليموني (دولاب الألوان)",
         "hex":  "#BFFF00"
     },
     {
-        "name":  "Lime Web X 11 أخضر",
+        "name":  "ليموني (ويب X11)",
         "hex":  "#00FF00"
     },
     {
-        "name":  "Lime أخضر",
+        "name":  "أخضر ليموني",
         "hex":  "#32CD32"
     },
     {
-        "name":  "Lincoln أخضر",
+        "name":  "أخضر لينكولن",
         "hex":  "#195905"
     },
     {
-        "name":  "Linen",
+        "name":  "كتاني خام",
         "hex":  "#FAF0E6"
     },
     {
-        "name":  "Lion",
+        "name":  "أسد",
         "hex":  "#C19A6B"
     },
     {
-        "name":  "Liseran أرجواني",
+        "name":  "بنفسجي ليسيران",
         "hex":  "#DE6FA1"
     },
     {
-        "name":  "Little Boy أزرق",
+        "name":  "أزرق الصبي الصغير",
         "hex":  "#6CA0DC"
     },
     {
-        "name":  "Little Girl وردي",
+        "name":  "وردي البنت الصغيرة",
         "hex":  "#F8B9D4"
     },
     {
-        "name":  "Liver",
+        "name":  "كبدي",
         "hex":  "#674C47"
     },
     {
-        "name":  "Liver Dogs",
+        "name":  "كبدي كلاب",
         "hex":  "#B86D29"
     },
     {
-        "name":  "Liver Organ",
+        "name":  "كبدي عضوي",
         "hex":  "#6C2E1F"
     },
     {
-        "name":  "Liver Chestnut",
+        "name":  "كبدي كستنائي",
         "hex":  "#987456"
     },
     {
-        "name":  "Livid",
+        "name":  "رمادي مزرق شاحب",
         "hex":  "#6699CC"
     },
     {
-        "name":  "Lotion",
+        "name":  "لوشن",
         "hex":  "#FEFDFA"
     },
     {
-        "name":  "Macaroni And Cheese",
+        "name":  "معكرونة بالجبن",
         "hex":  "#FFBD88"
     },
     {
-        "name":  "Madder Lake",
+        "name":  "قرمزي مادر",
         "hex":  "#CC3336"
     },
     {
-        "name":  "magenta",
+        "name":  "ماجنتا",
         "hex":  "#FF00FF"
     },
     {
-        "name":  "magenta Crayola",
+        "name":  "ماجنتا (كرايولا)",
         "hex":  "#FF55A3"
     },
     {
-        "name":  "magenta Dye",
+        "name":  "ماجنتا (صبغة)",
         "hex":  "#CA1F7B"
     },
     {
-        "name":  "magenta Pantone",
+        "name":  "ماجنتا (بانتون)",
         "hex":  "#D0417E"
     },
     {
-        "name":  "magenta Process",
+        "name":  "ماجنتا (CMYK)",
         "hex":  "#FF0090"
     },
     {
-        "name":  "magenta Haze",
+        "name":  "ماجنتا ضبابية",
         "hex":  "#9F4576"
     },
     {
-        "name":  "Magic Mint",
+        "name":  "نعناع سحري",
         "hex":  "#AAF0D1"
     },
     {
-        "name":  "Magic Potion",
+        "name":  "إكسير سحري",
         "hex":  "#FF4466"
     },
     {
-        "name":  "Magnolia",
+        "name":  "ماغنوليا",
         "hex":  "#F8F4FF"
     },
     {
-        "name":  "Mahogany",
+        "name":  "ماهوغني",
         "hex":  "#C04000"
     },
     {
-        "name":  "Maize",
+        "name":  "أصفر ذرة",
         "hex":  "#FBEC5D"
     },
     {
-        "name":  "Maize Crayola",
+        "name":  "أصفر ذرة (كرايولا)",
         "hex":  "#F2C649"
     },
     {
-        "name":  "Majorelle أزرق",
+        "name":  "أزرق ماجوريل",
         "hex":  "#6050DC"
     },
     {
-        "name":  "Malachite",
+        "name":  "ملكيتي",
         "hex":  "#0BDA51"
     },
     {
-        "name":  "Manatee",
+        "name":  "خرتيت البحر",
         "hex":  "#979AAA"
     },
     {
-        "name":  "Mandarin",
+        "name":  "يوسفي",
         "hex":  "#F37A48"
     },
     {
-        "name":  "Mango",
+        "name":  "مانجو",
         "hex":  "#FDBE02"
     },
     {
-        "name":  "Mango أخضر",
+        "name":  "أخضر مانجو",
         "hex":  "#96FF00"
     },
     {
-        "name":  "Mango Tango",
+        "name":  "مانجو تانغو",
         "hex":  "#FF8243"
     },
     {
-        "name":  "Manila",
+        "name":  "مانيلا",
         "hex":  "#E7C9A9"
     },
     {
-        "name":  "Mantis",
+        "name":  "فرس النبي",
         "hex":  "#74C365"
     },
     {
-        "name":  "Maple Syrup",
+        "name":  "شراب القيقب",
         "hex":  "#BB9351"
     },
     {
-        "name":  "Mardi Gras",
+        "name":  "ماردي غرا",
         "hex":  "#880085"
     },
     {
-        "name":  "Margarine",
+        "name":  "مرغرين",
         "hex":  "#F2D930"
     },
     {
-        "name":  "Marigold",
+        "name":  "أقحواني",
         "hex":  "#EAA221"
     },
     {
-        "name":  "maroon Crayola",
+        "name":  "عنابي (كرايولا)",
         "hex":  "#C32148"
     },
     {
-        "name":  "maroon HTML CSS",
+        "name":  "عنابي",
         "hex":  "#800000"
     },
     {
-        "name":  "maroon X 11",
+        "name":  "عنابي (X11)",
         "hex":  "#B03060"
     },
     {
-        "name":  "Mauve",
+        "name":  "موف",
         "hex":  "#E0B0FF"
     },
     {
-        "name":  "Mauve Taupe",
+        "name":  "موف رمادي بني",
         "hex":  "#915F6D"
     },
     {
-        "name":  "Mauvelous",
+        "name":  "موف رائع",
         "hex":  "#EF98AA"
     },
     {
-        "name":  "Maximum أزرق",
+        "name":  "أزرق أقصى",
         "hex":  "#47ABCC"
     },
     {
-        "name":  "Maximum أزرق أخضر",
+        "name":  "أزرق مخضر أقصى",
         "hex":  "#30BFBF"
     },
     {
-        "name":  "Maximum أزرق أرجواني",
+        "name":  "أزرق بنفسجي أقصى",
         "hex":  "#ACACE6"
     },
     {
-        "name":  "Maximum أخضر",
+        "name":  "أخضر أقصى",
         "hex":  "#5E8C31"
     },
     {
-        "name":  "Maximum أخضر أصفر",
+        "name":  "أخضر مصفر أقصى",
         "hex":  "#D9E650"
     },
     {
-        "name":  "Maximum برتقالي",
+        "name":  "برتقالي أقصى",
         "hex":  "#FF5B00"
     },
     {
-        "name":  "Maximum أرجواني",
+        "name":  "بنفسجي أقصى",
         "hex":  "#733380"
     },
     {
-        "name":  "Maximum أحمر",
+        "name":  "أحمر أقصى",
         "hex":  "#D92121"
     },
     {
-        "name":  "Maximum أحمر أرجواني",
+        "name":  "أحمر بنفسجي أقصى",
         "hex":  "#A63A79"
     },
     {
-        "name":  "Maximum أصفر",
+        "name":  "أصفر أقصى",
         "hex":  "#FAFA37"
     },
     {
-        "name":  "Maximum أصفر أحمر",
+        "name":  "أصفر محمر أقصى",
         "hex":  "#F2BA49"
     },
     {
-        "name":  "May أخضر",
+        "name":  "أخضر مايو",
         "hex":  "#4C9141"
     },
     {
-        "name":  "Maya أزرق",
+        "name":  "أزرق مايا",
         "hex":  "#73C2FB"
     },
     {
-        "name":  "Medium Aquamarine",
+        "name":  "زبرجدي متوسط",
         "hex":  "#66DDAA"
     },
     {
-        "name":  "Medium أزرق",
+        "name":  "أزرق متوسط",
         "hex":  "#0000CD"
     },
     {
-        "name":  "Medium Candy Apple أحمر",
+        "name":  "أحمر تفاحة الحلوى متوسط",
         "hex":  "#E2062C"
     },
     {
-        "name":  "Medium Carmine",
+        "name":  "قرمزي متوسط",
         "hex":  "#AF4035"
     },
     {
-        "name":  "Medium Champagne",
+        "name":  "شمبانيا متوسط",
         "hex":  "#F3E5AB"
     },
     {
-        "name":  "Medium electric أزرق",
+        "name":  "أزرق كهربائي متوسط",
         "hex":  "#035096"
     },
     {
-        "name":  "Medium Jungle أخضر",
+        "name":  "أخضر أدغال متوسط",
         "hex":  "#1C352D"
     },
     {
-        "name":  "Medium Lavender magenta",
+        "name":  "ماجنتا لافندر متوسط",
         "hex":  "#DDA0DD"
     },
     {
-        "name":  "Medium Orchid",
+        "name":  "أوركيد متوسط",
         "hex":  "#BA55D3"
     },
     {
-        "name":  "Medium Persian أزرق",
+        "name":  "أزرق فارسي متوسط",
         "hex":  "#0067A5"
     },
     {
-        "name":  "Medium أرجواني",
+        "name":  "بنفسجي متوسط",
         "hex":  "#9370DB"
     },
     {
-        "name":  "Medium أحمر بنفسجي",
+        "name":  "أحمر بنفسجي متوسط",
         "hex":  "#BB3385"
     },
     {
-        "name":  "Medium Ruby",
+        "name":  "ياقوتي متوسط",
         "hex":  "#AA4069"
     },
     {
-        "name":  "Medium بحري أخضر",
+        "name":  "أخضر بحري متوسط",
         "hex":  "#3CB371"
     },
     {
-        "name":  "Medium sky أزرق",
+        "name":  "أزرق سماوي متوسط",
         "hex":  "#80DAEB"
     },
     {
-        "name":  "Medium Slate أزرق",
+        "name":  "أزرق أردوازي متوسط",
         "hex":  "#7B68EE"
     },
     {
-        "name":  "Medium ربيع Bud",
+        "name":  "أخضر برعمي ربيعي متوسط",
         "hex":  "#C9DC87"
     },
     {
-        "name":  "Medium ربيع أخضر",
+        "name":  "أخضر ربيعي متوسط",
         "hex":  "#00FA9A"
     },
     {
-        "name":  "Medium Taupe",
+        "name":  "رمادي بني متوسط",
         "hex":  "#674C47"
     },
     {
-        "name":  "Medium Turquoise",
+        "name":  "فيروزي متوسط",
         "hex":  "#48D1CC"
     },
     {
-        "name":  "Medium Tuscan أحمر",
+        "name":  "أحمر توسكاني متوسط",
         "hex":  "#79443B"
     },
     {
-        "name":  "Medium Vermilion",
+        "name":  "زنجفري متوسط",
         "hex":  "#D9603B"
     },
     {
-        "name":  "Medium بنفسجي أحمر",
+        "name":  "بنفسجي محمر متوسط",
         "hex":  "#C71585"
     },
     {
-        "name":  "Melancholy",
+        "name":  "كآبة",
         "hex":  "#FDBCB4"
     },
     {
-        "name":  "Mellow Apricot",
+        "name":  "مشمشي ناعم",
         "hex":  "#F8B878"
     },
     {
-        "name":  "Mellow أصفر",
+        "name":  "أصفر ناعم",
         "hex":  "#F8DE7E"
     },
     {
-        "name":  "Melon",
+        "name":  "شمام",
         "hex":  "#FEBAAD"
     },
     {
-        "name":  "metallic ذهبي",
+        "name":  "ذهبي معدني لامع",
         "hex":  "#D3AF37"
     },
     {
-        "name":  "metallic Seaweed",
+        "name":  "أخضر أعشاب البحر المعدني",
         "hex":  "#0A7E8C"
     },
     {
-        "name":  "metallic Sunburst",
+        "name":  "شعاع شمس معدني",
         "hex":  "#9C7C38"
     },
     {
-        "name":  "Mexican وردي",
+        "name":  "وردي مكسيكي",
         "hex":  "#E4007C"
     },
     {
-        "name":  "Middle أزرق",
+        "name":  "أزرق وسطي",
         "hex":  "#7ED4E6"
     },
     {
-        "name":  "Middle أزرق أخضر",
+        "name":  "أزرق مخضر وسطي",
         "hex":  "#8DD9CC"
     },
     {
-        "name":  "Middle أزرق أرجواني",
+        "name":  "أزرق بنفسجي وسطي",
         "hex":  "#8B72BE"
     },
     {
-        "name":  "Middle أخضر",
+        "name":  "أخضر وسطي",
         "hex":  "#4D8C57"
     },
     {
-        "name":  "Middle أخضر أصفر",
+        "name":  "أخضر مصفر وسطي",
         "hex":  "#ACBF60"
     },
     {
-        "name":  "Middle رمادي",
+        "name":  "رمادي وسطي",
         "hex":  "#8B8680"
     },
     {
-        "name":  "Middle أرجواني",
+        "name":  "بنفسجي وسطي",
         "hex":  "#D982B5"
     },
     {
-        "name":  "Middle أحمر",
+        "name":  "أحمر وسطي",
         "hex":  "#E58E73"
     },
     {
-        "name":  "Middle أحمر أرجواني",
+        "name":  "أحمر بنفسجي وسطي",
         "hex":  "#A55353"
     },
     {
-        "name":  "Middle أصفر",
+        "name":  "أصفر وسطي",
         "hex":  "#FFEB00"
     },
     {
-        "name":  "Middle أصفر أحمر",
+        "name":  "أصفر محمر وسطي",
         "hex":  "#ECB176"
     },
     {
@@ -2344,223 +2344,223 @@
         "hex":  "#702670"
     },
     {
-        "name":  "منتصف الليل أزرق",
+        "name":  "أزرق منتصف الليل",
         "hex":  "#191970"
     },
     {
-        "name":  "منتصف الليل أخضر Eagle أخضر",
+        "name":  "أخضر منتصف الليل (النسر)",
         "hex":  "#004953"
     },
     {
-        "name":  "Mikado أصفر",
+        "name":  "أصفر ميكادو",
         "hex":  "#FFC40C"
     },
     {
-        "name":  "Mimi وردي",
+        "name":  "وردي ميمي",
         "hex":  "#FFDAE9"
     },
     {
-        "name":  "Mindaro",
+        "name":  "ميندارو",
         "hex":  "#E3F988"
     },
     {
-        "name":  "Ming",
+        "name":  "مينغ",
         "hex":  "#36747D"
     },
     {
-        "name":  "Minion أصفر",
+        "name":  "أصفر المينيون",
         "hex":  "#F5E050"
     },
     {
-        "name":  "Mint",
+        "name":  "نعناعي",
         "hex":  "#3EB489"
     },
     {
-        "name":  "Mint Cream",
+        "name":  "كريمة النعناع",
         "hex":  "#F5FFFA"
     },
     {
-        "name":  "Mint أخضر",
+        "name":  "أخضر نعناعي",
         "hex":  "#98FF98"
     },
     {
-        "name":  "Misty Moss",
+        "name":  "طحلب ضبابي",
         "hex":  "#BBB477"
     },
     {
-        "name":  "Misty rose",
+        "name":  "ورد ضبابي",
         "hex":  "#FFE4E1"
     },
     {
-        "name":  "Mode Beige",
+        "name":  "بيج عصري",
         "hex":  "#967117"
     },
     {
-        "name":  "Morning أزرق",
+        "name":  "أزرق صباحي",
         "hex":  "#8DA399"
     },
     {
-        "name":  "Moss أخضر",
+        "name":  "أخضر طحلبي",
         "hex":  "#8A9A5B"
     },
     {
-        "name":  "Mountain Meadow",
+        "name":  "مرج جبلي",
         "hex":  "#30BA8F"
     },
     {
-        "name":  "Mountbatten وردي",
+        "name":  "وردي ماونتباتن",
         "hex":  "#997A8D"
     },
     {
-        "name":  "Msu أخضر",
+        "name":  "أخضر جامعة ولاية ميشيغان",
         "hex":  "#18453B"
     },
     {
-        "name":  "Mulberry",
+        "name":  "توتي",
         "hex":  "#C54B8C"
     },
     {
-        "name":  "Mulberry Crayola",
+        "name":  "توتي (كرايولا)",
         "hex":  "#C8509B"
     },
     {
-        "name":  "Mustard",
+        "name":  "خردلي",
         "hex":  "#FFDB58"
     },
     {
-        "name":  "Myrtle أخضر",
+        "name":  "أخضر آس",
         "hex":  "#317873"
     },
     {
-        "name":  "Mystic",
+        "name":  "غامض",
         "hex":  "#D65282"
     },
     {
-        "name":  "Mystic maroon",
+        "name":  "عنابي غامض",
         "hex":  "#AD4379"
     },
     {
-        "name":  "Naples أصفر",
+        "name":  "أصفر نابولي",
         "hex":  "#FADA5E"
     },
     {
-        "name":  "Navajo أبيض",
+        "name":  "أبيض نافاهو",
         "hex":  "#FFDEAD"
     },
     {
-        "name":  "navy أزرق",
+        "name":  "أزرق كحلي",
         "hex":  "#000080"
     },
     {
-        "name":  "navy أزرق Crayola",
+        "name":  "أزرق كحلي (كرايولا)",
         "hex":  "#1974D2"
     },
     {
-        "name":  "neon أزرق",
+        "name":  "أزرق نيون",
         "hex":  "#4666FF"
     },
     {
-        "name":  "neon أخضر",
+        "name":  "أخضر نيون",
         "hex":  "#39FF14"
     },
     {
-        "name":  "New York وردي",
+        "name":  "وردي نيويورك",
         "hex":  "#D7837F"
     },
     {
-        "name":  "Nickel",
+        "name":  "نيكل",
         "hex":  "#727472"
     },
     {
-        "name":  "Nintendo أحمر",
+        "name":  "أحمر نينتندو",
         "hex":  "#E4000F"
     },
     {
-        "name":  "Non Photo أزرق",
+        "name":  "أزرق غير مصور",
         "hex":  "#A4DDED"
     },
     {
-        "name":  "Nyanza",
+        "name":  "نيانزا",
         "hex":  "#E9FFDB"
     },
     {
-        "name":  "محيطي أزرق",
+        "name":  "أزرق محيطي",
         "hex":  "#4F42B5"
     },
     {
-        "name":  "محيطي أخضر",
+        "name":  "أخضر محيطي",
         "hex":  "#48BF91"
     },
     {
-        "name":  "Ochre",
+        "name":  "مغرة",
         "hex":  "#CC7722"
     },
     {
-        "name":  "Office أخضر",
+        "name":  "أخضر مكتبي",
         "hex":  "#008000"
     },
     {
-        "name":  "Old Burgundy",
+        "name":  "عنابي قديم",
         "hex":  "#43302E"
     },
     {
-        "name":  "Old ذهبي",
+        "name":  "ذهبي قديم",
         "hex":  "#CFB53B"
     },
     {
-        "name":  "Old Heliotrope",
+        "name":  "هليوتروب قديم",
         "hex":  "#563C5C"
     },
     {
-        "name":  "Old Lace",
+        "name":  "دانتيل قديم",
         "hex":  "#FDF5E6"
     },
     {
-        "name":  "Old Lavender",
+        "name":  "لافندر قديم",
         "hex":  "#796878"
     },
     {
-        "name":  "Old Mauve",
+        "name":  "موف قديم",
         "hex":  "#673147"
     },
     {
-        "name":  "Old rose",
+        "name":  "ورد قديم",
         "hex":  "#C08081"
     },
     {
-        "name":  "Old فضي",
+        "name":  "فضي قديم",
         "hex":  "#848482"
     },
     {
-        "name":  "Olive",
+        "name":  "زيتوني",
         "hex":  "#808000"
     },
     {
-        "name":  "Olive Drab 7",
+        "name":  "زيتوني باهت 7",
         "hex":  "#3C341F"
     },
     {
-        "name":  "Olive Drab 3",
+        "name":  "زيتوني باهت 3",
         "hex":  "#6B8E23"
     },
     {
-        "name":  "Olive أخضر",
+        "name":  "أخضر زيتوني",
         "hex":  "#B5B35C"
     },
     {
-        "name":  "Olivine",
+        "name":  "زبرجد زيتوني",
         "hex":  "#9AB973"
     },
     {
-        "name":  "Onyx",
+        "name":  "عقيق أسود",
         "hex":  "#353839"
     },
     {
-        "name":  "Opal",
+        "name":  "أوبال",
         "hex":  "#A8C3BC"
     },
     {
-        "name":  "Opera Mauve",
+        "name":  "موف أوبرا",
         "hex":  "#B784A7"
     },
     {
@@ -2568,291 +2568,291 @@
         "hex":  "#FF6600"
     },
     {
-        "name":  "برتقالي Color Wheel",
+        "name":  "برتقالي (دولاب الألوان)",
         "hex":  "#FF7F00"
     },
     {
-        "name":  "برتقالي Crayola",
+        "name":  "برتقالي (كرايولا)",
         "hex":  "#FF7538"
     },
     {
-        "name":  "برتقالي Pantone",
+        "name":  "برتقالي (بانتون)",
         "hex":  "#FF5800"
     },
     {
-        "name":  "برتقالي Ryb",
+        "name":  "برتقالي (RYB)",
         "hex":  "#FB9902"
     },
     {
-        "name":  "برتقالي Web",
+        "name":  "برتقالي (ويب)",
         "hex":  "#FFA500"
     },
     {
-        "name":  "برتقالي Peel",
+        "name":  "قشر البرتقال",
         "hex":  "#FF9F00"
     },
     {
-        "name":  "برتقالي Soda",
+        "name":  "صودا برتقالية",
         "hex":  "#FA5B3D"
     },
     {
-        "name":  "برتقالي أحمر",
+        "name":  "برتقالي محمر",
         "hex":  "#FF681F"
     },
     {
-        "name":  "برتقالي أحمر Crayola",
+        "name":  "برتقالي محمر (كرايولا)",
         "hex":  "#FF5349"
     },
     {
-        "name":  "برتقالي أصفر",
+        "name":  "برتقالي مصفر",
         "hex":  "#F5BD1F"
     },
     {
-        "name":  "برتقالي أصفر Crayola",
+        "name":  "برتقالي مصفر (كرايولا)",
         "hex":  "#F8D568"
     },
     {
-        "name":  "Orchid",
+        "name":  "أوركيد",
         "hex":  "#DA70D6"
     },
     {
-        "name":  "Orchid Crayola",
+        "name":  "أوركيد (كرايولا)",
         "hex":  "#E29CD2"
     },
     {
-        "name":  "Orchid وردي",
+        "name":  "وردي أوركيد",
         "hex":  "#F2BDCD"
     },
     {
-        "name":  "Ou Crimson أحمر",
+        "name":  "قرمزي جامعة أوكلاهوما",
         "hex":  "#841617"
     },
     {
-        "name":  "Outer Space",
+        "name":  "الفضاء الخارجي",
         "hex":  "#414A4C"
     },
     {
-        "name":  "Outer Space Crayola",
+        "name":  "الفضاء الخارجي (كرايولا)",
         "hex":  "#2D383A"
     },
     {
-        "name":  "Outrageous برتقالي",
+        "name":  "برتقالي صارخ",
         "hex":  "#FF6E4A"
     },
     {
-        "name":  "Oxblood",
+        "name":  "دم الثور",
         "hex":  "#800020"
     },
     {
-        "name":  "Oxford أزرق",
+        "name":  "أزرق أكسفورد",
         "hex":  "#002147"
     },
     {
-        "name":  "Pacific أزرق",
+        "name":  "أزرق المحيط الهادئ",
         "hex":  "#1CA9C9"
     },
     {
-        "name":  "Pakistan أخضر",
+        "name":  "أخضر باكستاني",
         "hex":  "#006600"
     },
     {
-        "name":  "Palatinate أزرق",
+        "name":  "أزرق بالاتينات",
         "hex":  "#273BE2"
     },
     {
-        "name":  "Palatinate أرجواني",
+        "name":  "بنفسجي بالاتينات",
         "hex":  "#682860"
     },
     {
-        "name":  "باهت Aqua",
+        "name":  "سماوي شاحب",
         "hex":  "#BCD4E6"
     },
     {
-        "name":  "باهت Cerulean",
+        "name":  "سماوي باهت",
         "hex":  "#9BC4E2"
     },
     {
-        "name":  "باهت Copper",
+        "name":  "نحاسي شاحب",
         "hex":  "#DA8A67"
     },
     {
-        "name":  "باهت ذهبي",
+        "name":  "ذهبي شاحب",
         "hex":  "#E6BE8A"
     },
     {
-        "name":  "باهت Goldenrod",
+        "name":  "عصا الذهب الشاحب",
         "hex":  "#EEE8AA"
     },
     {
-        "name":  "باهت Lavender",
+        "name":  "لافندر شاحب",
         "hex":  "#DCD0FF"
     },
     {
-        "name":  "باهت وردي",
+        "name":  "وردي شاحب",
         "hex":  "#FADADD"
     },
     {
-        "name":  "باهت Plum",
+        "name":  "برقوقي شاحب",
         "hex":  "#DDA0DD"
     },
     {
-        "name":  "باهت أرجواني Pantone",
+        "name":  "بنفسجي شاحب (بانتون)",
         "hex":  "#FAE6FA"
     },
     {
-        "name":  "باهت أحمر بنفسجي",
+        "name":  "أحمر بنفسجي شاحب",
         "hex":  "#DB7093"
     },
     {
-        "name":  "باهت Robin Egg أزرق",
+        "name":  "أزرق بيض الروبن شاحب",
         "hex":  "#96DED1"
     },
     {
-        "name":  "باهت فضي",
+        "name":  "فضي شاحب",
         "hex":  "#C9C0BB"
     },
     {
-        "name":  "باهت ربيع Bud",
+        "name":  "أخضر برعمي ربيعي شاحب",
         "hex":  "#ECEBBD"
     },
     {
-        "name":  "باهت Taupe",
+        "name":  "رمادي بني شاحب",
         "hex":  "#BC987E"
     },
     {
-        "name":  "Pansy أرجواني",
+        "name":  "بنفسجي بانسيه",
         "hex":  "#78184A"
     },
     {
-        "name":  "Paolo Veronese أخضر",
+        "name":  "أخضر باولو فيرونيزي",
         "hex":  "#009B7D"
     },
     {
-        "name":  "Papaya Whip",
+        "name":  "بابايا مخفوقة",
         "hex":  "#FFEFD5"
     },
     {
-        "name":  "Paradise وردي",
+        "name":  "وردي فردوسي",
         "hex":  "#E63E62"
     },
     {
-        "name":  "Paris أخضر",
+        "name":  "أخضر باريسي",
         "hex":  "#50C878"
     },
     {
-        "name":  "Pastel وردي",
+        "name":  "وردي باستيل",
         "hex":  "#DEA5A4"
     },
     {
-        "name":  "Patriarch",
+        "name":  "بطريركي",
         "hex":  "#800080"
     },
     {
-        "name":  "Payne S رمادي",
+        "name":  "رمادي باين",
         "hex":  "#536878"
     },
     {
-        "name":  "Peach",
+        "name":  "خوخي",
         "hex":  "#FFE5B4"
     },
     {
-        "name":  "Peach Puff",
+        "name":  "نفخة الخوخ",
         "hex":  "#FFDAB9"
     },
     {
-        "name":  "Pear",
+        "name":  "كمثري",
         "hex":  "#D1E231"
     },
     {
-        "name":  "Pearl ذهبي",
+        "name":  "ذهبي لؤلؤي",
         "hex":  "#EAE0C8"
     },
     {
-        "name":  "Pearly أرجواني",
+        "name":  "بنفسجي لؤلؤي",
         "hex":  "#B768A2"
     },
     {
-        "name":  "Periwinkle",
+        "name":  "بريوينكل",
         "hex":  "#CCCCFF"
     },
     {
-        "name":  "Periwinkle Crayola",
+        "name":  "بريوينكل (كرايولا)",
         "hex":  "#C3CDE6"
     },
     {
-        "name":  "Permanent Geranium Lake",
+        "name":  "بحيرة إبرة الراعي الدائمة",
         "hex":  "#E12C2C"
     },
     {
-        "name":  "Persian أزرق",
+        "name":  "أزرق فارسي",
         "hex":  "#1C39BB"
     },
     {
-        "name":  "Persian أخضر",
+        "name":  "أخضر فارسي",
         "hex":  "#00A693"
     },
     {
-        "name":  "Persian Indigo",
+        "name":  "نيلي فارسي",
         "hex":  "#32127A"
     },
     {
-        "name":  "Persian برتقالي",
+        "name":  "برتقالي فارسي",
         "hex":  "#D99058"
     },
     {
-        "name":  "Persian وردي",
+        "name":  "وردي فارسي",
         "hex":  "#F77FBE"
     },
     {
-        "name":  "Persian Plum",
+        "name":  "برقوقي فارسي",
         "hex":  "#701C1C"
     },
     {
-        "name":  "Persian أحمر",
+        "name":  "أحمر فارسي",
         "hex":  "#CC3333"
     },
     {
-        "name":  "Persian rose",
+        "name":  "ورد فارسي",
         "hex":  "#FE28A2"
     },
     {
-        "name":  "Persimmon",
+        "name":  "كاكي برتقالي",
         "hex":  "#EC5800"
     },
     {
-        "name":  "Pewter أزرق",
+        "name":  "أزرق قصديري",
         "hex":  "#8BA8B7"
     },
     {
-        "name":  "Phlox",
+        "name":  "فلوكس",
         "hex":  "#DF00FF"
     },
     {
-        "name":  "Phthalo أزرق",
+        "name":  "أزرق فثالو",
         "hex":  "#000F89"
     },
     {
-        "name":  "Phthalo أخضر",
+        "name":  "أخضر فثالو",
         "hex":  "#123524"
     },
     {
-        "name":  "Picotee أزرق",
+        "name":  "أزرق بيكوتي",
         "hex":  "#2E2787"
     },
     {
-        "name":  "Pictorial Carmine",
+        "name":  "قرمزي تصويري",
         "hex":  "#C30B4E"
     },
     {
-        "name":  "Piggy وردي",
+        "name":  "وردي خنزيري",
         "hex":  "#FDDDE6"
     },
     {
-        "name":  "Pine أخضر",
+        "name":  "أخضر صنوبري",
         "hex":  "#01796F"
     },
     {
-        "name":  "Pine Tree",
+        "name":  "شجرة صنوبر",
         "hex":  "#2A2F23"
     },
     {
@@ -2860,91 +2860,91 @@
         "hex":  "#FFC0CB"
     },
     {
-        "name":  "وردي Pantone",
+        "name":  "وردي (بانتون)",
         "hex":  "#D74894"
     },
     {
-        "name":  "وردي Flamingo",
+        "name":  "وردي فلامنغو",
         "hex":  "#FC74FD"
     },
     {
-        "name":  "وردي Lace",
+        "name":  "دانتيل وردي",
         "hex":  "#FFDDF4"
     },
     {
-        "name":  "وردي Lavender",
+        "name":  "لافندر وردي",
         "hex":  "#D8B2D1"
     },
     {
-        "name":  "وردي Sherbet",
+        "name":  "شربات وردي",
         "hex":  "#F78FA7"
     },
     {
-        "name":  "Pistachio",
+        "name":  "فستقي",
         "hex":  "#93C572"
     },
     {
-        "name":  "Platinum",
+        "name":  "بلاتيني",
         "hex":  "#E5E4E2"
     },
     {
-        "name":  "Plum",
+        "name":  "برقوقي",
         "hex":  "#8E4585"
     },
     {
-        "name":  "Plum Web",
+        "name":  "برقوقي (ويب)",
         "hex":  "#DDA0DD"
     },
     {
-        "name":  "Plump أرجواني",
+        "name":  "بنفسجي ممتلئ",
         "hex":  "#5946B2"
     },
     {
-        "name":  "Polished Pine",
+        "name":  "صنوبري مصقول",
         "hex":  "#5DA493"
     },
     {
-        "name":  "Pomp And Power",
+        "name":  "فخامة وقوة",
         "hex":  "#86608E"
     },
     {
-        "name":  "Popstar",
+        "name":  "نجم البوب",
         "hex":  "#BE4F62"
     },
     {
-        "name":  "Portland برتقالي",
+        "name":  "برتقالي بورتلاند",
         "hex":  "#FF5A36"
     },
     {
-        "name":  "Powder أزرق",
+        "name":  "أزرق بودرة",
         "hex":  "#B0E0E6"
     },
     {
-        "name":  "Princeton برتقالي",
+        "name":  "برتقالي برينستون",
         "hex":  "#F58025"
     },
     {
-        "name":  "Prune",
+        "name":  "برقوق مجفف",
         "hex":  "#701C1C"
     },
     {
-        "name":  "Prussian أزرق",
+        "name":  "أزرق بروسي",
         "hex":  "#003153"
     },
     {
-        "name":  "Psychedelic أرجواني",
+        "name":  "بنفسجي سايكيديلي",
         "hex":  "#DF00FF"
     },
     {
-        "name":  "Puce",
+        "name":  "بني برغوثي",
         "hex":  "#CC8899"
     },
     {
-        "name":  "Pullman بني Ups بني",
+        "name":  "بني بولمان (UPS)",
         "hex":  "#644117"
     },
     {
-        "name":  "Pumpkin",
+        "name":  "يقطيني",
         "hex":  "#FF7518"
     },
     {
@@ -2952,99 +2952,99 @@
         "hex":  "#6A0DAD"
     },
     {
-        "name":  "أرجواني HTML",
+        "name":  "أرجواني (HTML)",
         "hex":  "#800080"
     },
     {
-        "name":  "أرجواني Munsell",
+        "name":  "أرجواني (مونسيل)",
         "hex":  "#9F00C5"
     },
     {
-        "name":  "أرجواني X 11",
+        "name":  "أرجواني (X11)",
         "hex":  "#A020F0"
     },
     {
-        "name":  "أرجواني Mountain Majesty",
+        "name":  "جلال الجبل الأرجواني",
         "hex":  "#9678B6"
     },
     {
-        "name":  "أرجواني navy",
+        "name":  "أرجواني كحلي",
         "hex":  "#4E5180"
     },
     {
-        "name":  "أرجواني Pizzazz",
+        "name":  "بنفسجي مبهر",
         "hex":  "#FE4EDA"
     },
     {
-        "name":  "أرجواني Plum",
+        "name":  "برقوقي أرجواني",
         "hex":  "#9C51B6"
     },
     {
-        "name":  "Purpureus",
+        "name":  "أرجواني ملكي قديم",
         "hex":  "#9A4EAE"
     },
     {
-        "name":  "Queen أزرق",
+        "name":  "أزرق ملكي",
         "hex":  "#436B95"
     },
     {
-        "name":  "Queen وردي",
+        "name":  "وردي ملكي",
         "hex":  "#E8CCD7"
     },
     {
-        "name":  "Quick فضي",
+        "name":  "فضة سريعة",
         "hex":  "#A6A6A6"
     },
     {
-        "name":  "Quinacridone magenta",
+        "name":  "ماجنتا كيناكريدون",
         "hex":  "#8E3A59"
     },
     {
-        "name":  "Radical أحمر",
+        "name":  "أحمر راديكالي",
         "hex":  "#FF355E"
     },
     {
-        "name":  "Raisin أسود",
+        "name":  "أسود زبيبي",
         "hex":  "#242124"
     },
     {
-        "name":  "Rajah",
+        "name":  "راجا",
         "hex":  "#FBAB60"
     },
     {
-        "name":  "Raspberry",
+        "name":  "توتي أحمر",
         "hex":  "#E30B5D"
     },
     {
-        "name":  "Raspberry Glace",
+        "name":  "توت مثلج",
         "hex":  "#915F6D"
     },
     {
-        "name":  "Raspberry rose",
+        "name":  "ورد التوت",
         "hex":  "#B3446C"
     },
     {
-        "name":  "Raw Sienna",
+        "name":  "سيينا خام",
         "hex":  "#D68A59"
     },
     {
-        "name":  "Raw Umber",
+        "name":  "أمبر خام",
         "hex":  "#826644"
     },
     {
-        "name":  "Razzle Dazzle rose",
+        "name":  "ورد مبهر",
         "hex":  "#FF33CC"
     },
     {
-        "name":  "Razzmatazz",
+        "name":  "راز متاز",
         "hex":  "#E3256B"
     },
     {
-        "name":  "Razzmic Berry",
+        "name":  "توت رازميك",
         "hex":  "#8D4E85"
     },
     {
-        "name":  "Rebecca أرجواني",
+        "name":  "بنفسجي ريبيكا",
         "hex":  "#663399"
     },
     {
@@ -3052,31 +3052,31 @@
         "hex":  "#FF0000"
     },
     {
-        "name":  "أحمر Crayola",
+        "name":  "أحمر (كرايولا)",
         "hex":  "#EE204D"
     },
     {
-        "name":  "أحمر Munsell",
+        "name":  "أحمر (مونسيل)",
         "hex":  "#F2003C"
     },
     {
-        "name":  "أحمر Ncs",
+        "name":  "أحمر (NCS)",
         "hex":  "#C40233"
     },
     {
-        "name":  "أحمر Pantone",
+        "name":  "أحمر (بانتون)",
         "hex":  "#ED2939"
     },
     {
-        "name":  "أحمر Pigment",
+        "name":  "أحمر (صبغة)",
         "hex":  "#ED1C24"
     },
     {
-        "name":  "أحمر Ryb",
+        "name":  "أحمر (RYB)",
         "hex":  "#FE2712"
     },
     {
-        "name":  "أحمر Salsa",
+        "name":  "صلصة حمراء",
         "hex":  "#FD3A4A"
     },
     {
@@ -3084,11 +3084,11 @@
         "hex":  "#FF5349"
     },
     {
-        "name":  "أحمر برتقالي Color Wheel",
+        "name":  "أحمر برتقالي (دولاب الألوان)",
         "hex":  "#FF4500"
     },
     {
-        "name":  "أحمر برتقالي Crayola",
+        "name":  "أحمر برتقالي (كرايولا)",
         "hex":  "#FF681F"
     },
     {
@@ -3100,323 +3100,323 @@
         "hex":  "#C71585"
     },
     {
-        "name":  "أحمر بنفسجي Color Wheel",
+        "name":  "أحمر بنفسجي (دولاب الألوان)",
         "hex":  "#922B3E"
     },
     {
-        "name":  "أحمر بنفسجي Crayola",
+        "name":  "أحمر بنفسجي (كرايولا)",
         "hex":  "#C0448F"
     },
     {
-        "name":  "Redwood",
+        "name":  "خشب الأحمر",
         "hex":  "#A45A52"
     },
     {
-        "name":  "Registration أسود",
+        "name":  "أسود التسجيل",
         "hex":  "#000000"
     },
     {
-        "name":  "Resolution أزرق",
+        "name":  "أزرق الحسم",
         "hex":  "#002387"
     },
     {
-        "name":  "Rhythm",
+        "name":  "إيقاع",
         "hex":  "#777696"
     },
     {
-        "name":  "Rich أسود",
+        "name":  "أسود غني",
         "hex":  "#004040"
     },
     {
-        "name":  "Rich أسود Fogra 29",
+        "name":  "أسود غني (فوغرا 29)",
         "hex":  "#010B13"
     },
     {
-        "name":  "Rich أسود Fogra 39",
+        "name":  "أسود غني (فوغرا 39)",
         "hex":  "#010203"
     },
     {
-        "name":  "Rich Carmine",
+        "name":  "قرمزي غني",
         "hex":  "#D70040"
     },
     {
-        "name":  "Rich Lilac",
+        "name":  "ليلكي غني",
         "hex":  "#B666D2"
     },
     {
-        "name":  "Rich maroon",
+        "name":  "عنابي غني",
         "hex":  "#B03060"
     },
     {
-        "name":  "Rifle أخضر",
+        "name":  "أخضر بندقية",
         "hex":  "#444C38"
     },
     {
-        "name":  "Robin Egg أزرق",
+        "name":  "أزرق بيض الروبن",
         "hex":  "#00CCCC"
     },
     {
-        "name":  "Rocket metallic",
+        "name":  "معدني صاروخي",
         "hex":  "#8A7F80"
     },
     {
-        "name":  "Roman فضي",
+        "name":  "فضي روماني",
         "hex":  "#838996"
     },
     {
-        "name":  "rose",
+        "name":  "ورد",
         "hex":  "#FF007F"
     },
     {
-        "name":  "rose Bonbon",
+        "name":  "ورد بونبون",
         "hex":  "#F9429E"
     },
     {
-        "name":  "rose Dust",
+        "name":  "غبار الورد",
         "hex":  "#9E5E6F"
     },
     {
-        "name":  "rose Ebony",
+        "name":  "أبنوس وردي",
         "hex":  "#674846"
     },
     {
-        "name":  "rose Madder",
+        "name":  "مادر وردي",
         "hex":  "#E32636"
     },
     {
-        "name":  "rose وردي",
+        "name":  "وردي زهري",
         "hex":  "#FF66CC"
     },
     {
-        "name":  "rose Quartz",
+        "name":  "كوارتز وردي",
         "hex":  "#AA98A9"
     },
     {
-        "name":  "rose أحمر",
+        "name":  "أحمر وردي",
         "hex":  "#C21E56"
     },
     {
-        "name":  "rose Taupe",
+        "name":  "رمادي بني وردي",
         "hex":  "#905D5D"
     },
     {
-        "name":  "rose Vale",
+        "name":  "وادي الورد",
         "hex":  "#AB4E52"
     },
     {
-        "name":  "Rosewood",
+        "name":  "خشب الورد",
         "hex":  "#65000B"
     },
     {
-        "name":  "Rosso Corsa",
+        "name":  "روسو كورسا",
         "hex":  "#D40000"
     },
     {
-        "name":  "Rosy بني",
+        "name":  "بني وردي",
         "hex":  "#BC8F8F"
     },
     {
-        "name":  "Royal أزرق داكن",
+        "name":  "أزرق ملكي داكن",
         "hex":  "#002366"
     },
     {
-        "name":  "Royal أزرق فاتح",
+        "name":  "أزرق ملكي فاتح",
         "hex":  "#4169E1"
     },
     {
-        "name":  "Royal أرجواني",
+        "name":  "أرجواني ملكي",
         "hex":  "#7851A9"
     },
     {
-        "name":  "Royal أصفر",
+        "name":  "أصفر ملكي",
         "hex":  "#FADA5E"
     },
     {
-        "name":  "Ruber",
+        "name":  "روبر",
         "hex":  "#CE4676"
     },
     {
-        "name":  "Rubine أحمر",
+        "name":  "أحمر روبين",
         "hex":  "#D10056"
     },
     {
-        "name":  "Ruby",
+        "name":  "ياقوت",
         "hex":  "#E0115F"
     },
     {
-        "name":  "Ruby أحمر",
+        "name":  "أحمر ياقوتي",
         "hex":  "#9B111E"
     },
     {
-        "name":  "Rufous",
+        "name":  "أحمر زنجبيلي",
         "hex":  "#A81C07"
     },
     {
-        "name":  "Russet",
+        "name":  "بني محمر",
         "hex":  "#80461B"
     },
     {
-        "name":  "Russian أخضر",
+        "name":  "أخضر روسي",
         "hex":  "#679267"
     },
     {
-        "name":  "Russian بنفسجي",
+        "name":  "بنفسجي روسي",
         "hex":  "#32174D"
     },
     {
-        "name":  "Rust",
+        "name":  "صدأ",
         "hex":  "#B7410E"
     },
     {
-        "name":  "Rusty أحمر",
+        "name":  "أحمر صدئ",
         "hex":  "#DA2C43"
     },
     {
-        "name":  "Sacramento State أخضر",
+        "name":  "أخضر ولاية سكرامنتو",
         "hex":  "#043927"
     },
     {
-        "name":  "Saddle بني",
+        "name":  "بني سرج",
         "hex":  "#8B4513"
     },
     {
-        "name":  "Safety برتقالي",
+        "name":  "برتقالي أمان",
         "hex":  "#FF7800"
     },
     {
-        "name":  "Safety برتقالي Blaze برتقالي",
+        "name":  "برتقالي أمان (برتقالي ساطع)",
         "hex":  "#FF6700"
     },
     {
-        "name":  "Safety أصفر",
+        "name":  "أصفر أمان",
         "hex":  "#EED202"
     },
     {
-        "name":  "Saffron",
+        "name":  "زعفراني",
         "hex":  "#F4C430"
     },
     {
-        "name":  "Sage",
+        "name":  "مريمي",
         "hex":  "#BCB88A"
     },
     {
-        "name":  "Salmon",
+        "name":  "سلموني",
         "hex":  "#FA8072"
     },
     {
-        "name":  "Salmon وردي",
+        "name":  "وردي سلموني",
         "hex":  "#FF91A4"
     },
     {
-        "name":  "Sand",
+        "name":  "رملي",
         "hex":  "#C2B280"
     },
     {
-        "name":  "Sand Dune",
+        "name":  "كثبان رملية",
         "hex":  "#967117"
     },
     {
-        "name":  "Sandy بني",
+        "name":  "بني رملي",
         "hex":  "#F4A460"
     },
     {
-        "name":  "Sandy Taupe",
+        "name":  "رمادي بني رملي",
         "hex":  "#967117"
     },
     {
-        "name":  "Sap أخضر",
+        "name":  "أخضر نسغي",
         "hex":  "#507D2A"
     },
     {
-        "name":  "Sapphire",
+        "name":  "سافير",
         "hex":  "#0F52BA"
     },
     {
-        "name":  "Sapphire Crayola",
+        "name":  "سافير (كرايولا)",
         "hex":  "#0067A5"
     },
     {
-        "name":  "Sapphire أزرق",
+        "name":  "أزرق سافير",
         "hex":  "#0067A5"
     },
     {
-        "name":  "Satin Sheen ذهبي",
+        "name":  "ذهبي ساتاني لامع",
         "hex":  "#CBA135"
     },
     {
-        "name":  "Scarlet",
+        "name":  "قرمزي ناري",
         "hex":  "#FF2400"
     },
     {
-        "name":  "Schauss وردي",
+        "name":  "وردي شاوس",
         "hex":  "#FF91AF"
     },
     {
-        "name":  "School Bus أصفر",
+        "name":  "أصفر حافلة مدرسية",
         "hex":  "#FFD800"
     },
     {
-        "name":  "Screamin أخضر",
+        "name":  "أخضر صارخ",
         "hex":  "#66FF66"
     },
     {
-        "name":  "بحري أخضر",
+        "name":  "أخضر بحري",
         "hex":  "#2E8B57"
     },
     {
-        "name":  "بحري أخضر Crayola",
+        "name":  "أخضر بحري (كرايولا)",
         "hex":  "#00FFCD"
     },
     {
-        "name":  "Seal بني",
+        "name":  "بني فقمة",
         "hex":  "#59260B"
     },
     {
-        "name":  "Seashell",
+        "name":  "صدفي",
         "hex":  "#FFF5EE"
     },
     {
-        "name":  "Selective أصفر",
+        "name":  "أصفر انتقائي",
         "hex":  "#FFBA00"
     },
     {
-        "name":  "Sepia",
+        "name":  "سيبيا",
         "hex":  "#704214"
     },
     {
-        "name":  "Shadow",
+        "name":  "ظل",
         "hex":  "#8A795D"
     },
     {
-        "name":  "Shadow أزرق",
+        "name":  "أزرق ظليل",
         "hex":  "#778BA5"
     },
     {
-        "name":  "Shamrock أخضر",
+        "name":  "أخضر النفل",
         "hex":  "#009E60"
     },
     {
-        "name":  "Sheen أخضر",
+        "name":  "أخضر شين",
         "hex":  "#8FD400"
     },
     {
-        "name":  "Shimmering Blush",
+        "name":  "خجل متلألئ",
         "hex":  "#D98695"
     },
     {
-        "name":  "Shiny Shamrock",
+        "name":  "نفل لامع",
         "hex":  "#5FA778"
     },
     {
-        "name":  "Shocking وردي",
+        "name":  "وردي صادم",
         "hex":  "#FC0FC0"
     },
     {
-        "name":  "Shocking وردي Crayola",
+        "name":  "وردي صادم (كرايولا)",
         "hex":  "#FF6FFF"
     },
     {
-        "name":  "Sienna",
+        "name":  "سيينا",
         "hex":  "#882D17"
     },
     {
@@ -3424,203 +3424,203 @@
         "hex":  "#C0C0C0"
     },
     {
-        "name":  "فضي Crayola",
+        "name":  "فضي (كرايولا)",
         "hex":  "#C9C0BB"
     },
     {
-        "name":  "فضي metallic",
+        "name":  "فضي معدني",
         "hex":  "#AAA9AD"
     },
     {
-        "name":  "فضي Chalice",
+        "name":  "فضي كأس",
         "hex":  "#ACACAC"
     },
     {
-        "name":  "فضي Foil",
+        "name":  "رقائق فضية",
         "hex":  "#AFB1AE"
     },
     {
-        "name":  "فضي Lake أزرق",
+        "name":  "أزرق البحيرة الفضية",
         "hex":  "#5D89BA"
     },
     {
-        "name":  "فضي وردي",
+        "name":  "وردي فضي",
         "hex":  "#C4AEAD"
     },
     {
-        "name":  "فضي Sand",
+        "name":  "رمل فضي",
         "hex":  "#BFC1C2"
     },
     {
-        "name":  "Sinopia",
+        "name":  "سينوبيا",
         "hex":  "#CB410B"
     },
     {
-        "name":  "Sizzling أحمر",
+        "name":  "أحمر لاهب",
         "hex":  "#FF3855"
     },
     {
-        "name":  "Sizzling شروق",
+        "name":  "شروق لاهب",
         "hex":  "#FFDB00"
     },
     {
-        "name":  "Skobeloff",
+        "name":  "سكوبيلوف",
         "hex":  "#007474"
     },
     {
-        "name":  "sky أزرق",
+        "name":  "أزرق سماوي",
         "hex":  "#87CEEB"
     },
     {
-        "name":  "sky أزرق Crayola",
+        "name":  "أزرق سماوي (كرايولا)",
         "hex":  "#76D7EA"
     },
     {
-        "name":  "sky magenta",
+        "name":  "ماجنتا سماوية",
         "hex":  "#CF71AF"
     },
     {
-        "name":  "Slate أزرق",
+        "name":  "أزرق أردوازي",
         "hex":  "#6A5ACD"
     },
     {
-        "name":  "Slate رمادي",
+        "name":  "رمادي أردوازي",
         "hex":  "#708090"
     },
     {
-        "name":  "Slimy أخضر",
+        "name":  "أخضر لزج",
         "hex":  "#299617"
     },
     {
-        "name":  "Smalt داكن Powder أزرق",
+        "name":  "سمالت (أزرق بودرة داكن)",
         "hex":  "#003399"
     },
     {
-        "name":  "Smitten",
+        "name":  "مفتون",
         "hex":  "#C84186"
     },
     {
-        "name":  "Smoky أسود",
+        "name":  "أسود دخاني",
         "hex":  "#100C08"
     },
     {
-        "name":  "Smoky Topaz",
+        "name":  "توباز دخاني",
         "hex":  "#933D41"
     },
     {
-        "name":  "Snow",
+        "name":  "ثلجي",
         "hex":  "#FFFAFA"
     },
     {
-        "name":  "Solid وردي",
+        "name":  "وردي صلب",
         "hex":  "#893843"
     },
     {
-        "name":  "Sonic فضي",
+        "name":  "فضي سونيك",
         "hex":  "#757575"
     },
     {
-        "name":  "Space Cadet",
+        "name":  "كاديت الفضاء",
         "hex":  "#1D2951"
     },
     {
-        "name":  "Spanish Bistre",
+        "name":  "بيستر إسباني",
         "hex":  "#807532"
     },
     {
-        "name":  "Spanish أزرق",
+        "name":  "أزرق إسباني",
         "hex":  "#0070B8"
     },
     {
-        "name":  "Spanish Carmine",
+        "name":  "قرمزي إسباني",
         "hex":  "#D10047"
     },
     {
-        "name":  "Spanish رمادي",
+        "name":  "رمادي إسباني",
         "hex":  "#989898"
     },
     {
-        "name":  "Spanish أخضر",
+        "name":  "أخضر إسباني",
         "hex":  "#009150"
     },
     {
-        "name":  "Spanish برتقالي",
+        "name":  "برتقالي إسباني",
         "hex":  "#E86100"
     },
     {
-        "name":  "Spanish وردي",
+        "name":  "وردي إسباني",
         "hex":  "#F7BFBE"
     },
     {
-        "name":  "Spanish أحمر",
+        "name":  "أحمر إسباني",
         "hex":  "#E60026"
     },
     {
-        "name":  "Spanish sky أزرق",
+        "name":  "أزرق سماوي إسباني",
         "hex":  "#00FFFF"
     },
     {
-        "name":  "Spanish بنفسجي",
+        "name":  "بنفسجي إسباني",
         "hex":  "#4C2882"
     },
     {
-        "name":  "Spanish Viridian",
+        "name":  "فيريديان إسباني",
         "hex":  "#007F5C"
     },
     {
-        "name":  "ربيع Bud",
+        "name":  "برعم الربيع",
         "hex":  "#A7FC00"
     },
     {
-        "name":  "ربيع Frost",
+        "name":  "صقيع الربيع",
         "hex":  "#87FF2A"
     },
     {
-        "name":  "ربيع أخضر",
+        "name":  "أخضر ربيعي",
         "hex":  "#00FF7F"
     },
     {
-        "name":  "ربيع أخضر Crayola",
+        "name":  "أخضر ربيعي (كرايولا)",
         "hex":  "#ECEBBD"
     },
     {
-        "name":  "St Patrick S أزرق",
+        "name":  "أزرق القديس باتريك",
         "hex":  "#23297A"
     },
     {
-        "name":  "Star Command أزرق",
+        "name":  "أزرق قيادة النجوم",
         "hex":  "#007BB8"
     },
     {
-        "name":  "Steel أزرق",
+        "name":  "أزرق فولاذي",
         "hex":  "#4682B4"
     },
     {
-        "name":  "Steel وردي",
+        "name":  "وردي فولاذي",
         "hex":  "#CC33CC"
     },
     {
-        "name":  "Steel Teal",
+        "name":  "أخضر مزرق فولاذي",
         "hex":  "#5F8A8B"
     },
     {
-        "name":  "Stil De Grain أصفر",
+        "name":  "أصفر ستيل دي غرين",
         "hex":  "#FADA5E"
     },
     {
-        "name":  "Straw",
+        "name":  "قشي",
         "hex":  "#E4D96F"
     },
     {
-        "name":  "Sugar Plum",
+        "name":  "برقوق سكري",
         "hex":  "#914E75"
     },
     {
-        "name":  "Sunglow",
+        "name":  "وهج الشمس",
         "hex":  "#FFCC33"
     },
     {
-        "name":  "Sunray",
+        "name":  "شعاع الشمس",
         "hex":  "#E3AB57"
     },
     {
@@ -3628,243 +3628,243 @@
         "hex":  "#FAD6A5"
     },
     {
-        "name":  "Super وردي",
+        "name":  "وردي فائق",
         "hex":  "#CF6BA9"
     },
     {
-        "name":  "Sweet بني",
+        "name":  "بني حلو",
         "hex":  "#A83731"
     },
     {
-        "name":  "Tan",
+        "name":  "برونزي فاتح",
         "hex":  "#D2B48C"
     },
     {
-        "name":  "Tan Crayola",
+        "name":  "برونزي فاتح (كرايولا)",
         "hex":  "#D99A6C"
     },
     {
-        "name":  "Tangerine",
+        "name":  "ماندرين",
         "hex":  "#F28500"
     },
     {
-        "name":  "Tango وردي",
+        "name":  "وردي تانغو",
         "hex":  "#E4717A"
     },
     {
-        "name":  "Tart برتقالي",
+        "name":  "برتقالي لاذع",
         "hex":  "#FB4D46"
     },
     {
-        "name":  "Taupe",
+        "name":  "رمادي بني",
         "hex":  "#483C32"
     },
     {
-        "name":  "Taupe رمادي",
+        "name":  "رمادي بني مائل للرمادي",
         "hex":  "#8B8589"
     },
     {
-        "name":  "Tea أخضر",
+        "name":  "أخضر الشاي",
         "hex":  "#D0F0C0"
     },
     {
-        "name":  "Tea rose",
+        "name":  "ورد الشاي",
         "hex":  "#F88379"
     },
     {
-        "name":  "Teal",
+        "name":  "تيل",
         "hex":  "#008080"
     },
     {
-        "name":  "Teal أزرق",
+        "name":  "أزرق تيل",
         "hex":  "#367588"
     },
     {
-        "name":  "Telemagenta",
+        "name":  "تيليماجنتا",
         "hex":  "#CF3476"
     },
     {
-        "name":  "Tenn Tawny",
+        "name":  "بني تينيسي",
         "hex":  "#CD5700"
     },
     {
-        "name":  "Terra Cotta",
+        "name":  "تيراكوتا",
         "hex":  "#E2725B"
     },
     {
-        "name":  "Thistle",
+        "name":  "شوكي",
         "hex":  "#D8BFD8"
     },
     {
-        "name":  "Thulian وردي",
+        "name":  "وردي ثوليان",
         "hex":  "#DE6FA1"
     },
     {
-        "name":  "Tickle Me وردي",
+        "name":  "وردي دغدغني",
         "hex":  "#FC89AC"
     },
     {
-        "name":  "Tiffany أزرق",
+        "name":  "أزرق تيفاني",
         "hex":  "#0ABAB5"
     },
     {
-        "name":  "Timberwolf",
+        "name":  "ذئب الغابات",
         "hex":  "#DBD7D2"
     },
     {
-        "name":  "Titanium أصفر",
+        "name":  "أصفر تيتانيوم",
         "hex":  "#EEE600"
     },
     {
-        "name":  "Tomato",
+        "name":  "طماطمي",
         "hex":  "#FF6347"
     },
     {
-        "name":  "Tropical Rain غابة",
+        "name":  "غابة مطيرة استوائية",
         "hex":  "#00755E"
     },
     {
-        "name":  "حقيقي أزرق",
+        "name":  "أزرق حقيقي",
         "hex":  "#2D68C4"
     },
     {
-        "name":  "Tufts أزرق",
+        "name":  "أزرق تافتس",
         "hex":  "#3E8EDE"
     },
     {
-        "name":  "Tumbleweed",
+        "name":  "عشب متدحرج",
         "hex":  "#DEAA88"
     },
     {
-        "name":  "Turquoise",
+        "name":  "فيروزي",
         "hex":  "#40E0D0"
     },
     {
-        "name":  "Turquoise أزرق",
+        "name":  "أزرق فيروزي",
         "hex":  "#00FFEF"
     },
     {
-        "name":  "Turquoise أخضر",
+        "name":  "أخضر فيروزي",
         "hex":  "#A0D6B4"
     },
     {
-        "name":  "Turtle أخضر",
+        "name":  "أخضر سلحفاة",
         "hex":  "#8A9A5B"
     },
     {
-        "name":  "Tuscan",
+        "name":  "توسكاني",
         "hex":  "#FAD6A5"
     },
     {
-        "name":  "Tuscan بني",
+        "name":  "بني توسكاني",
         "hex":  "#6F4E37"
     },
     {
-        "name":  "Tuscan أحمر",
+        "name":  "أحمر توسكاني",
         "hex":  "#7C4848"
     },
     {
-        "name":  "Tuscan Tan",
+        "name":  "بني فاتح توسكاني",
         "hex":  "#A67B5B"
     },
     {
-        "name":  "Tuscany",
+        "name":  "توسكانا",
         "hex":  "#C09999"
     },
     {
-        "name":  "Twilight Lavender",
+        "name":  "لافندر الشفق",
         "hex":  "#8A496B"
     },
     {
-        "name":  "Tyrian أرجواني",
+        "name":  "أرجواني صوري",
         "hex":  "#66023C"
     },
     {
-        "name":  "Ua أزرق",
+        "name":  "أزرق جامعة أريزونا",
         "hex":  "#0033AA"
     },
     {
-        "name":  "Ua أحمر",
+        "name":  "أحمر جامعة أريزونا",
         "hex":  "#D9004C"
     },
     {
-        "name":  "Ultra وردي",
+        "name":  "وردي فائق السطوع",
         "hex":  "#FF6FFF"
     },
     {
-        "name":  "Ultra أحمر",
+        "name":  "أحمر فائق السطوع",
         "hex":  "#FC6C85"
     },
     {
-        "name":  "Ultramarine",
+        "name":  "أزرق بحري",
         "hex":  "#3F00FF"
     },
     {
-        "name":  "Ultramarine أزرق",
+        "name":  "أزرق بحري فاتح",
         "hex":  "#4166F5"
     },
     {
-        "name":  "Umber",
+        "name":  "أمبر",
         "hex":  "#635147"
     },
     {
-        "name":  "Unbleached Silk",
+        "name":  "حرير غير مبيض",
         "hex":  "#FFDDCA"
     },
     {
-        "name":  "United Nations أزرق",
+        "name":  "أزرق الأمم المتحدة",
         "hex":  "#5B92E5"
     },
     {
-        "name":  "Unmellow أصفر",
+        "name":  "أصفر غير ناعم",
         "hex":  "#FFFF66"
     },
     {
-        "name":  "Up غابة أخضر",
+        "name":  "أخضر غابة (جامعة الفلبين)",
         "hex":  "#014421"
     },
     {
-        "name":  "Up maroon",
+        "name":  "عنابي (جامعة الفلبين)",
         "hex":  "#7B1113"
     },
     {
-        "name":  "Upsdell أحمر",
+        "name":  "أحمر أبسديل",
         "hex":  "#AE2029"
     },
     {
-        "name":  "Usafa أزرق",
+        "name":  "أزرق أكاديمية القوات الجوية",
         "hex":  "#004F98"
     },
     {
-        "name":  "Van Dyke بني",
+        "name":  "بني فان دايك",
         "hex":  "#664228"
     },
     {
-        "name":  "Vanilla",
+        "name":  "فانيلا",
         "hex":  "#F3E5AB"
     },
     {
-        "name":  "Vanilla Ice",
+        "name":  "آيس فانيلا",
         "hex":  "#F38FA9"
     },
     {
-        "name":  "Vegas ذهبي",
+        "name":  "ذهبي لاس فيغاس",
         "hex":  "#C5B358"
     },
     {
-        "name":  "Venetian أحمر",
+        "name":  "أحمر البندقية",
         "hex":  "#C80815"
     },
     {
-        "name":  "Verdigris",
+        "name":  "أخضر نحاسي",
         "hex":  "#43B3AE"
     },
     {
-        "name":  "Vermilion",
+        "name":  "فيرميليون",
         "hex":  "#E34234"
     },
     {
-        "name":  "Veronica",
+        "name":  "فيرونيكا",
         "hex":  "#A020F0"
     },
     {
@@ -3872,67 +3872,67 @@
         "hex":  "#8F00FF"
     },
     {
-        "name":  "بنفسجي Color Wheel",
+        "name":  "بنفسجي (دولاب الألوان)",
         "hex":  "#7F00FF"
     },
     {
-        "name":  "بنفسجي Crayola",
+        "name":  "بنفسجي (كرايولا)",
         "hex":  "#963D7F"
     },
     {
-        "name":  "بنفسجي Ryb",
+        "name":  "بنفسجي (RYB)",
         "hex":  "#8601AF"
     },
     {
-        "name":  "بنفسجي Web",
+        "name":  "بنفسجي (ويب)",
         "hex":  "#EE82EE"
     },
     {
-        "name":  "بنفسجي أزرق",
+        "name":  "بنفسجي مزرق",
         "hex":  "#324AB2"
     },
     {
-        "name":  "بنفسجي أزرق Crayola",
+        "name":  "بنفسجي مزرق (كرايولا)",
         "hex":  "#766EC8"
     },
     {
-        "name":  "بنفسجي أحمر",
+        "name":  "بنفسجي محمر",
         "hex":  "#F75394"
     },
     {
-        "name":  "Viridian",
+        "name":  "فيريديان",
         "hex":  "#40826D"
     },
     {
-        "name":  "Viridian أخضر",
+        "name":  "أخضر فيريديان",
         "hex":  "#009698"
     },
     {
-        "name":  "Vivid Burgundy",
+        "name":  "عنابي زاهٍ",
         "hex":  "#9F1D35"
     },
     {
-        "name":  "Vivid sky أزرق",
+        "name":  "أزرق سماوي زاهٍ",
         "hex":  "#00CCFF"
     },
     {
-        "name":  "Vivid Tangerine",
+        "name":  "يوسفي زاهٍ",
         "hex":  "#FFA089"
     },
     {
-        "name":  "Vivid بنفسجي",
+        "name":  "بنفسجي زاهٍ",
         "hex":  "#9F00FF"
     },
     {
-        "name":  "Volt",
+        "name":  "فولت",
         "hex":  "#CEFF00"
     },
     {
-        "name":  "Warm أسود",
+        "name":  "أسود دافئ",
         "hex":  "#004242"
     },
     {
-        "name":  "Wheat",
+        "name":  "قمحي",
         "hex":  "#F5DEB3"
     },
     {
@@ -3940,51 +3940,51 @@
         "hex":  "#FFFFFF"
     },
     {
-        "name":  "Wild أزرق Yonder",
+        "name":  "أزرق الأفق البري",
         "hex":  "#A2ADD0"
     },
     {
-        "name":  "Wild Orchid",
+        "name":  "أوركيد بري",
         "hex":  "#D470A2"
     },
     {
-        "name":  "Wild Strawberry",
+        "name":  "فراولة برية",
         "hex":  "#FF43A4"
     },
     {
-        "name":  "Wild Watermelon",
+        "name":  "بطيخ بري",
         "hex":  "#FC6C85"
     },
     {
-        "name":  "Windsor Tan",
+        "name":  "برونزي ويندسور",
         "hex":  "#A75502"
     },
     {
-        "name":  "Wine",
+        "name":  "نبيذي",
         "hex":  "#722F37"
     },
     {
-        "name":  "Wine Dregs",
+        "name":  "ثفل النبيذ",
         "hex":  "#673147"
     },
     {
-        "name":  "شتاء sky",
+        "name":  "سماء الشتاء",
         "hex":  "#FF007C"
     },
     {
-        "name":  "Wintergreen Dream",
+        "name":  "حلم نبات الشتاء",
         "hex":  "#56887D"
     },
     {
-        "name":  "Wisteria",
+        "name":  "وستارية",
         "hex":  "#C9A0DC"
     },
     {
-        "name":  "Wood بني",
+        "name":  "بني خشبي",
         "hex":  "#C19A6B"
     },
     {
-        "name":  "Yale أزرق",
+        "name":  "أزرق ييل",
         "hex":  "#0F4D92"
     },
     {
@@ -3992,27 +3992,27 @@
         "hex":  "#FFFF00"
     },
     {
-        "name":  "أصفر Crayola",
+        "name":  "أصفر (كرايولا)",
         "hex":  "#FCE883"
     },
     {
-        "name":  "أصفر Munsell",
+        "name":  "أصفر (مونسيل)",
         "hex":  "#EFCC00"
     },
     {
-        "name":  "أصفر Ncs",
+        "name":  "أصفر (NCS)",
         "hex":  "#FFD300"
     },
     {
-        "name":  "أصفر Pantone",
+        "name":  "أصفر (بانتون)",
         "hex":  "#FEDF00"
     },
     {
-        "name":  "أصفر Process",
+        "name":  "أصفر (CMYK)",
         "hex":  "#FFEF00"
     },
     {
-        "name":  "أصفر Ryb",
+        "name":  "أصفر (RYB)",
         "hex":  "#FEFE33"
     },
     {
@@ -4020,35 +4020,35 @@
         "hex":  "#FFAE42"
     },
     {
-        "name":  "أصفر برتقالي Color Wheel",
+        "name":  "أصفر برتقالي (دولاب الألوان)",
         "hex":  "#FF9505"
     },
     {
-        "name":  "أصفر Sunshine",
+        "name":  "أصفر مشمس",
         "hex":  "#FFF700"
     },
     {
-        "name":  "أصفر أخضر",
+        "name":  "أصفر مخضر",
         "hex":  "#9ACD32"
     },
     {
-        "name":  "أصفر أخضر Color Wheel",
+        "name":  "أصفر مخضر (دولاب الألوان)",
         "hex":  "#30B21A"
     },
     {
-        "name":  "أصفر أخضر Crayola",
+        "name":  "أصفر مخضر (كرايولا)",
         "hex":  "#C5E384"
     },
     {
-        "name":  "Yinmn أزرق",
+        "name":  "أزرق يينمن",
         "hex":  "#2E5090"
     },
     {
-        "name":  "Zaffre",
+        "name":  "زفري",
         "hex":  "#0014A8"
     },
     {
-        "name":  "Zomp",
+        "name":  "زومب",
         "hex":  "#39A78E"
     }
 ]

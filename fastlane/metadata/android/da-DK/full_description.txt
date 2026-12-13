@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture er en farvevælger, farvedetektor og paletskaber til din telefon. Ret kameraet mod en hvilken som helst genstand, eller åbn et foto, og se farvenavnet og dets HEX-, RGB-, HSV- og HSL-koder med det samme. Gem de farver, du kan lide, og lav paletter til dit næste projekt.
+
+Ingen reklamer. Ingen konto. Enkelt, roligt design.
+
+FIND FARVER MED KAMERAET
+• Live-farvevælger: ret sigtekornet ind, og læs farvenavn og kode i realtid
+• Knib for at zoome ind på små detaljer
+• Skift sigtekornets størrelse og form
+• Hvert resultat viser, hvor tæt navnet er på den rigtige farve
+
+VÆLG FARVER FRA FOTOS
+• Åbn et vilkårligt billede fra dit galleri, og tryk for at udtage en farve, som med en pipette
+• Del et billede fra en anden app direkte til farvevælgeren
+• Saml flere farver fra ét foto, og gem dem som en palet
+
+FARVENAVNE OG KODER
+• Over 1.000 farvenavne
+• HEX-, RGB-, HSV- og HSL-værdier, klar til at kopiere
+• Søg efter farver på navn eller HEX-kode
+• Kontrast med hvid og sort tekst
+• Lignende farver, nuancer, toner og skygger
+
+PALETGENERATOR
+• Idéer til farveharmoni: komplementær, analog, triadisk, delt komplementær, tetradisk og kvadratisk
+• Paletter med navne, tags og noter
+• Omarranger, rediger og fjern farver
+• Kopiér alle HEX-værdier, eller eksportér en palet som CSS-variabler eller CSV
+
+FLERE VÆRKTØJER
+• Farveskyder: bland en farve med RGB-, HSL-, HSV- eller CMYK-skydere, og se dens navn live
+• Hjælp til farveblinde: en live kameravisning, der gør det lettere at skelne farver (Android 13 og nyere)
+• Lyst og mørkt tema
+• 34 sprog
+
+HVEM ER DEN TIL
+• Designere og kunstnere: fang farver fra verden omkring dig, og gør dem til paletter
+• Web- og appudviklere: få HEX- og RGB-koder, og kopiér CSS med ét tryk
+• Hjem og gør-det-selv: find navn og kode på farven på en væg, et stof eller en genstand, og tag den med i butikken som reference
+• Farveblinde: læs navnet på en farve, du ikke kan skelne
+• Alle, der spørger: "Hvilken farve er det her?"
+
+PRIVATLIV
+• Kamerabilleder og fotos behandles på din enhed og uploades aldrig
+• Gemte farver og paletter bliver på din enhed
+• Ingen konto og ingen login
+• Appen indsamler anonyme brugsstatistikker, så vi kan forbedre den
+
+Bemærk: farver er kun til reference. Kameraet, lyset og skærmen ændrer, hvordan en farve ser ud, så resultaterne kan afvige fra det rigtige objekt.

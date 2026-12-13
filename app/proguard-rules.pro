@@ -19,3 +19,6 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+# Play In-App Review (review-ktx) refers to an annotation that only newer Play services ship.
+# It is not needed at run time.
+-dontwarn com.google.android.gms.common.annotation.NoNullnessRewrite

@@ -1,0 +1,1 @@
+Tunnista värit kameralla tai kuvista. Värin nimi, HEX, RGB. Tallenna paletteja.

@@ -10,12 +10,12 @@ The app requests access only to features needed for color picking, such as the c
 - Photo access is used only when you select an image to sample.
 
 ## Network usage
-Network requests are limited to fetching optional supporting data such as palette names or usage guides. No personal images or camera frames are uploaded.
+The app uses Google Analytics for Firebase to learn how it is used. It sends usage events to Google: screens you open, the values and names of colors you pick or save, and the names and sizes of palettes you create. Google also receives device details such as model, system version, language, and country, plus app and advertising identifiers. Photos and camera frames are never uploaded.
 
-- If you prefer a fully offline experience, you can revoke network access at the system level.
+- The feedback, rating, and share actions open your email app, Google Play, or an app you choose. Those services follow their own privacy policies.
 
 ## Data retention
 Saved colors and palettes stay on your device until you delete them. Clearing app data or uninstalling removes your saved items.
 
 ## Contact and feedback
-If you choose to contact support, we will only use the information you provide to respond to your request.
+Feedback is sent as an email from your own email app. The draft includes your app version, Android version, and device model, and you can delete these details before sending. We use what you send only to respond to your request.

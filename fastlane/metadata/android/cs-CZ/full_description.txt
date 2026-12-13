@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture je výběr barev, detektor barev a tvůrce palet pro váš telefon. Namiřte fotoaparát na libovolný předmět nebo otevřete fotku a hned uvidíte název barvy a její kódy HEX, RGB, HSV a HSL. Ukládejte barvy, které se vám líbí, a vytvářejte z nich palety pro další projekt.
+
+Žádné reklamy. Žádný účet. Jednoduchý, klidný vzhled.
+
+ROZPOZNÁVEJTE BARVY FOTOAPARÁTEM
+• Živý výběr barev: zaměřte zaměřovací kříž a čtěte název a kód barvy v reálném čase
+• Přiblížení stažením prstů pro drobné detaily
+• Změna velikosti a tvaru zaměřovacího kříže
+• U každého výsledku vidíte, jak blízko je název skutečné barvě
+
+VÝBĚR BAREV Z FOTEK
+• Otevřete libovolný obrázek z galerie a klepnutím odeberte barvu, jako pipetou
+• Sdílejte obrázek z jiné aplikace rovnou do výběru barev
+• Sbírejte více barev z jedné fotky a uložte je jako paletu
+
+NÁZVY A KÓDY BAREV
+• Více než 1 000 názvů barev
+• Hodnoty HEX, RGB, HSV a HSL připravené ke zkopírování
+• Hledání barev podle názvu nebo kódu HEX
+• Kontrast s bílým a černým textem
+• Podobné barvy, odstíny, tóny a stíny
+
+GENERÁTOR PALET
+• Nápady na barevné harmonie: komplementární, analogická, triádická, rozdělená komplementární, tetrádická a čtvercová
+• Palety s názvy, štítky a poznámkami
+• Změna pořadí, úpravy a odebírání barev
+• Zkopírování všech hodnot HEX nebo export palety jako proměnných CSS či CSV
+
+DALŠÍ NÁSTROJE
+• Barevný posuvník: namíchejte barvu posuvníky RGB, HSL, HSV nebo CMYK a sledujte její název živě
+• Pomůcka pro barvoslepé: živý pohled z fotoaparátu, který usnadňuje rozlišení barev (Android 13 a novější)
+• Světlý a tmavý motiv
+• 34 jazyků
+
+PRO KOHO JE APLIKACE
+• Designéři a umělci: zachyťte barvy ze světa kolem a udělejte z nich palety
+• Weboví a aplikační vývojáři: získejte kódy HEX a RGB a zkopírujte CSS jedním klepnutím
+• Domov a kutilství: zjistěte název a kód barvy zdi, látky nebo předmětu a vezměte si ho do obchodu jako referenci
+• Lidé s barvoslepostí: přečtěte si název barvy, kterou nerozeznáte
+• Každý, kdo se ptá „jakou barvu to má?"
+
+SOUKROMÍ
+• Snímky z fotoaparátu a fotky se zpracovávají ve vašem zařízení a nikdy se nenahrávají
+• Uložené barvy a palety zůstávají ve vašem zařízení
+• Žádný účet a žádné přihlašování
+• Aplikace sbírá anonymní statistiky používání, které nám pomáhají ji zlepšovat
+
+Poznámka: barvy jsou pouze orientační. Fotoaparát, světlo a displej mění vzhled barvy, takže se výsledky mohou lišit od skutečného předmětu.

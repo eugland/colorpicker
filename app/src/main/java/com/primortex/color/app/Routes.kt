@@ -4,7 +4,6 @@ object Routes {
     object Tab {
         const val PALETTE = "tab/palette"
         const val CAMERA = "tab/camera"
-        const val EXPLORE = "tab/explore"
     }
 
     object Camera {
@@ -60,6 +59,7 @@ object Routes {
     }
 
     object Settings {
+        const val HOME = "settings/home"
         const val LANGUAGE = "settings/language"
         const val THEME = "settings/theme"
         const val CROSSHAIR = "settings/crosshair"

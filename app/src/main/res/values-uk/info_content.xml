@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 для компонентів UI</string>
     <string name="info_copyright_third_party_b2">CameraX для інтеграції камери</string>
     <string name="info_copyright_third_party_b3">Coil для завантаження зображень</string>
-    <string name="info_copyright_third_party_b4">Ktor для легкої мережевої взаємодії</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose і Accompanist Navigation Animation для навігації в застосунку</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics для статистики використання</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose для навігації всередині застосунку</string>
+    <string name="info_copyright_third_party_b6">шрифти Fredoka і Nunito за ліцензією SIL Open Font License</string>
 
     <string name="info_copyright_license_notes_heading">Примітки щодо ліцензій</string>
     <string name="info_copyright_license_notes_p1">Усі сторонні бібліотеки залишаються власністю їхніх правовласників. Їхні оригінальні ліцензії збережено та зазначено, щоб ви могли ознайомитися з деталями.</string>
@@ -22,14 +23,14 @@
     <string name="info_privacy_permissions_b2">Доступ до фото використовується лише коли ви обираєте зображення для вибірки.</string>
 
     <string name="info_privacy_network_heading">Використання мережі</string>
-    <string name="info_privacy_network_p1">Мережеві запити обмежені отриманням необов’язкових допоміжних даних, як-от назви палітр або посібники. Особисті фото чи кадри з камери не завантажуються.</string>
-    <string name="info_privacy_network_b1">Якщо ви віддаєте перевагу повністю офлайн-режиму, ви можете заборонити мережевий доступ на рівні системи.</string>
+    <string name="info_privacy_network_p1">Застосунок використовує Google Analytics for Firebase, щоб дізнаватися, як ним користуються. Він надсилає до Google події використання: екрани, які ви відкриваєте, значення й назви кольорів, які ви вибираєте або зберігаєте, а також назви й розміри палітр, які ви створюєте. Google також отримує відомості про пристрій, як-от модель, версію системи, мову й країну, а також ідентифікатори застосунку та реклами. Фото й кадри з камери ніколи не завантажуються.</string>
+    <string name="info_privacy_network_b1">Дії «відгук», «оцінити» та «поділитися» відкривають ваш поштовий застосунок, Google Play або вибраний вами застосунок. Ці сервіси діють згідно зі своїми політиками конфіденційності.</string>
 
     <string name="info_privacy_retention_heading">Зберігання даних</string>
     <string name="info_privacy_retention_p1">Збережені кольори та палітри залишаються на вашому пристрої, доки ви їх не видалите. Очищення даних застосунку або видалення застосунку прибирає збережені елементи.</string>
 
     <string name="info_privacy_contact_heading">Контакти та відгук</string>
-    <string name="info_privacy_contact_p1">Якщо ви звертаєтесь у підтримку, ми використовуємо надану вами інформацію лише для відповіді на ваш запит.</string>
+    <string name="info_privacy_contact_p1">Відгук надсилається як лист із вашого власного поштового застосунку. Чернетка містить версію застосунку, версію Android і модель пристрою; перед надсиланням ці дані можна видалити. Ми використовуємо надіслане вами лише для відповіді на ваш запит.</string>
 
     <string name="info_terms_acceptance_heading">Прийняття умов</string>
     <string name="info_terms_acceptance_p1">Використовуючи Color Picker, ви погоджуєтесь із цими умовами користування. Якщо ви не згодні, припиніть використання застосунку.</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">Color Picker надається як є без будь-яких гарантій. У межах, дозволених законом, ми не несемо відповідальності за збитки, що виникають унаслідок використання застосунку.</string>
 
     <string name="info_terms_contact_heading">Контакт</string>
-    <string name="info_terms_contact_p1">Якщо у вас є запитання щодо цих умов, зверніться через форму зворотного зв’язку в застосунку.</string>
+    <string name="info_terms_contact_p1">Якщо у вас є запитання щодо цих умов, скористайтеся пунктом «%1$s» у налаштуваннях застосунку, щоб написати нам електронною поштою.</string>
 
-    <string name="info_usage_quick_index_heading">Швидкий індекс</string>
-    <string name="info_usage_quick_index_p1">Перейдіть одразу до потрібного завдання.</string>
-    <string name="info_usage_quick_index_b1">Вибрати колір із Live Camera</string>
-    <string name="info_usage_quick_index_b2">Вибрати колір із фото</string>
-    <string name="info_usage_quick_index_b3">Зберегти зразок у палітру</string>
-    <string name="info_usage_quick_index_b4">Порівняти і скопіювати значення кольору</string>
-    <string name="info_usage_quick_index_b5">Упорядкувати палітри</string>
-    <string name="info_usage_quick_index_b6">Поділитися або експортувати значення кольору</string>
-
-    <string name="info_usage_live_camera_heading">Вибір кольору з Live Camera</string>
-    <string name="info_usage_live_camera_p1">Відкрийте Live Camera з вкладки Explore або Camera. Наведіть перехрестя на ціль, збільшуйте щипком для точності, потім натисніть попередній перегляд зразка, щоб зафіксувати його.</string>
-    <string name="info_usage_live_camera_b1">Налаштуйте розмір і форму перехрестя в Explore &gt; Settings для кращої точності.</string>
+    <string name="info_usage_live_camera_heading">Вибір кольору з камери наживо</string>
+    <string name="info_usage_live_camera_p1">Відкрийте вкладку «%1$s» і натисніть «%2$s». Наведіть перехрестя на ціль і збільште масштаб щипком для точності. Натисніть «%3$s», щоб зібрати колір, потім «%4$s», щоб зберегти вибрані кольори як палітру.</string>
+    <string name="info_usage_live_camera_b1">Змініть розмір і форму перехрестя в розділі «%1$s» &gt; «%2$s».</string>
     <string name="info_usage_live_camera_b2">Використовуйте стійкий хват або штатив у сценах з низьким освітленням.</string>
+    <string name="info_usage_live_camera_b3">Кольори мають лише довідковий характер. Камера, освітлення та екран змінюють вигляд кольору, тому результати можуть відрізнятися від реального предмета.</string>
 
     <string name="info_usage_photo_heading">Вибір кольору з фото</string>
-    <string name="info_usage_photo_p1">Оберіть Photo Pick, виберіть зображення з галереї, потім натисніть будь-де на фото, щоб зчитати колір у цій точці.</string>
-    <string name="info_usage_photo_b1">Збільшуйте фото перед натисканням, щоб виділити дрібні деталі.</string>
+    <string name="info_usage_photo_p1">На вкладці «%1$s» натисніть «%2$s» і виберіть зображення. Потім натисніть будь-де на фото, щоб зчитати колір у цій точці.</string>
     <string name="info_usage_photo_b2">Використовуйте назад, щоб повернутися без збереження, якщо хочете лише переглянути колір.</string>
 
     <string name="info_usage_save_reuse_heading">Збереження і повторне використання зразків</string>
-    <string name="info_usage_save_reuse_p1">Після захоплення кольору натисніть Save, щоб зберегти його у палітрі. Кожен збережений зразок містить значення HEX, RGB і HSL для копіювання.</string>
-    <string name="info_usage_save_reuse_b1">Натисніть будь-який збережений зразок, щоб скопіювати HEX-код або відкрити деталі з іншими форматами.</string>
-    <string name="info_usage_save_reuse_b2">Довге натискання або дії редагування (де доступно) допоможуть видалити кольори, які більше не потрібні.</string>
+    <string name="info_usage_save_reuse_p1">Під час вибору натискайте «%1$s», щоб збирати кольори, потім «%2$s», щоб зберегти їх як палітру. Щоб зберегти один колір, відкрийте його й натисніть на серце. Збережені елементи з’являються на вкладці «%3$s».</string>
+    <string name="info_usage_save_reuse_b1">Натисніть на будь-який збережений колір, щоб відкрити його подробиці та скопіювати значення HEX, RGB, HSV або HSL.</string>
+    <string name="info_usage_save_reuse_b2">Щоб видалити збережений колір, відкрийте його й знову натисніть на серце.</string>
 
-    <string name="info_usage_compare_share_heading">Порівняння і поширення значень</string>
-    <string name="info_usage_compare_share_p1">Відкрийте збережений зразок, щоб порівняти формати поруч. Використовуйте дії копіювання або поширення, щоб надіслати значення у ваші інструменти дизайну чи розробки.</string>
+    <string name="info_usage_compare_share_heading">Порівняння та копіювання значень</string>
+    <string name="info_usage_compare_share_p1">Відкрийте колір, щоб побачити його формати поруч, його контраст із білим і чорним текстом та відповідні гармонії. Використовуйте кнопки копіювання, щоб вставляти значення у свої інструменти дизайну чи розробки.</string>
 
     <string name="info_usage_organize_heading">Упорядкування палітр</string>
-    <string name="info_usage_organize_p1">Відкрийте вкладку Palette, щоб групувати пов’язані зразки. Переставляйте або видаляйте елементи, щоб палітра залишалася сфокусованою на поточному проєкті.</string>
+    <string name="info_usage_organize_p1">Відкрийте палітру на вкладці «%1$s» і натисніть кнопку редагування. Перетягуйте, щоб змінити порядок кольорів, проводьте пальцем, щоб видалити їх, і додавайте назву, теги чи опис.</string>
 </resources>
 

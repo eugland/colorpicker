@@ -1,0 +1,76 @@
+﻿<resources>
+    <string name="info_copyright_ownership_heading">Kepemilikan</string>
+    <string name="info_copyright_ownership_p1">&#169; 2025 Primortex. Seluruh hak dilindungi. Color Picker, termasuk nama, logo, antarmuka, dan aset aplikasi, dimiliki oleh Primortex dan tidak boleh digunakan ulang tanpa izin tertulis.</string>
+
+    <string name="info_copyright_third_party_heading">Komponen pihak ketiga</string>
+    <string name="info_copyright_third_party_p1">Color Picker dibangun dengan teknologi open-source. Kami mengakui dan mematuhi lisensi dari setiap library yang kami gunakan.</string>
+    <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 untuk komponen UI</string>
+    <string name="info_copyright_third_party_b2">CameraX untuk integrasi kamera</string>
+    <string name="info_copyright_third_party_b3">Coil untuk pemuatan gambar</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics untuk statistik penggunaan</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose untuk navigasi dalam aplikasi</string>
+    <string name="info_copyright_third_party_b6">Font Fredoka dan Nunito, di bawah SIL Open Font License</string>
+
+    <string name="info_copyright_license_notes_heading">Catatan lisensi</string>
+    <string name="info_copyright_license_notes_p1">Semua library pihak ketiga tetap menjadi milik pemilik masing-masing. Lisensi aslinya dipertahankan dan dicantumkan agar dapat ditinjau secara rinci.</string>
+
+    <string name="info_privacy_on_device_heading">Pemrosesan di perangkat</string>
+    <string name="info_privacy_on_device_p1">Pengambilan sampel warna terjadi secara lokal. Pratinjau kamera dan foto yang dipilih hanya dianalisis untuk mengekstrak nilai warna dan tidak dikirim ke server kami.</string>
+
+    <string name="info_privacy_permissions_heading">Izin dan data</string>
+    <string name="info_privacy_permissions_p1">Aplikasi hanya meminta akses ke fitur yang diperlukan untuk memilih warna, seperti kamera dan galeri foto. Anda dapat mencabut izin ini kapan saja di pengaturan perangkat.</string>
+    <string name="info_privacy_permissions_b1">Akses kamera digunakan untuk pengambilan sampel langsung dan tidak pernah direkam atau disimpan oleh kami.</string>
+    <string name="info_privacy_permissions_b2">Akses foto hanya digunakan saat Anda memilih gambar untuk diambil sampel.</string>
+
+    <string name="info_privacy_network_heading">Penggunaan jaringan</string>
+    <string name="info_privacy_network_p1">Aplikasi menggunakan Google Analytics for Firebase untuk mengetahui cara aplikasi digunakan. Aplikasi mengirim peristiwa penggunaan ke Google: layar yang Anda buka, nilai dan nama warna yang Anda ambil atau simpan, serta nama dan ukuran palet yang Anda buat. Google juga menerima detail perangkat seperti model, versi sistem, bahasa, dan negara, ditambah pengenal aplikasi dan pengenal iklan. Foto dan frame kamera tidak pernah diunggah.</string>
+    <string name="info_privacy_network_b1">Tindakan masukan, penilaian, dan berbagi akan membuka aplikasi email Anda, Google Play, atau aplikasi pilihan Anda. Layanan tersebut mengikuti kebijakan privasinya masing-masing.</string>
+
+    <string name="info_privacy_retention_heading">Retensi data</string>
+    <string name="info_privacy_retention_p1">Warna dan palet yang disimpan tetap berada di perangkat Anda sampai Anda menghapusnya. Menghapus data aplikasi atau mencopot aplikasi akan menghapus item tersimpan.</string>
+
+    <string name="info_privacy_contact_heading">Kontak dan masukan</string>
+    <string name="info_privacy_contact_p1">Masukan dikirim sebagai email dari aplikasi email Anda sendiri. Draf email berisi versi aplikasi, versi Android, dan model perangkat Anda, dan Anda dapat menghapus detail ini sebelum mengirim. Kami hanya menggunakan apa yang Anda kirim untuk menanggapi permintaan Anda.</string>
+
+    <string name="info_terms_acceptance_heading">Penerimaan syarat</string>
+    <string name="info_terms_acceptance_p1">Dengan menggunakan Color Picker, Anda menyetujui syarat layanan ini. Jika tidak setuju, harap hentikan penggunaan aplikasi.</string>
+
+    <string name="info_terms_usage_heading">Penggunaan aplikasi</string>
+    <string name="info_terms_usage_p1">Color Picker disediakan untuk referensi warna pribadi dan profesional. Anda bertanggung jawab atas cara penggunaan aplikasi dan hasil dari pemilihan warna Anda.</string>
+    <string name="info_terms_usage_b1">Jangan gunakan aplikasi dengan cara yang melanggar hukum atau peraturan yang berlaku.</string>
+    <string name="info_terms_usage_b2">Jangan mencoba melakukan reverse engineering, merusak, atau menyalahgunakan layanan aplikasi.</string>
+
+    <string name="info_terms_ip_heading">Hak kekayaan intelektual</string>
+    <string name="info_terms_ip_p1">Aplikasi dan seluruh konten terkait dimiliki oleh Primortex atau pemberi lisensinya. Anda tidak boleh menyalin, mengubah, atau mendistribusikan ulang bagian apa pun dari aplikasi kecuali diizinkan oleh hukum.</string>
+
+    <string name="info_terms_availability_heading">Konten dan ketersediaan</string>
+    <string name="info_terms_availability_p1">Kami dapat memperbarui atau menghentikan fitur kapan saja. Konten online opsional disediakan apa adanya dan dapat berubah tanpa pemberitahuan.</string>
+
+    <string name="info_terms_liability_heading">Batasan tanggung jawab</string>
+    <string name="info_terms_liability_p1">Color Picker disediakan apa adanya tanpa jaminan apa pun. Sejauh diizinkan oleh hukum, kami tidak bertanggung jawab atas kerugian yang timbul dari penggunaan aplikasi.</string>
+
+    <string name="info_terms_contact_heading">Kontak</string>
+    <string name="info_terms_contact_p1">Jika Anda memiliki pertanyaan tentang syarat ini, gunakan “%1$s” di pengaturan aplikasi untuk mengirim email kepada kami.</string>
+
+    <string name="info_usage_live_camera_heading">Pilih warna dari kamera langsung</string>
+    <string name="info_usage_live_camera_p1">Buka tab “%1$s” dan ketuk “%2$s”. Arahkan crosshair ke target dan cubit untuk zoom agar lebih presisi. Ketuk “%3$s” untuk mengumpulkan warna, lalu “%4$s” untuk menyimpan pilihan Anda sebagai palet.</string>
+    <string name="info_usage_live_camera_b1">Ubah ukuran dan bentuk crosshair di “%1$s” &gt; “%2$s”.</string>
+    <string name="info_usage_live_camera_b2">Gunakan pegangan stabil atau tripod untuk kondisi cahaya rendah.</string>
+    <string name="info_usage_live_camera_b3">Warna hanya sebagai referensi. Kamera, cahaya, dan layar mengubah tampilan warna, sehingga hasilnya bisa berbeda dari objek aslinya.</string>
+
+    <string name="info_usage_photo_heading">Pilih warna dari foto</string>
+    <string name="info_usage_photo_p1">Di tab “%1$s”, ketuk “%2$s” dan pilih gambar. Lalu ketuk bagian mana pun pada foto untuk mengambil sampel warna pada titik itu.</string>
+    <string name="info_usage_photo_b2">Gunakan kembali tanpa menyimpan jika Anda hanya ingin memeriksa warna.</string>
+
+    <string name="info_usage_save_reuse_heading">Simpan dan gunakan ulang swatch</string>
+    <string name="info_usage_save_reuse_p1">Saat memilih warna, ketuk “%1$s” untuk mengumpulkan warna, lalu “%2$s” untuk menyimpannya sebagai palet. Untuk menyimpan satu warna, buka warna tersebut dan ketuk ikon hati. Item tersimpan muncul di tab “%3$s”.</string>
+    <string name="info_usage_save_reuse_b1">Ketuk warna tersimpan mana pun untuk membuka detailnya dan menyalin nilai HEX, RGB, HSV, atau HSL.</string>
+    <string name="info_usage_save_reuse_b2">Untuk menghapus warna tersimpan, buka warna tersebut dan ketuk ikon hati sekali lagi.</string>
+
+    <string name="info_usage_compare_share_heading">Bandingkan dan salin nilai</string>
+    <string name="info_usage_compare_share_p1">Buka sebuah warna untuk melihat format-formatnya secara berdampingan, kontrasnya dengan teks putih dan hitam, serta harmoni warna yang cocok. Gunakan tombol salin untuk menempelkan nilai ke alat desain atau pengembangan Anda.</string>
+
+    <string name="info_usage_organize_heading">Atur palet</string>
+    <string name="info_usage_organize_p1">Buka palet di tab “%1$s” dan ketuk tombol edit. Seret untuk mengurutkan ulang warna, geser untuk menghapusnya, dan tambahkan nama, tag, atau deskripsi.</string>
+</resources>
+

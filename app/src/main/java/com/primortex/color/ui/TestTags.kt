@@ -3,11 +3,12 @@ package com.primortex.color.ui
 object TestTags {
     const val TAB_PALETTE = "tab_palette"
     const val TAB_CAMERA = "tab_camera"
-    const val TAB_EXPLORE = "tab_explore"
 
     const val CAMERA_START_PICKING_CARD = "camera_start_picking_card"
     const val CAMERA_COLOR_SLIDER_CARD = "camera_color_slider_card"
     const val CAMERA_COLOR_BLIND_ENHANCER_CARD = "camera_color_blind_enhancer_card"
+
+    const val SHELF_SETTINGS_BUTTON = "shelf_settings_button"
     const val COLOR_BLIND_FILTER_SELECTOR = "color_blind_filter_selector"
     const val COLOR_BLIND_MODE_GRID = "color_blind_mode_grid"
     const val COLOR_BLIND_MODE_ITEM_PREFIX = "color_blind_mode_item_"

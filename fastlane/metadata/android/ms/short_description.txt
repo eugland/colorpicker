@@ -1,0 +1,1 @@
+Kenali warna guna kamera atau foto. Dapatkan nama warna, HEX, RGB. Simpan palet.

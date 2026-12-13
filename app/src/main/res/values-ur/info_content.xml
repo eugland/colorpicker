@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">UI اجزا کے لیے Jetpack Compose Material 3</string>
     <string name="info_copyright_third_party_b2">کیمرہ انضمام کے لیے CameraX</string>
     <string name="info_copyright_third_party_b3">تصاویر لوڈ کرنے کے لیے Coil</string>
-    <string name="info_copyright_third_party_b4">ہلکی نیٹ ورکنگ کے لیے Ktor</string>
-    <string name="info_copyright_third_party_b5">ایپ کے اندر نیویگیشن کے لیے Navigation Compose اور Accompanist Navigation Animation</string>
+    <string name="info_copyright_third_party_b4">استعمال کے اعداد و شمار کے لیے Firebase Analytics</string>
+    <string name="info_copyright_third_party_b5">ایپ کے اندر نیویگیشن کے لیے Navigation Compose</string>
+    <string name="info_copyright_third_party_b6">SIL Open Font License کے تحت Fredoka اور Nunito فونٹس</string>
 
     <string name="info_copyright_license_notes_heading">لائسنس نوٹس</string>
     <string name="info_copyright_license_notes_p1">تمام فریق ثالث لائبریریاں اپنے متعلقہ مالکان کی ملکیت رہتی ہیں۔ ان کے اصل لائسنس محفوظ اور درج کیے جاتے ہیں تاکہ آپ انہیں تفصیل سے دیکھ سکیں۔</string>
@@ -22,14 +23,14 @@
     <string name="info_privacy_permissions_b2">فوٹو رسائی صرف اس وقت استعمال ہوتی ہے جب آپ نمونہ لینے کے لیے تصویر منتخب کریں۔</string>
 
     <string name="info_privacy_network_heading">نیٹ ورک استعمال</string>
-    <string name="info_privacy_network_p1">نیٹ ورک درخواستیں اختیاری معاون ڈیٹا جیسے پیلیٹ نام یا استعمال گائیڈز حاصل کرنے تک محدود ہیں۔ کوئی ذاتی تصویر یا کیمرہ فریم اپ لوڈ نہیں کیا جاتا۔</string>
-    <string name="info_privacy_network_b1">اگر آپ مکمل آف لائن تجربہ چاہتے ہیں تو آپ سسٹم لیول پر نیٹ ورک رسائی منسوخ کر سکتے ہیں۔</string>
+    <string name="info_privacy_network_p1">ایپ یہ جاننے کے لیے Google Analytics for Firebase استعمال کرتی ہے کہ اسے کیسے استعمال کیا جاتا ہے۔ یہ Google کو استعمال کے ایونٹس بھیجتی ہے: آپ کی کھولی ہوئی اسکرینیں، آپ کے منتخب یا محفوظ کیے گئے رنگوں کی قدریں اور نام، اور آپ کے بنائے گئے پیلیٹس کے نام اور سائز۔ Google کو ڈیوائس کی تفصیلات بھی ملتی ہیں جیسے ماڈل، سسٹم ورژن، زبان اور ملک، نیز ایپ اور اشتہاری شناخت کنندگان۔ تصاویر اور کیمرہ فریم کبھی اپ لوڈ نہیں کیے جاتے۔</string>
+    <string name="info_privacy_network_b1">فیڈبیک، ریٹنگ اور شیئر کی کارروائیاں آپ کی ای میل ایپ، Google Play یا آپ کی منتخب کردہ ایپ کھولتی ہیں۔ یہ سروسز اپنی اپنی رازداری کی پالیسیوں کی پابند ہیں۔</string>
 
     <string name="info_privacy_retention_heading">ڈیٹا برقرار رکھنا</string>
     <string name="info_privacy_retention_p1">محفوظ رنگ اور پیلیٹس آپ کے ڈیوائس پر رہتے ہیں جب تک آپ انہیں حذف نہ کریں۔ ایپ ڈیٹا صاف کرنے یا ایپ ان انسٹال کرنے سے محفوظ آئٹمز ختم ہو جاتے ہیں۔</string>
 
     <string name="info_privacy_contact_heading">رابطہ اور فیڈبیک</string>
-    <string name="info_privacy_contact_p1">اگر آپ سپورٹ سے رابطہ کرتے ہیں تو ہم صرف وہی معلومات استعمال کریں گے جو آپ اپنی درخواست کے جواب کے لیے فراہم کریں گے۔</string>
+    <string name="info_privacy_contact_p1">فیڈبیک آپ کی اپنی ای میل ایپ سے ای میل کے طور پر بھیجا جاتا ہے۔ ڈرافٹ میں آپ کی ایپ کا ورژن، Android ورژن اور ڈیوائس کا ماڈل شامل ہوتا ہے، اور آپ بھیجنے سے پہلے یہ تفصیلات حذف کر سکتے ہیں۔ ہم آپ کی بھیجی ہوئی معلومات صرف آپ کی درخواست کا جواب دینے کے لیے استعمال کرتے ہیں۔</string>
 
     <string name="info_terms_acceptance_heading">شرائط کی قبولیت</string>
     <string name="info_terms_acceptance_p1">Color Picker استعمال کرنے سے آپ ان شرائطِ خدمت سے اتفاق کرتے ہیں۔ اگر آپ متفق نہیں ہیں تو براہ کرم ایپ کا استعمال بند کر دیں۔</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">Color Picker جیسا ہے ویسا بغیر کسی ضمانت کے فراہم کیا جاتا ہے۔ قانون کی اجازت کی حد تک، ایپ کے استعمال سے ہونے والے نقصانات کے لیے ہم ذمہ دار نہیں ہیں۔</string>
 
     <string name="info_terms_contact_heading">رابطہ</string>
-    <string name="info_terms_contact_p1">اگر آپ کو ان شرائط کے بارے میں سوالات ہوں تو ایپ کے فیڈبیک فارم کے ذریعے رابطہ کریں۔</string>
-
-    <string name="info_usage_quick_index_heading">فوری اشاریہ</string>
-    <string name="info_usage_quick_index_p1">جس کام کی ضرورت ہو اس پر سیدھا جائیں۔</string>
-    <string name="info_usage_quick_index_b1">لائیو کیمرہ سے رنگ منتخب کریں</string>
-    <string name="info_usage_quick_index_b2">تصویر سے رنگ منتخب کریں</string>
-    <string name="info_usage_quick_index_b3">اپنے پیلیٹ میں ایک سویچ محفوظ کریں</string>
-    <string name="info_usage_quick_index_b4">رنگ کی قدریں موازنہ اور کاپی کریں</string>
-    <string name="info_usage_quick_index_b5">پیلیٹس منظم کریں</string>
-    <string name="info_usage_quick_index_b6">رنگ کی قدریں شیئر یا ایکسپورٹ کریں</string>
+    <string name="info_terms_contact_p1">اگر آپ کو ان شرائط کے بارے میں سوالات ہوں تو ہمیں ای میل کرنے کے لیے ایپ کی سیٹنگز میں “%1$s” استعمال کریں۔</string>
 
     <string name="info_usage_live_camera_heading">لائیو کیمرہ سے رنگ منتخب کریں</string>
-    <string name="info_usage_live_camera_p1">Explore یا Camera ٹیب سے Live Camera کھولیں۔ کراس ہیئر کو ہدف پر رکھیں، درستگی کے لیے پنچ زوم کریں، پھر اسے لاک کرنے کے لیے سویچ پری ویو پر ٹیپ کریں۔</string>
-    <string name="info_usage_live_camera_b1">بہتر درستگی کے لیے Explore &gt; Settings میں کراس ہیئر کا سائز اور شکل ایڈجسٹ کریں۔</string>
+    <string name="info_usage_live_camera_p1">“%1$s” ٹیب کھولیں اور “%2$s” پر ٹیپ کریں۔ کراس ہیئر کو ہدف پر رکھیں اور درستگی کے لیے پنچ کر کے زوم کریں۔ رنگ جمع کرنے کے لیے “%3$s” پر ٹیپ کریں، پھر اپنے انتخاب کو پیلیٹ کے طور پر رکھنے کے لیے “%4$s” پر ٹیپ کریں۔</string>
+    <string name="info_usage_live_camera_b1">کراس ہیئر کا سائز اور شکل “%1$s” &gt; “%2$s” میں تبدیل کریں۔</string>
     <string name="info_usage_live_camera_b2">کم روشنی کے مناظر میں مستحکم گرفت یا ٹرائی پوڈ استعمال کریں۔</string>
+    <string name="info_usage_live_camera_b3">رنگ صرف حوالے کے لیے ہیں۔ کیمرا، روشنی اور اسکرین رنگ کے نظر آنے کو بدل دیتے ہیں، اس لیے نتائج اصل چیز سے مختلف ہو سکتے ہیں۔</string>
 
     <string name="info_usage_photo_heading">تصویر سے رنگ منتخب کریں</string>
-    <string name="info_usage_photo_p1">Photo Pick منتخب کریں، گیلری سے تصویر لیں، پھر اسی نقطے کا رنگ لینے کے لیے تصویر میں کہیں بھی ٹیپ کریں۔</string>
-    <string name="info_usage_photo_b1">چھوٹی تفصیلات الگ کرنے کے لیے ٹیپ کرنے سے پہلے تصویر کو زوم کریں۔</string>
+    <string name="info_usage_photo_p1">“%1$s” ٹیب میں “%2$s” پر ٹیپ کریں اور کوئی تصویر منتخب کریں۔ پھر اس نقطے کا رنگ لینے کے لیے تصویر میں کہیں بھی ٹیپ کریں۔</string>
     <string name="info_usage_photo_b2">اگر آپ صرف رنگ دیکھنا چاہتے ہیں تو محفوظ کیے بغیر واپس جانے کے لیے بیک استعمال کریں۔</string>
 
     <string name="info_usage_save_reuse_heading">سویچ محفوظ کریں اور دوبارہ استعمال کریں</string>
-    <string name="info_usage_save_reuse_p1">رنگ حاصل کرنے کے بعد Save ٹیپ کریں تاکہ وہ آپ کے پیلیٹ میں محفوظ ہو جائے۔ ہر محفوظ سویچ میں کاپی کے لیے HEX، RGB اور HSL قدریں شامل ہوتی ہیں۔</string>
-    <string name="info_usage_save_reuse_b1">HEX کوڈ کاپی کرنے یا مزید فارمیٹس کے لیے تفصیل کھولنے کے لیے کسی بھی محفوظ سویچ پر ٹیپ کریں۔</string>
-    <string name="info_usage_save_reuse_b2">لانگ پریس یا ایڈٹ ایکشنز (جہاں دستیاب ہوں) استعمال کر کے غیر ضروری رنگ ہٹا دیں۔</string>
+    <string name="info_usage_save_reuse_p1">رنگ منتخب کرتے وقت، رنگ جمع کرنے کے لیے “%1$s” پر ٹیپ کریں، پھر انہیں پیلیٹ کے طور پر رکھنے کے لیے “%2$s” پر ٹیپ کریں۔ کوئی ایک رنگ رکھنے کے لیے اسے کھولیں اور دل پر ٹیپ کریں۔ محفوظ کردہ آئٹمز “%3$s” ٹیب میں نظر آتے ہیں۔</string>
+    <string name="info_usage_save_reuse_b1">کسی بھی محفوظ رنگ پر ٹیپ کر کے اس کی تفصیلات کھولیں اور اس کی HEX، RGB، HSV یا HSL قدریں کاپی کریں۔</string>
+    <string name="info_usage_save_reuse_b2">محفوظ رنگ ہٹانے کے لیے اسے کھولیں اور دوبارہ دل پر ٹیپ کریں۔</string>
 
-    <string name="info_usage_compare_share_heading">قدروں کا موازنہ اور شیئر کریں</string>
-    <string name="info_usage_compare_share_p1">فارمیٹس کو ساتھ ساتھ موازنہ کرنے کے لیے محفوظ سویچ کھولیں۔ اپنی ڈیزائن یا ڈیولپمنٹ ٹولز میں قدریں بھیجنے کے لیے کاپی یا شیئر ایکشن استعمال کریں۔</string>
+    <string name="info_usage_compare_share_heading">قدروں کا موازنہ کریں اور کاپی کریں</string>
+    <string name="info_usage_compare_share_p1">کوئی رنگ کھولیں تاکہ اس کے فارمیٹس ساتھ ساتھ، سفید اور سیاہ متن کے ساتھ اس کا کنٹراسٹ، اور ہم آہنگ رنگ دیکھ سکیں۔ قدریں اپنے ڈیزائن یا ڈیولپمنٹ ٹولز میں پیسٹ کرنے کے لیے کاپی بٹن استعمال کریں۔</string>
 
     <string name="info_usage_organize_heading">پیلیٹس منظم کریں</string>
-    <string name="info_usage_organize_p1">متعلقہ سویچز گروپ کرنے کے لیے Palette ٹیب کھولیں۔ موجودہ پروجیکٹ پر فوکس رکھنے کے لیے آئٹمز کو دوبارہ ترتیب دیں یا حذف کریں۔</string>
+    <string name="info_usage_organize_p1">“%1$s” ٹیب میں کوئی پیلیٹ کھولیں اور ایڈٹ بٹن پر ٹیپ کریں۔ رنگوں کی ترتیب بدلنے کے لیے گھسیٹیں، انہیں ہٹانے کے لیے سوائپ کریں، اور نام، ٹیگز یا تفصیل شامل کریں۔</string>
 </resources>
 

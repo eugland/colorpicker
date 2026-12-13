@@ -267,7 +267,9 @@ abstract class ScreenShotMakerBase {
     }
 
     protected fun captureExploreScreen() {
-        openTab(TestTags.TAB_EXPLORE)
+        openTab(TestTags.TAB_PALETTE)
+        clickTag(TestTags.SHELF_SETTINGS_BUTTON)
+        composeRule.waitForIdle()
         val outFile = captureCurrentScreen("explore_screen", folder = activeLocaleTag)
         assertFileLooksValid(outFile)
     }

@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 untuk komponen UI</string>
     <string name="info_copyright_third_party_b2">CameraX untuk integrasi kamera</string>
     <string name="info_copyright_third_party_b3">Coil untuk pemuatan imej</string>
-    <string name="info_copyright_third_party_b4">Ktor untuk rangkaian ringan</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose dan Accompanist Navigation Animation untuk navigasi dalam aplikasi</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics untuk statistik penggunaan</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose untuk navigasi dalam aplikasi</string>
+    <string name="info_copyright_third_party_b6">Fon Fredoka dan Nunito, di bawah SIL Open Font License</string>
 
     <string name="info_copyright_license_notes_heading">Nota lesen</string>
     <string name="info_copyright_license_notes_p1">Semua pustaka pihak ketiga kekal milik pemilik masing-masing. Lesen asal dikekalkan dan dinyatakan untuk semakan terperinci.</string>
@@ -22,14 +23,14 @@
     <string name="info_privacy_permissions_b2">Akses foto hanya digunakan apabila anda memilih imej untuk pensampelan.</string>
 
     <string name="info_privacy_network_heading">Penggunaan rangkaian</string>
-    <string name="info_privacy_network_p1">Permintaan rangkaian dihadkan kepada data sokongan pilihan seperti nama palet atau panduan penggunaan. Tiada imej peribadi atau bingkai kamera dimuat naik.</string>
-    <string name="info_privacy_network_b1">Jika anda mahukan pengalaman luar talian sepenuhnya, anda boleh menarik balik akses rangkaian pada peringkat sistem.</string>
+    <string name="info_privacy_network_p1">Aplikasi menggunakan Google Analytics for Firebase untuk mengetahui cara aplikasi digunakan. Aplikasi menghantar peristiwa penggunaan kepada Google: skrin yang anda buka, nilai dan nama warna yang anda pilih atau simpan, serta nama dan saiz palet yang anda cipta. Google juga menerima butiran peranti seperti model, versi sistem, bahasa dan negara, serta pengecam aplikasi dan pengecam iklan. Foto dan bingkai kamera tidak pernah dimuat naik.</string>
+    <string name="info_privacy_network_b1">Tindakan maklum balas, penilaian dan perkongsian akan membuka aplikasi e-mel anda, Google Play atau aplikasi pilihan anda. Perkhidmatan tersebut mengikut dasar privasi masing-masing.</string>
 
     <string name="info_privacy_retention_heading">Pengekalan data</string>
     <string name="info_privacy_retention_p1">Warna dan palet yang disimpan kekal pada peranti anda sehingga dipadam. Membersihkan data aplikasi atau menyahpasang aplikasi akan menghapuskan item tersimpan.</string>
 
     <string name="info_privacy_contact_heading">Hubungi dan maklum balas</string>
-    <string name="info_privacy_contact_p1">Jika anda menghubungi sokongan, kami hanya menggunakan maklumat yang anda berikan untuk menjawab permintaan anda.</string>
+    <string name="info_privacy_contact_p1">Maklum balas dihantar sebagai e-mel daripada aplikasi e-mel anda sendiri. Draf itu mengandungi versi aplikasi, versi Android dan model peranti anda, dan anda boleh memadamkan butiran ini sebelum menghantar. Kami hanya menggunakan apa yang anda hantar untuk menjawab permintaan anda.</string>
 
     <string name="info_terms_acceptance_heading">Penerimaan terma</string>
     <string name="info_terms_acceptance_p1">Dengan menggunakan Color Picker, anda bersetuju dengan terma perkhidmatan ini. Jika tidak bersetuju, sila hentikan penggunaan aplikasi.</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">Color Picker disediakan seadanya tanpa sebarang jaminan. Setakat yang dibenarkan undang-undang, kami tidak bertanggungjawab atas kerosakan akibat penggunaan aplikasi.</string>
 
     <string name="info_terms_contact_heading">Hubungi</string>
-    <string name="info_terms_contact_p1">Jika anda mempunyai soalan tentang terma ini, hubungi kami melalui borang maklum balas dalam aplikasi.</string>
+    <string name="info_terms_contact_p1">Jika anda mempunyai soalan tentang terma ini, gunakan “%1$s” dalam tetapan aplikasi untuk menghantar e-mel kepada kami.</string>
 
-    <string name="info_usage_quick_index_heading">Indeks pantas</string>
-    <string name="info_usage_quick_index_p1">Terus ke tugasan yang anda perlukan.</string>
-    <string name="info_usage_quick_index_b1">Pilih warna dari Live Camera</string>
-    <string name="info_usage_quick_index_b2">Pilih warna dari foto</string>
-    <string name="info_usage_quick_index_b3">Simpan swatch ke palet anda</string>
-    <string name="info_usage_quick_index_b4">Banding dan salin nilai warna</string>
-    <string name="info_usage_quick_index_b5">Susun palet</string>
-    <string name="info_usage_quick_index_b6">Kongsi atau eksport nilai warna</string>
-
-    <string name="info_usage_live_camera_heading">Pilih warna dari Live Camera</string>
-    <string name="info_usage_live_camera_p1">Buka Live Camera dari tab Explore atau Camera. Halakan crosshair pada sasaran, cubit untuk zum tepat, kemudian ketik pratonton swatch untuk mengunci.</string>
-    <string name="info_usage_live_camera_b1">Laraskan saiz dan bentuk crosshair di Explore &gt; Settings untuk ketepatan lebih baik.</string>
+    <string name="info_usage_live_camera_heading">Pilih warna daripada kamera langsung</string>
+    <string name="info_usage_live_camera_p1">Buka tab “%1$s” dan ketik “%2$s”. Halakan crosshair pada sasaran dan cubit untuk zum bagi ketepatan. Ketik “%3$s” untuk mengumpul warna, kemudian “%4$s” untuk menyimpan pilihan anda sebagai palet.</string>
+    <string name="info_usage_live_camera_b1">Tukar saiz dan bentuk crosshair di “%1$s” &gt; “%2$s”.</string>
     <string name="info_usage_live_camera_b2">Gunakan pegangan stabil atau tripod dalam keadaan cahaya rendah.</string>
+    <string name="info_usage_live_camera_b3">Warna adalah untuk rujukan sahaja. Kamera, cahaya dan skrin mengubah rupa sesuatu warna, jadi hasilnya mungkin berbeza daripada objek sebenar.</string>
 
     <string name="info_usage_photo_heading">Pilih warna dari foto</string>
-    <string name="info_usage_photo_p1">Pilih Photo Pick, pilih imej dari galeri, kemudian ketik mana-mana titik pada foto untuk mengambil sampel warna pada titik tersebut.</string>
-    <string name="info_usage_photo_b1">Zum masuk pada foto sebelum mengetik untuk mengasingkan butiran kecil.</string>
+    <string name="info_usage_photo_p1">Pada tab “%1$s”, ketik “%2$s” dan pilih imej. Kemudian ketik mana-mana bahagian pada foto untuk mengambil sampel warna pada titik tersebut.</string>
     <string name="info_usage_photo_b2">Gunakan kembali tanpa simpan jika anda hanya mahu memeriksa warna.</string>
 
     <string name="info_usage_save_reuse_heading">Simpan dan guna semula swatch</string>
-    <string name="info_usage_save_reuse_p1">Selepas menangkap warna, ketik Save untuk menyimpannya ke palet. Setiap swatch tersimpan merekodkan nilai HEX, RGB, dan HSL untuk disalin.</string>
-    <string name="info_usage_save_reuse_b1">Ketik mana-mana swatch tersimpan untuk menyalin kod HEX atau buka butiran untuk format tambahan.</string>
-    <string name="info_usage_save_reuse_b2">Tekan lama atau gunakan tindakan edit (jika tersedia) untuk membuang warna yang tidak lagi diperlukan.</string>
+    <string name="info_usage_save_reuse_p1">Semasa memilih, ketik “%1$s” untuk mengumpul warna, kemudian “%2$s” untuk menyimpannya sebagai palet. Untuk menyimpan satu warna, buka warna itu dan ketik ikon hati. Item tersimpan muncul pada tab “%3$s”.</string>
+    <string name="info_usage_save_reuse_b1">Ketik mana-mana warna tersimpan untuk membuka butirannya dan menyalin nilai HEX, RGB, HSV atau HSL.</string>
+    <string name="info_usage_save_reuse_b2">Untuk membuang warna tersimpan, buka warna itu dan ketik ikon hati sekali lagi.</string>
 
-    <string name="info_usage_compare_share_heading">Banding dan kongsi nilai</string>
-    <string name="info_usage_compare_share_p1">Buka swatch tersimpan untuk membandingkan format secara bersebelahan. Gunakan salin atau kongsi untuk menghantar nilai ke alat reka bentuk atau pembangunan anda.</string>
+    <string name="info_usage_compare_share_heading">Bandingkan dan salin nilai</string>
+    <string name="info_usage_compare_share_p1">Buka sesuatu warna untuk melihat formatnya secara bersebelahan, kontrasnya dengan teks putih dan hitam, serta harmoni warna yang sepadan. Gunakan butang salin untuk menampal nilai ke alat reka bentuk atau pembangunan anda.</string>
 
     <string name="info_usage_organize_heading">Susun palet</string>
-    <string name="info_usage_organize_p1">Buka tab Palette untuk mengumpulkan swatch berkaitan. Susun semula atau buang item agar palet kekal fokus pada projek semasa.</string>
+    <string name="info_usage_organize_p1">Buka palet pada tab “%1$s” dan ketik butang edit. Seret untuk menyusun semula warna, leret untuk membuangnya, dan tambah nama, teg atau penerangan.</string>
 </resources>
 

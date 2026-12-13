@@ -1,0 +1,1 @@
+Identifiera färger med kamera eller foton. Färgnamn, HEX, RGB. Spara paletter.

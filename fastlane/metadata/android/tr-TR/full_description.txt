@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture, telefonunuz için bir renk seçici, renk algılayıcı ve palet oluşturucudur. Kamerayı herhangi bir nesneye doğrultun ya da bir fotoğraf açın; renk adını ve HEX, RGB, HSV ve HSL kodlarını hemen görün. Beğendiğiniz renkleri kaydedin ve bir sonraki projeniz için paletler oluşturun.
+
+Reklam yok. Hesap yok. Sade, sakin tasarım.
+
+KAMERA İLE RENKLERİ TANIYIN
+• Canlı renk seçici: artı işaretini hedefe getirin, renk adını ve kodunu anında okuyun
+• Küçük ayrıntılar için çimdikleyerek yakınlaştırın
+• Artı işaretinin boyutunu ve şeklini değiştirin
+• Her sonuç, adın gerçek renge ne kadar yakın olduğunu gösterir
+
+FOTOĞRAFLARDAN RENK SEÇİN
+• Galerinizden herhangi bir görseli açın ve damlalık gibi dokunarak renk örnekleyin
+• Başka bir uygulamadan bir görseli doğrudan renk seçiciye paylaşın
+• Tek bir fotoğraftan birden çok renk toplayın ve palet olarak saklayın
+
+RENK ADLARI VE KODLARI
+• 1.000'den fazla renk adı
+• Kopyalamaya hazır HEX, RGB, HSV ve HSL değerleri
+• Renkleri adına veya HEX koduna göre arayın
+• Beyaz ve siyah metinle kontrast
+• Benzer renkler, gölgeler, açık tonlar ve tonlar
+
+PALET OLUŞTURUCU
+• Renk uyumu fikirleri: tamamlayıcı, komşu, üçlü, bölünmüş tamamlayıcı, dörtlü ve kare
+• Adları, etiketleri ve notları olan paletler
+• Renkleri yeniden sıralayın, düzenleyin ve kaldırın
+• Tüm HEX değerlerini kopyalayın ya da bir paleti CSS değişkenleri veya CSV olarak dışa aktarın
+
+DAHA FAZLA ARAÇ
+• Renk kaydırıcısı: RGB, HSL, HSV veya CMYK kaydırıcılarıyla bir renk karıştırın ve adını canlı görün
+• Renk körlüğü yardımcısı: renkleri ayırt etmeyi kolaylaştıran canlı kamera görünümü (Android 13 ve sonrası)
+• Açık ve koyu tema
+• 34 dil
+
+KİMLER İÇİN
+• Tasarımcılar ve sanatçılar: dünyadan renkleri yakalayın ve paletlere dönüştürün
+• Web ve uygulama geliştiriciler: HEX ve RGB kodlarını alın, CSS'i tek dokunuşla kopyalayın
+• Ev ve kendin yap projeleri: bir duvarın, kumaşın veya nesnenin renk adını ve kodunu bulun, referans olarak mağazaya götürün
+• Renk körlüğü olanlar: ayırt edemediğiniz rengin adını okuyun
+• "Bu hangi renk?" diye soran herkes
+
+GİZLİLİK
+• Kamera kareleri ve fotoğraflar cihazınızda işlenir ve asla yüklenmez
+• Kaydedilen renkler ve paletler cihazınızda kalır
+• Hesap ve oturum açma yok
+• Uygulama, gelişmemize yardımcı olmak için anonim kullanım istatistikleri toplar
+
+Not: renkler yalnızca referans içindir. Kamera, ışık ve ekran bir rengin görünümünü değiştirir; bu nedenle sonuçlar gerçek nesneden farklı olabilir.

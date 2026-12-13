@@ -1,85 +1,76 @@
 ﻿<resources>
     <string name="info_copyright_ownership_heading">Eigentum</string>
-    <string name="info_copyright_ownership_p1">&#169; 2025 Primortex. Alle Rechte vorbehalten. Color Picker, einschließlich Name, Logo, Benutzeroberflaeche und App-Ressourcen, ist Eigentum von Primortex und darf ohne schriftliche Genehmigung nicht wiederverwendet werden.</string>
+    <string name="info_copyright_ownership_p1">© 2025 Primortex. Alle Rechte vorbehalten. Color Picker, einschließlich Name, Logo, Benutzeroberfläche und App-Assets, ist Eigentum von Primortex und darf ohne schriftliche Genehmigung nicht weiterverwendet werden.</string>
 
-    <string name="info_copyright_third_party_heading">Drittanbieter-Komponenten</string>
-    <string name="info_copyright_third_party_p1">Color Picker basiert auf Open-Source-Technologien. Wir erkennen die Lizenzen jeder verwendeten Bibliothek an und halten sie ein.</string>
+    <string name="info_copyright_third_party_heading">Komponenten von Drittanbietern</string>
+    <string name="info_copyright_third_party_p1">Color Picker wurde mit Open-Source-Technologien entwickelt. Wir erkennen die Lizenzen jeder Bibliothek, auf die wir uns stützen, an und halten sie ein.</string>
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 für UI-Komponenten</string>
-    <string name="info_copyright_third_party_b2">CameraX für Kamera-Integration</string>
-    <string name="info_copyright_third_party_b3">Coil für Bildladen</string>
-    <string name="info_copyright_third_party_b4">Ktor für leichtgewichtiges Networking</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose und Accompanist Navigation Animation für In-App-Navigation</string>
+    <string name="info_copyright_third_party_b2">CameraX für die Kamera-Integration</string>
+    <string name="info_copyright_third_party_b3">Coil zum Laden von Bildern</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics für Nutzungsstatistiken</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose für die Navigation in der App</string>
+    <string name="info_copyright_third_party_b6">Schriftarten Fredoka und Nunito unter der SIL Open Font License</string>
 
     <string name="info_copyright_license_notes_heading">Lizenzhinweise</string>
-    <string name="info_copyright_license_notes_p1">Alle Drittanbieter-Bibliotheken bleiben Eigentum ihrer jeweiligen Inhaber. Die Original-Lizenzen bleiben erhalten und werden angegeben, damit du sie im Detail pruefen kannst.</string>
+    <string name="info_copyright_license_notes_p1">Alle Bibliotheken von Drittanbietern bleiben Eigentum ihrer jeweiligen Inhaber. Ihre ursprünglichen Lizenzen bleiben erhalten und werden genannt, sodass du sie im Detail nachlesen kannst.</string>
 
-    <string name="info_privacy_on_device_heading">Verarbeitung auf dem Geraet</string>
-    <string name="info_privacy_on_device_p1">Die Farbermittlung erfolgt lokal. Kamera-Vorschauen und ausgewaehlte Fotos werden nur analysiert, um Farbwerte zu extrahieren, und nicht an unsere Server uebertragen.</string>
+    <string name="info_privacy_on_device_heading">Verarbeitung auf dem Gerät</string>
+    <string name="info_privacy_on_device_p1">Die Farbabtastung erfolgt lokal. Kameravorschauen und ausgewählte Fotos werden nur analysiert, um Farbwerte zu ermitteln, und nicht an unsere Server übertragen.</string>
 
     <string name="info_privacy_permissions_heading">Berechtigungen und Daten</string>
-    <string name="info_privacy_permissions_p1">Die App fordert nur Zugriff auf Funktionen an, die für die Farbauswahl erforderlich sind, etwa Kamera und Fotobibliothek. Du kannst diese Berechtigungen jederzeit in den Geraeteeinstellungen widerrufen.</string>
-    <string name="info_privacy_permissions_b1">Kamerazugriff wird für Live-Sampling verwendet und von uns niemals aufgezeichnet oder gespeichert.</string>
-    <string name="info_privacy_permissions_b2">Fotozugriff wird nur verwendet, wenn du ein Bild zur Farbauswahl auswaehlst.</string>
+    <string name="info_privacy_permissions_p1">Die App fordert nur Zugriff auf Funktionen an, die für die Farbauswahl nötig sind, etwa die Kamera und die Fotomediathek. Du kannst diese Berechtigungen jederzeit in den Einstellungen deines Geräts widerrufen.</string>
+    <string name="info_privacy_permissions_b1">Der Kamerazugriff dient der Live-Abtastung und wird von uns nie aufgezeichnet oder gespeichert.</string>
+    <string name="info_privacy_permissions_b2">Der Fotozugriff wird nur genutzt, wenn du ein Bild zum Abtasten auswählst.</string>
 
     <string name="info_privacy_network_heading">Netzwerknutzung</string>
-    <string name="info_privacy_network_p1">Netzwerkanfragen sind auf optionale Zusatzdaten wie Palettennamen oder Nutzungsanleitungen beschraenkt. Es werden keine persoenlichen Bilder oder Kamera-Frames hochgeladen.</string>
-    <string name="info_privacy_network_b1">Wenn du eine komplett offline Erfahrung bevorzugst, kannst du den Netzwerkzugriff auf Systemebene entziehen.</string>
+    <string name="info_privacy_network_p1">Die App verwendet Google Analytics for Firebase, um zu erfahren, wie sie genutzt wird. Dabei werden Nutzungsereignisse an Google gesendet: die Bildschirme, die du öffnest, die Werte und Namen der Farben, die du auswählst oder speicherst, sowie die Namen und Größen der Paletten, die du erstellst. Google erhält außerdem Gerätedetails wie Modell, Systemversion, Sprache und Land sowie App- und Werbekennungen. Fotos und Kamerabilder werden niemals hochgeladen.</string>
+    <string name="info_privacy_network_b1">Die Aktionen für Feedback, Bewertung und Teilen öffnen deine E-Mail-App, Google Play oder eine App deiner Wahl. Für diese Dienste gelten ihre eigenen Datenschutzrichtlinien.</string>
 
-    <string name="info_privacy_retention_heading">Datenaufbewahrung</string>
-    <string name="info_privacy_retention_p1">Gespeicherte Farben und Paletten bleiben auf deinem Geraet, bis du sie loeschst. Das Loeschen von App-Daten oder eine Deinstallation entfernt deine gespeicherten Elemente.</string>
+    <string name="info_privacy_retention_heading">Datenspeicherung</string>
+    <string name="info_privacy_retention_p1">Gespeicherte Farben und Paletten bleiben auf deinem Gerät, bis du sie löschst. Beim Löschen der App-Daten oder beim Deinstallieren werden deine gespeicherten Elemente entfernt.</string>
 
     <string name="info_privacy_contact_heading">Kontakt und Feedback</string>
-    <string name="info_privacy_contact_p1">Wenn du den Support kontaktierst, verwenden wir die von dir bereitgestellten Informationen nur zur Beantwortung deiner Anfrage.</string>
+    <string name="info_privacy_contact_p1">Feedback wird als E-Mail aus deiner eigenen E-Mail-App gesendet. Der Entwurf enthält deine App-Version, die Android-Version und das Gerätemodell; du kannst diese Angaben vor dem Senden löschen. Wir verwenden deine Angaben nur, um auf deine Anfrage zu antworten.</string>
 
-    <string name="info_terms_acceptance_heading">Akzeptanz der Bedingungen</string>
-    <string name="info_terms_acceptance_p1">Durch die Nutzung von Color Picker stimmst du diesen Nutzungsbedingungen zu. Wenn du nicht zustimmst, beende bitte die Nutzung der App.</string>
+    <string name="info_terms_acceptance_heading">Annahme der Bedingungen</string>
+    <string name="info_terms_acceptance_p1">Mit der Nutzung von Color Picker erklärst du dich mit diesen Nutzungsbedingungen einverstanden. Wenn du nicht einverstanden bist, beende bitte die Nutzung der App.</string>
 
-    <string name="info_terms_usage_heading">App-Nutzung</string>
-    <string name="info_terms_usage_p1">Color Picker wird für persoenliche und professionelle Farbreferenz bereitgestellt. Du bist für die Nutzung der App und alle Ergebnisse deiner Farbauswahl verantwortlich.</string>
+    <string name="info_terms_usage_heading">Nutzung der App</string>
+    <string name="info_terms_usage_p1">Color Picker steht für die private und berufliche Farbreferenz zur Verfügung. Du bist dafür verantwortlich, wie du die App nutzt und welche Ergebnisse aus deiner Farbauswahl entstehen.</string>
     <string name="info_terms_usage_b1">Nutze die App nicht in einer Weise, die geltende Gesetze oder Vorschriften verletzt.</string>
-    <string name="info_terms_usage_b2">Versuche nicht, die App-Dienste rueckzuentwickeln, zu manipulieren oder missbraeuchlich zu verwenden.</string>
+    <string name="info_terms_usage_b2">Versuche nicht, die Dienste der App zurückzuentwickeln, zu manipulieren oder zu missbrauchen.</string>
 
     <string name="info_terms_ip_heading">Geistiges Eigentum</string>
-    <string name="info_terms_ip_p1">Die App und alle zugehoerigen Inhalte sind Eigentum von Primortex oder dessen Lizenzgebern. Du darfst keinen Teil der App kopieren, aendern oder weiterverteilen, außer soweit gesetzlich erlaubt.</string>
+    <string name="info_terms_ip_p1">Die App und alle zugehörigen Inhalte sind Eigentum von Primortex oder seiner Lizenzgeber. Du darfst keinen Teil der App kopieren, ändern oder weiterverbreiten, außer soweit gesetzlich erlaubt.</string>
 
-    <string name="info_terms_availability_heading">Inhalte und Verfuegbarkeit</string>
-    <string name="info_terms_availability_p1">Wir koennen Funktionen jederzeit aktualisieren oder einstellen. Optionale Online-Inhalte werden wie gesehen bereitgestellt und koennen sich ohne Vorankuendigung aendern.</string>
+    <string name="info_terms_availability_heading">Inhalte und Verfügbarkeit</string>
+    <string name="info_terms_availability_p1">Wir können Funktionen jederzeit aktualisieren oder einstellen. Optionale Online-Inhalte werden im Ist-Zustand bereitgestellt und können sich ohne Vorankündigung ändern.</string>
 
-    <string name="info_terms_liability_heading">Haftungsbeschraenkung</string>
-    <string name="info_terms_liability_p1">Color Picker wird wie gesehen ohne Gewaehrleistungen bereitgestellt. Soweit gesetzlich zulaessig, haften wir nicht für Schaeden aus der Nutzung der App.</string>
+    <string name="info_terms_liability_heading">Haftungsbeschränkung</string>
+    <string name="info_terms_liability_p1">Color Picker wird im Ist-Zustand und ohne Gewährleistung jeglicher Art bereitgestellt. Soweit gesetzlich zulässig, haften wir nicht für Schäden, die aus der Nutzung der App entstehen.</string>
 
     <string name="info_terms_contact_heading">Kontakt</string>
-    <string name="info_terms_contact_p1">Wenn du Fragen zu diesen Bedingungen hast, kontaktiere uns ueber das Feedback-Formular in der App.</string>
+    <string name="info_terms_contact_p1">Wenn du Fragen zu diesen Bedingungen hast, nutze „%1$s“ in den App-Einstellungen, um uns eine E-Mail zu schreiben.</string>
 
-    <string name="info_usage_quick_index_heading">Schnellindex</string>
-    <string name="info_usage_quick_index_p1">Springe direkt zur benoetigten Aufgabe.</string>
-    <string name="info_usage_quick_index_b1">Farbe aus Live-Kamera aufnehmen</string>
-    <string name="info_usage_quick_index_b2">Farbe aus einem Foto aufnehmen</string>
-    <string name="info_usage_quick_index_b3">Farbfeld in deiner Palette speichern</string>
-    <string name="info_usage_quick_index_b4">Farbwerte vergleichen und kopieren</string>
-    <string name="info_usage_quick_index_b5">Paletten organisieren</string>
-    <string name="info_usage_quick_index_b6">Farbwerte teilen oder exportieren</string>
+    <string name="info_usage_live_camera_heading">Farbe per Live-Kamera auswählen</string>
+    <string name="info_usage_live_camera_p1">Öffne den Tab „%1$s“ und tippe auf „%2$s“. Richte das Fadenkreuz auf das Ziel und zoome zur Präzision mit zwei Fingern. Tippe auf „%3$s“, um die Farbe zu sammeln, und dann auf „%4$s“, um deine Auswahl als Palette zu behalten.</string>
+    <string name="info_usage_live_camera_b1">Ändere Größe und Form des Fadenkreuzes unter „%1$s“ &gt; „%2$s“.</string>
+    <string name="info_usage_live_camera_b2">Halte das Gerät ruhig oder nutze ein Stativ, wenn es dunkel ist.</string>
+    <string name="info_usage_live_camera_b3">Farben dienen nur als Referenz. Kamera, Licht und Bildschirm verändern, wie eine Farbe aussieht, daher können die Ergebnisse vom echten Objekt abweichen.</string>
 
-    <string name="info_usage_live_camera_heading">Farbe aus Live-Kamera aufnehmen</string>
-    <string name="info_usage_live_camera_p1">Oeffne Live-Kamera ueber den Tab Entdecken oder Kamera. Richte das Fadenkreuz auf das Ziel, zoome per Pinch für Praezision und tippe dann auf die Farbvorschau, um sie zu fixieren.</string>
-    <string name="info_usage_live_camera_b1">Passe Größe und Form des Fadenkreuzes in Entdecken &gt; Einstellungen für bessere Genauigkeit an.</string>
-    <string name="info_usage_live_camera_b2">Nutze eine ruhige Hand oder ein Stativ bei wenig Licht.</string>
-
-    <string name="info_usage_photo_heading">Farbe aus einem Foto aufnehmen</string>
-    <string name="info_usage_photo_p1">Waehle Foto-Auswahl, suche ein Bild aus deiner Galerie aus und tippe auf eine beliebige Stelle im Foto, um dort die Farbe zu erfassen.</string>
-    <string name="info_usage_photo_b1">Zoome vor dem Tippen in das Foto, um kleine Details zu isolieren.</string>
-    <string name="info_usage_photo_b2">Nutze Zurueck, um ohne Speichern zurueckzugehen, wenn du nur eine Farbe pruefen moechtest.</string>
+    <string name="info_usage_photo_heading">Farbe aus einem Foto auswählen</string>
+    <string name="info_usage_photo_p1">Tippe im Tab „%1$s“ auf „%2$s“ und wähle ein Bild aus. Tippe dann irgendwo auf das Foto, um die Farbe an dieser Stelle abzutasten.</string>
+    <string name="info_usage_photo_b2">Nutze „Zurück“, um ohne Speichern zurückzukehren, wenn du nur eine Farbe ansehen möchtest.</string>
 
     <string name="info_usage_save_reuse_heading">Farbfelder speichern und wiederverwenden</string>
-    <string name="info_usage_save_reuse_p1">Nach dem Erfassen einer Farbe tippe auf Speichern, um sie in deiner Palette abzulegen. Jedes gespeicherte Farbfeld enthaelt HEX-, RGB- und HSL-Werte zum Kopieren.</string>
-    <string name="info_usage_save_reuse_b1">Tippe auf ein gespeichertes Farbfeld, um den HEX-Code zu kopieren oder Details mit weiteren Formaten zu oeffnen.</string>
-    <string name="info_usage_save_reuse_b2">Halte gedrueckt oder nutze Bearbeitungsaktionen (falls verfuegbar), um nicht mehr benoetigte Farben zu entfernen.</string>
+    <string name="info_usage_save_reuse_p1">Tippe bei der Auswahl auf „%1$s“, um Farben zu sammeln, und dann auf „%2$s“, um sie als Palette zu behalten. Um eine einzelne Farbe zu behalten, öffne sie und tippe auf das Herz. Gespeicherte Elemente erscheinen im Tab „%3$s“.</string>
+    <string name="info_usage_save_reuse_b1">Tippe auf eine gespeicherte Farbe, um ihre Details zu öffnen und ihre HEX-, RGB-, HSV- oder HSL-Werte zu kopieren.</string>
+    <string name="info_usage_save_reuse_b2">Um eine gespeicherte Farbe zu entfernen, öffne sie und tippe erneut auf das Herz.</string>
 
-    <string name="info_usage_compare_share_heading">Werte vergleichen und teilen</string>
-    <string name="info_usage_compare_share_p1">Oeffne ein gespeichertes Farbfeld, um Formate nebeneinander zu vergleichen. Nutze Kopieren oder Teilen, um Werte an deine Design- oder Entwicklungstools zu senden.</string>
+    <string name="info_usage_compare_share_heading">Werte vergleichen und kopieren</string>
+    <string name="info_usage_compare_share_p1">Öffne eine Farbe, um ihre Formate nebeneinander, ihren Kontrast zu weißem und schwarzem Text sowie passende Harmonien zu sehen. Mit den Kopieren-Schaltflächen fügst du Werte in deine Design- oder Entwicklungswerkzeuge ein.</string>
 
     <string name="info_usage_organize_heading">Paletten organisieren</string>
-    <string name="info_usage_organize_p1">Oeffne den Tab Palette, um zusammengehoerige Farbfelder zu gruppieren. Ordne Elemente neu an oder entferne sie, damit deine Palette auf das aktuelle Projekt fokussiert bleibt.</string>
+    <string name="info_usage_organize_p1">Öffne im Tab „%1$s“ eine Palette und tippe auf die Schaltfläche „Bearbeiten“. Ziehe, um Farben neu anzuordnen, wische, um sie zu entfernen, und ergänze einen Namen, Tags oder eine Beschreibung.</string>
 </resources>
-
 

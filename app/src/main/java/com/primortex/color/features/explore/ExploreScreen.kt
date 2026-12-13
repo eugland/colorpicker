@@ -1,17 +1,15 @@
 package com.primortex.color.features.explore
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.ArrowForwardIos
 import androidx.compose.material.icons.outlined.DarkMode
 import androidx.compose.material.icons.outlined.Description
 import androidx.compose.material.icons.outlined.Feedback
@@ -19,157 +17,151 @@ import androidx.compose.material.icons.outlined.Gavel
 import androidx.compose.material.icons.outlined.Language
 import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material.icons.outlined.StarRate
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.ListItem
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.surfaceColorAtElevation
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.material3.LocalContentColor
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
 import com.primortex.color.R
 import com.primortex.color.i18n.stringResource
+import com.primortex.color.ui.components.BuddyMood
+import com.primortex.color.ui.components.ColorBuddy
+import com.primortex.color.ui.components.CozyCard
+import com.primortex.color.ui.components.CozyRow
+import com.primortex.color.ui.components.CozyRowDivider
+import com.primortex.color.ui.components.CozySectionTitle
 import com.primortex.color.ui.components.CrosshairIndicator
+import com.primortex.color.ui.components.IconBadge
 import com.primortex.color.ui.components.ScreenScaffold
-
-private val CardOuterSpacing = 20.dp
-private val CardHeaderPaddingH = 16.dp
-private val CardHeaderPaddingV = 12.dp
-private val DividerInsetH = 16.dp
+import com.primortex.color.ui.theme.PastelButter
+import com.primortex.color.ui.theme.PastelLilac
+import com.primortex.color.ui.theme.PastelPink
+import com.primortex.color.ui.theme.PastelSage
+import com.primortex.color.ui.theme.PastelSky
 
 @Composable
 fun ExploreScreen(
     uiState: ExploreUiState,
     innerPadding: PaddingValues,
+    onBack: (() -> Unit)? = null,
     onAction: (ExploreUiAction) -> Unit
 ) {
-    ScreenScaffold(R.string.explore, innerPadding) {
+    ScreenScaffold(R.string.settings_title, innerPadding, onBack = onBack) {
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .verticalScroll(rememberScrollState())
-                .padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(CardOuterSpacing)
+                .verticalScroll(rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text(
-                    stringResource(R.string.settings_title),
-                    style = MaterialTheme.typography.titleLarge
-                )
-                Text(
-                    stringResource(R.string.settings_description),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
+            SettingsBanner()
 
-            StandardCard(title = stringResource(R.string.app_preferences)) {
-                RowLink(
+            CozySectionTitle(stringResource(R.string.app_preferences))
+            CozyCard {
+                SettingsRow(
                     title = stringResource(R.string.theme),
                     subtitle = stringResource(uiState.themeMode.labelRes),
-                    leadingIcon = Icons.Outlined.DarkMode,
+                    icon = Icons.Outlined.DarkMode,
+                    badge = PastelLilac,
                     onClick = { onAction(ExploreUiAction.OpenThemeSettings) }
                 )
-                RowDivider()
-                RowLink(
+                CozyRowDivider()
+                SettingsRow(
                     title = stringResource(R.string.language),
                     subtitle = stringResource(uiState.appLanguage.labelRes),
-                    leadingIcon = Icons.Outlined.Language,
+                    icon = Icons.Outlined.Language,
+                    badge = PastelSky,
                     onClick = { onAction(ExploreUiAction.OpenLanguageSettings) }
                 )
             }
 
-            StandardCard(title = stringResource(R.string.live_picking)) {
-                ListItem(
-                    headlineContent = { Text(stringResource(R.string.picker_crosshair)) },
-                    supportingContent = {
-                        Text(
-                            stringResource(
-                                R.string.picker_crosshair_summary,
-                                stringResource(uiState.crosshairSize.labelRes),
-                                stringResource(uiState.crosshairShape.labelRes),
-                                stringResource(uiState.crosshairSensitivity.labelRes)
-                            ),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    },
-                    leadingContent = {
+            CozySectionTitle(stringResource(R.string.live_picking))
+            CozyCard {
+                CozyRow(
+                    title = stringResource(R.string.picker_crosshair),
+                    subtitle = stringResource(
+                        R.string.picker_crosshair_summary,
+                        stringResource(uiState.crosshairSize.labelRes),
+                        stringResource(uiState.crosshairShape.labelRes),
+                        stringResource(uiState.crosshairSensitivity.labelRes)
+                    ),
+                    onClick = { onAction(ExploreUiAction.OpenCrosshairSettings) }
+                ) {
+                    IconBadge(PastelButter) {
                         CrosshairIndicator(
-                            argb = MaterialTheme.colorScheme.primary.toArgb(),
+                            argb = LocalContentColor.current.toArgb(),
                             size = uiState.crosshairSize,
                             shape = uiState.crosshairShape,
                             displaySize = 22.dp
                         )
-                    },
-                    trailingContent = {
-                        Icon(
-                            imageVector = Icons.Outlined.ArrowForwardIos,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .clickable { onAction(ExploreUiAction.OpenCrosshairSettings) }
-                )
+                    }
+                }
             }
 
-            StandardCard(title = stringResource(R.string.information)) {
-                InfoLink(
+            CozySectionTitle(stringResource(R.string.information))
+            CozyCard {
+                SettingsRow(
                     title = stringResource(R.string.copyright_notice),
                     subtitle = stringResource(R.string.copyright_notice_description),
                     icon = Icons.Outlined.Gavel,
+                    badge = PastelSage,
                     onClick = { onAction(ExploreUiAction.OpenCopyright) }
                 )
-                RowDivider()
-                InfoLink(
+                CozyRowDivider()
+                SettingsRow(
                     title = stringResource(R.string.privacy_statement),
                     subtitle = stringResource(R.string.privacy_statement_description),
                     icon = Icons.Outlined.Description,
+                    badge = PastelSage,
                     onClick = { onAction(ExploreUiAction.OpenPrivacy) }
                 )
-                RowDivider()
-                InfoLink(
+                CozyRowDivider()
+                SettingsRow(
                     title = stringResource(R.string.terms_of_service),
                     subtitle = stringResource(R.string.terms_of_service_description),
                     icon = Icons.Outlined.Description,
+                    badge = PastelSage,
                     onClick = { onAction(ExploreUiAction.OpenTerms) }
                 )
-                RowDivider()
-                InfoLink(
+                CozyRowDivider()
+                SettingsRow(
                     title = stringResource(R.string.usage_guide),
                     subtitle = stringResource(R.string.usage_guide_description),
                     icon = Icons.Outlined.Description,
+                    badge = PastelSage,
                     onClick = { onAction(ExploreUiAction.OpenUsage) }
                 )
             }
 
-            StandardCard(title = stringResource(R.string.feedback)) {
-                InfoLink(
+            CozySectionTitle(stringResource(R.string.feedback))
+            CozyCard {
+                SettingsRow(
                     title = stringResource(R.string.send_feedback),
                     subtitle = stringResource(R.string.send_feedback_description),
                     icon = Icons.Outlined.Feedback,
+                    badge = PastelPink,
                     onClick = { onAction(ExploreUiAction.OpenFeedbackForm) }
                 )
-                RowDivider()
-                InfoLink(
+                CozyRowDivider()
+                SettingsRow(
                     title = stringResource(R.string.rate_us),
                     subtitle = stringResource(R.string.rate_us_description),
                     icon = Icons.Outlined.StarRate,
+                    badge = PastelPink,
                     onClick = { onAction(ExploreUiAction.OpenRateUs) }
                 )
-                RowDivider()
-                InfoLink(
+                CozyRowDivider()
+                SettingsRow(
                     title = stringResource(R.string.share_app),
                     subtitle = stringResource(R.string.share_app_description),
                     icon = Icons.Outlined.Share,
+                    badge = PastelPink,
                     onClick = { onAction(ExploreUiAction.ShareApp) }
                 )
             }
@@ -177,89 +169,39 @@ fun ExploreScreen(
     }
 }
 
+/** Same peach card as the "Live picking" hero, so settings opens in the app's own voice. */
 @Composable
-private fun StandardCard(
-    title: String? = null,
-    content: @Composable () -> Unit
-) {
+private fun SettingsBanner() {
     Surface(
         modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.large,
-        tonalElevation = 1.dp
+        shape = MaterialTheme.shapes.extraLarge,
+        color = MaterialTheme.colorScheme.tertiaryContainer,
+        contentColor = MaterialTheme.colorScheme.onTertiaryContainer
     ) {
-        Column {
-            if (title != null) {
-                Text(
-                    text = title,
-                    style = MaterialTheme.typography.labelLarge,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .background(MaterialTheme.colorScheme.surfaceColorAtElevation(4.dp))
-                        .padding(horizontal = CardHeaderPaddingH, vertical = CardHeaderPaddingV)
-                )
-            }
-            content()
+        Row(
+            modifier = Modifier.padding(20.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            ColorBuddy(argb = PastelButter.toArgb(), size = 64.dp, mood = BuddyMood.Wink)
+            Text(
+                text = stringResource(R.string.settings_description),
+                style = MaterialTheme.typography.bodyLarge,
+                modifier = Modifier.weight(1f)
+            )
         }
     }
 }
 
 @Composable
-private fun RowDivider() {
-    HorizontalDivider(modifier = Modifier.padding(horizontal = DividerInsetH))
-}
-
-@Composable
-private fun RowLink(
+private fun SettingsRow(
     title: String,
-    subtitle: String? = null,
-    leadingIcon: ImageVector,
-    iconTint: Color = Color.Unspecified,
-    onClick: () -> Unit
-) {
-    ListItem(
-        headlineContent = { Text(title) },
-        supportingContent = if (subtitle != null) {
-            {
-                Text(
-                    subtitle,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-        } else null,
-        leadingContent = {
-            Icon(
-                imageVector = leadingIcon,
-                contentDescription = null,
-                tint = if (iconTint == Color.Unspecified) LocalContentColor.current else iconTint
-            )
-        },
-        trailingContent = {
-            Icon(
-                imageVector = Icons.Outlined.ArrowForwardIos,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-        },
-        modifier = Modifier
-            .fillMaxWidth()
-            .clickable(onClick = onClick)
-    )
-}
-
-@Composable
-private fun InfoLink(
-    title: String,
-    subtitle: String? = null,
+    subtitle: String,
     icon: ImageVector,
+    badge: Color,
     onClick: () -> Unit
 ) {
-    RowLink(
-        title = title,
-        subtitle = subtitle,
-        leadingIcon = icon,
-        iconTint = MaterialTheme.colorScheme.primary,
-        onClick = onClick
-    )
+    CozyRow(title = title, subtitle = subtitle, onClick = onClick) {
+        IconBadge(badge) { Icon(imageVector = icon, contentDescription = null) }
+    }
 }

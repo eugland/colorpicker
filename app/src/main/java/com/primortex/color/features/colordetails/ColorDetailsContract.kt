@@ -12,11 +12,12 @@ data class ColorDetailsUiState(
 
 sealed interface ColorDetailsUiAction {
     data object CopyHexClicked : ColorDetailsUiAction
+    data class CopyValueClicked(val value: String) : ColorDetailsUiAction
     data object ToggleSavedClicked : ColorDetailsUiAction
 }
 
 sealed interface ColorDetailsEffect {
-    data class CopyHex(val hex: String) : ColorDetailsEffect
+    data class CopyText(val text: String, val confirmation: String) : ColorDetailsEffect
     data class ShowMessage(val message: String) : ColorDetailsEffect
 }
 

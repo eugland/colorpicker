@@ -1,0 +1,48 @@
+A Color Picker: Peek & Capture színválasztó, színfelismerő és palettakészítő a telefonodra. Irányítsd a kamerát bármilyen tárgyra, vagy nyiss meg egy fotót, és azonnal látod a szín nevét, valamint a HEX, RGB, HSV és HSL kódját. Mentsd el a kedvenc színeidet, és készíts palettákat a következő projektedhez.
+
+Nincs reklám. Nincs fiók. Egyszerű, nyugodt dizájn.
+
+SZÍNEK FELISMERÉSE KAMERÁVAL
+• Élő színválasztó: célozz a célkereszttel, és olvasd le valós időben a szín nevét és kódját
+• Csípj a nagyításhoz, hogy az apró részleteket is lásd
+• Módosítsd a célkereszt méretét és alakját
+• Minden találat megmutatja, mennyire áll közel a név a valódi színhez
+
+SZÍNEK KIVÁLASZTÁSA FOTÓKRÓL
+• Nyiss meg bármilyen képet a galériából, és koppintással vegyél mintát egy színből, mint egy pipettával
+• Oszd meg a képeket más alkalmazásokból közvetlenül a színválasztóba
+• Gyűjts össze több színt egyetlen fotóról, és tartsd meg őket palettaként
+
+SZÍNNEVEK ÉS KÓDOK
+• Több mint 1000 színnév
+• HEX, RGB, HSV és HSL értékek, másolásra készen
+• Keress színeket név vagy HEX kód alapján
+• Kontraszt fehér és fekete szöveggel
+• Hasonló színek, árnyalatok, világosabb és sötétebb változatok, tónusok
+
+PALETTAGENERÁTOR
+• Ötletek a színharmóniához: komplementer, analóg, triád, osztott komplementer, tetrád és négyzet
+• Nevekkel, címkékkel és jegyzetekkel ellátott paletták
+• Színek átrendezése, szerkesztése és törlése
+• Másold ki az összes HEX értéket, vagy exportálj egy palettát CSS-változóként vagy CSV-ként
+
+TOVÁBBI ESZKÖZÖK
+• Színcsúszka: keverj ki egy színt RGB, HSL, HSV vagy CMYK csúszkákkal, és nézd élőben a nevét
+• Színtévesztést segítő mód: élő kameranézet, amely megkönnyíti a színek megkülönböztetését (Android 13 és újabb)
+• Világos és sötét téma
+• 34 nyelv
+
+KINEK SZÓL
+• Tervezőknek és művészeknek: gyűjts színeket a világból, és alakítsd őket palettává
+• Web- és alkalmazásfejlesztőknek: kapd meg a HEX és RGB kódokat, és másold a CSS-t egyetlen koppintással
+• Otthoni és barkácsprojektekhez: találd meg egy fal, egy szövet vagy egy tárgy színének nevét és kódját, és vidd magaddal a boltba viszonyításként
+• Színtévesztőknek: olvasd le annak a színnek a nevét, amelyet nem tudsz megkülönböztetni
+• Mindenkinek, aki feltette már a kérdést: „milyen színű ez?”
+
+ADATVÉDELEM
+• A kamerakockákat és a fotókat az eszközödön dolgozza fel az app, és soha nem tölti fel őket
+• A mentett színek és paletták az eszközödön maradnak
+• Nincs fiók és nincs bejelentkezés
+• Az alkalmazás névtelen használati statisztikákat gyűjt, hogy segítsen a fejlesztésében
+
+Megjegyzés: a színek csak tájékoztató jellegűek. A kamera, a fény és a képernyő megváltoztatja a színek megjelenését, ezért az eredmények eltérhetnek a valódi tárgytól.

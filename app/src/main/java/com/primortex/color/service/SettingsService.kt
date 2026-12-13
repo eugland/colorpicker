@@ -42,6 +42,7 @@ class SettingsService @Inject constructor(
     private val KEY_PICKER_SENSITIVITY = stringPreferencesKey("picker_sensitivity")
     private val KEY_APP_LANGUAGE = stringPreferencesKey("app_language")
     private val KEY_FIRST_USE_LOGGED = booleanPreferencesKey("first_use_logged_v1")
+    private val TRADITIONAL_CHINESE_REGIONS = setOf("TW", "HK", "MO")
 
     private val appContext = context.applicationContext
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
@@ -157,11 +158,17 @@ class SettingsService @Inject constructor(
     }
 
     private fun findLanguageForTag(tag: String): AppLanguage? {
+        // "zh-TW", "zh-HK" and "zh-MO" are Traditional Chinese, but they do not start with "zh-Hant".
+        val locale = java.util.Locale.forLanguageTag(tag)
+        if (locale.language == "zh" && (locale.script == "Hant" || locale.country in TRADITIONAL_CHINESE_REGIONS)) {
+            return AppLanguage.ChineseTraditional
+        }
         return AppLanguage.entries.firstOrNull { candidate ->
             candidate.languageTag != null && tag.equals(candidate.languageTag, ignoreCase = true)
         } ?: AppLanguage.entries.firstOrNull { candidate ->
+            // The "-" stops "fil-PH" (Filipino) from matching "fi" (Finnish).
             candidate.languageTag != null && tag.startsWith(
-                candidate.languageTag,
+                candidate.languageTag + "-",
                 ignoreCase = true
             )
         }

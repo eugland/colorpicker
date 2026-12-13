@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture ist ein Farbwähler, Farberkenner und Paletten-Generator für dein Smartphone. Richte die Kamera auf einen beliebigen Gegenstand oder öffne ein Foto und sieh sofort den Farbnamen mit den Codes HEX, RGB, HSV und HSL. Speichere Farben, die dir gefallen, und erstelle Paletten für dein nächstes Projekt.
+
+Keine Werbung. Kein Konto. Schlichtes, ruhiges Design.
+
+FARBEN MIT DER KAMERA ERKENNEN
+• Live-Farbwähler: Fadenkreuz ausrichten und Farbname und Code in Echtzeit ablesen
+• Mit zwei Fingern zoomen, um kleine Details zu erfassen
+• Größe und Form des Fadenkreuzes anpassen
+• Jedes Ergebnis zeigt, wie nah der Name an der echten Farbe liegt
+
+FARBEN AUS FOTOS AUSWÄHLEN
+• Öffne ein beliebiges Bild aus deiner Galerie und tippe darauf, um eine Farbe aufzunehmen, wie mit einer Pipette
+• Teile ein Bild aus einer anderen App direkt mit dem Farbwähler
+• Sammle mehrere Farben aus einem Foto und speichere sie als Palette
+
+FARBNAMEN UND CODES
+• Mehr als 1.000 Farbnamen
+• HEX-, RGB-, HSV- und HSL-Werte, bereit zum Kopieren
+• Farben nach Name oder HEX-Code suchen
+• Kontrast zu weißem und schwarzem Text
+• Ähnliche Farben, Schattierungen, Tönungen und Töne
+
+PALETTEN-GENERATOR
+• Ideen für Farbharmonien: komplementär, analog, triadisch, geteilt komplementär, tetradisch und quadratisch
+• Paletten mit Namen, Tags und Notizen
+• Farben neu anordnen, bearbeiten und entfernen
+• Alle HEX-Werte kopieren oder eine Palette als CSS-Variablen oder CSV exportieren
+
+WEITERE WERKZEUGE
+• Farbregler: Mische eine Farbe mit RGB-, HSL-, HSV- oder CMYK-Reglern und sieh ihren Namen live
+• Farbenblind-Hilfe: eine Live-Kameraansicht, die Farben leichter unterscheidbar macht (Android 13 und höher)
+• Helles und dunkles Design
+• 34 Sprachen
+
+FÜR WEN IST DIE APP
+• Designer und Künstler: Farben aus der Welt einfangen und zu Paletten machen
+• Web- und App-Entwickler: HEX- und RGB-Codes erhalten und CSS mit einem Tipp kopieren
+• Heim- und Heimwerkerprojekte: Name und Code der Farbe einer Wand, eines Stoffs oder eines Gegenstands finden und als Referenz mit in den Laden nehmen
+• Menschen mit Farbenblindheit: den Namen einer Farbe lesen, die du nicht unterscheiden kannst
+• Alle, die fragen: „Welche Farbe ist das?"
+
+DATENSCHUTZ
+• Kamerabilder und Fotos werden auf deinem Gerät verarbeitet und nie hochgeladen
+• Gespeicherte Farben und Paletten bleiben auf deinem Gerät
+• Kein Konto und keine Anmeldung
+• Die App erfasst anonyme Nutzungsstatistiken, damit wir sie verbessern können
+
+Hinweis: Farben dienen nur als Referenz. Kamera, Licht und Bildschirm verändern, wie eine Farbe aussieht, daher können die Ergebnisse vom echten Objekt abweichen.

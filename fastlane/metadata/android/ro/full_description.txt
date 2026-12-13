@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture este un selector de culori, detector de culori și creator de palete pentru telefonul tău. Îndreaptă camera spre orice obiect sau deschide o fotografie și vezi imediat numele culorii și codurile HEX, RGB, HSV și HSL. Salvează culorile care îți plac și creează palete pentru următorul tău proiect.
+
+Fără reclame. Fără cont. Design simplu și calm.
+
+IDENTIFICĂ CULORI CU CAMERA
+• Selector de culori live: țintește cu reticulul și citește numele și codul culorii în timp real
+• Ciupește pentru a mări micile detalii
+• Schimbă dimensiunea și forma reticulului
+• Fiecare rezultat arată cât de aproape este numele de culoarea reală
+
+ALEGE CULORI DIN FOTOGRAFII
+• Deschide orice imagine din galerie și atinge pentru a preleva o culoare, ca o pipetă
+• Trimite o imagine din altă aplicație direct în selectorul de culori
+• Adună mai multe culori dintr-o fotografie și păstrează-le ca paletă
+
+NUME ȘI CODURI DE CULORI
+• Peste 1.000 de nume de culori
+• Valori HEX, RGB, HSV și HSL, gata de copiat
+• Caută culori după nume sau cod HEX
+• Contrast cu text alb și negru
+• Culori similare, nuanțe, tonuri deschise și tonuri
+
+GENERATOR DE PALETE
+• Idei de armonie a culorilor: complementară, analogă, triadică, complementară divizată, tetradică și pătrat
+• Palete cu nume, etichete și notițe
+• Reordonează, editează și șterge culori
+• Copiază toate valorile HEX sau exportă o paletă ca variabile CSS sau CSV
+
+MAI MULTE INSTRUMENTE
+• Glisor de culoare: amestecă o culoare cu glisoare RGB, HSL, HSV sau CMYK și vezi numele ei live
+• Ajutor pentru daltonism: o vizualizare live a camerei care face culorile mai ușor de deosebit (Android 13 și versiuni ulterioare)
+• Temă luminoasă și întunecată
+• 34 de limbi
+
+PENTRU CINE ESTE
+• Designeri și artiști: surprinde culorile din jur și transformă-le în palete
+• Dezvoltatori web și de aplicații: obține coduri HEX și RGB și copiază CSS dintr-o atingere
+• Casă și bricolaj: găsește numele și codul culorii unui perete, unei țesături sau unui obiect și du-l la magazin ca reper
+• Persoane cu daltonism: citește numele unei culori pe care nu o poți deosebi
+• Oricine se întreabă „ce culoare este asta?”
+
+CONFIDENȚIALITATE
+• Cadrele camerei și fotografiile sunt procesate pe dispozitivul tău și nu sunt încărcate niciodată
+• Culorile și paletele salvate rămân pe dispozitivul tău
+• Fără cont și fără autentificare
+• Aplicația colectează statistici de utilizare anonime care ne ajută să o îmbunătățim
+
+Notă: culorile sunt doar orientative. Camera, lumina și ecranul schimbă aspectul unei culori, așa că rezultatele pot diferi de obiectul real.

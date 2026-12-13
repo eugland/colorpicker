@@ -3,6 +3,7 @@ package com.primortex.color.service
 import android.util.LruCache
 import com.primortex.color.app.PickedColor
 import kotlinx.serialization.Serializable
+import kotlin.math.roundToInt
 
 @Serializable
 data class ColorSeed(
@@ -25,6 +26,13 @@ class ColorService(
     fun nameFromArgb(argb: Int): String = nearestRecord(argb).name
 
     fun localNameFromArgb(argb: Int): String = nameFromArgb(argb)
+
+    /** How close the catalog name is to the color, from 0 to 100. 100 is an exact match. */
+    fun matchPercentFromArgb(argb: Int): Int {
+        val normalized = normalizeArgb(argb)
+        val difference = deltaE2000(argbToLab(normalized), nearestRecord(normalized).lab)
+        return (100f - difference).roundToInt().coerceIn(0, 100)
+    }
 
     fun hexFromName(name: String): String? = snapshot.lookup[normalizeName(name)]?.hex
 
@@ -49,7 +57,7 @@ class ColorService(
         val normalized = normalizeArgb(argb)
         nearestCache[normalized]?.let { return it }
         val targetLab = argbToLab(normalized)
-        val result = snapshot.entries.minByOrNull { deltaE76(targetLab, it.lab) } ?: ColorRecord(
+        val result = snapshot.entries.minByOrNull { deltaE2000(targetLab, it.lab) } ?: ColorRecord(
             name = "",
             normalizedName = "",
             hex = "#000000",

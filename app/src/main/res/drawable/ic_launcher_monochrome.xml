@@ -1,36 +1,17 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
-
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- One mascot as a silhouette; eyes and mouth are holes (even-odd). -->
     <group
-        android:scaleX="0.82"
-        android:scaleY="0.82"
-        android:translateX="46.08"
-        android:translateY="46.08"
-        android:rotation="-38"
-        android:pivotX="256"
-        android:pivotY="256">
-
+        android:translateX="24"
+        android:translateY="24"
+        android:scaleX="0.714286"
+        android:scaleY="0.714286">
         <path
-            android:pathData="M256,120m-76,0a76,76 0,1 1,152 0a76,76 0,1 1,-152 0"
-            android:fillColor="#FF000000" />
-
-        <path
-            android:pathData="M214,172H298A14,14 0 0,1 312,186V208A14,14 0 0,1 298,222H214A14,14 0 0,1 200,208V186A14,14 0 0,1 214,172Z"
-            android:fillColor="#FF000000" />
-
-        <path
-            android:pathData="M232,218H280A24,24 0 0,1 304,242V346A24,24 0 0,1 280,370H232A24,24 0 0,1 208,346V242A24,24 0 0,1 232,218Z"
-            android:fillColor="#FF000000" />
-
-        <path
-            android:pathData="M236,368H276A12,12 0 0,1 288,380V396A12,12 0 0,1 276,408H236A12,12 0 0,1 224,396V380A12,12 0 0,1 236,368Z"
-            android:fillColor="#FF000000" />
-
-        <path
-            android:pathData="M256,452L228,408H284Z"
+            android:fillType="evenOdd"
+            android:pathData="M42,6C61,6 76,19 76,40C76,62 63,78 42,78C21,78 8,62 8,40C8,19 23,6 42,6ZM31,40m-4.5,0a4.5,4.5 0,1 1,9,0a4.5,4.5 0,1 1,-9,0M53,40m-4.5,0a4.5,4.5 0,1 1,9,0a4.5,4.5 0,1 1,-9,0M32,50L52,50C52,62 32,62 32,50Z"
             android:fillColor="#FF000000" />
     </group>
 </vector>

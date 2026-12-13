@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Kulay</string>
+    <string name="app_name">Color Picker</string>
 
     <string name="back">Bumalik</string>
     <string name="clear">Burahin</string>
@@ -13,15 +13,13 @@
 
     <string name="more_options">Higit pang opsyon</string>
     <string name="palette">Paleta</string>
-    <string name="camera">Picker</string>
-    <string name="explore">Tuklasin</string>
+    <string name="camera">Pagkuha</string>
 
     <string name="follows_your_device_language">Sumusunod sa wika ng iyong device</string>
     <string name="choose_language">Pumili ng wika</string>
     <string name="choose_language_description">Piliin ang wikang nais mong gamitin sa app.</string>
 
     <string name="recent_colors">Mga kamakailang kulay</string>
-    <string name="view_more">Tingnan pa</string>
     <string name="show_less">Ipakita nang mas kaunti</string>
     <string name="show_more">Ipakita nang mas marami</string>
 
@@ -35,13 +33,13 @@
 
     <string name="crosshair_shape_circle">Bilog</string>
     <string name="crosshair_shape_square">Parisukat</string>
-    <string name="crosshair_shape_cross">Crosshair</string>
+    <string name="crosshair_shape_cross">Krus</string>
 
     <string name="picker_sensitivity_low">Mababa</string>
     <string name="picker_sensitivity_medium">Katamtaman</string>
     <string name="picker_sensitivity_high">Mataas</string>
 
-    <string name="language_system_default">System default</string>
+    <string name="language_system_default">Default ng system</string>
 
     <string name="language_english">English</string>
     <string name="language_spanish">Español</string>
@@ -97,6 +95,7 @@
     <string name="color_slider">Slider ng kulay</string>
     <string name="removed_from_my_colors">Tinanggal mula sa Aking mga kulay</string>
     <string name="saved_to_my_colors">Na-save sa Aking mga kulay</string>
+    <string name="my_colors">Aking mga kulay</string>
     <string name="no_palettes_available">Walang available na paleta. Gumawa muna ng isa.</string>
     <string name="add_to_palette">Idagdag sa paleta</string>
     <string name="palette_scheme_square">Square palette</string>
@@ -132,13 +131,10 @@
     <string name="similar_colors">Magkakatulad na mga kulay</string>
 
     <string name="pick_color_here_description">I-tap para sa live na pagpili ng kulay</string>
-    <string name="from_album">Mula sa Album</string>
     <string name="from_album_subtitle">Pumili mula sa larawan</string>
     <string name="from_gallery">Mula sa gallery</string>
-    <string name="tools">Mga tool</string>
     <string name="color_slider_description">Ayusin ang RGB o HSL at makita ang mga live na pangalan at HEX. Mag-save o gumawa ng mga paleta.</string>
     <string name="color_blind_enhancer_description">Live na camera view para sa color-vision deficiency</string>
-    <string name="open">Buksan</string>
 
     <string name="filter_selector_label">Filter</string>
     <string name="settings_title">Mga Setting</string>
@@ -169,8 +165,7 @@
     <string name="rate_us_description">Mag-iwan ng mabilis na rating sa Play Store.</string>
 
     <string name="share_app_text">Tingnan ang Color Picker sa Google Play: %1$s</string>
-    <string name="camera_title">Picker</string>
-    <string name="camera_intro">Pumili ng mga kulay nang live o mula sa larawan. I-tap ang anumang swatch para kopyahin.</string>
+    <string name="camera_title">Pagkuha</string>
 
     <string name="photo_picking">Pagpili ng larawan</string>
     <string name="more_info">Karagdagang impormasyon</string>
@@ -204,7 +199,6 @@
     <string name="no_matching_colors">Walang tugmang kulay</string>
 
     <string name="palette_bar_clear">I-clear ang paleta</string>
-    <string name="palette_bar_palette">Paleta</string>
     <string name="palette_bar_add_color">Magdagdag ng kulay</string>
     <string name="palette_details">Mga detalye ng paleta</string>
     <string name="palette_missing">Hindi na available ang paletang ito.</string>
@@ -213,12 +207,14 @@
     <string name="palette_description_label">Paglalarawan</string>
     <string name="copy_all_hex">Kopyahin ang HEX</string>
     <string name="export_css">Kopyahin ang CSS</string>
-    <string name="view_more_indicator">Tingnan pa ›</string>
     <string name="save_changes">I-save ang mga pagbabago</string>
     <string name="edit_palette">I-edit</string>
     <string name="palette_updated">Na-update ang paleta</string>
     <string name="copied_all_hex">Nakopya ang lahat ng HEX</string>
     <string name="exported_css">Nakopya ang CSS sa clipboard</string>
+    <string name="export_csv">Kopyahin ang CSV</string>
+    <string name="exported_csv">Nakopya ang CSV sa clipboard</string>
+    <string name="color_match_percent">%1$d%% tugma</string>
     <string name="splash_loading_message">Inihahanda ang iyong paleta…</string>
     <string name="see_more">Tingnan pa</string>
     <string name="create_new_palette">Gumawa ng bagong palette</string>
@@ -237,19 +233,18 @@
     <string name="magenta_label">Magenta</string>
     <string name="value_label">Halaga</string>
     <string name="cmyk_label">CMYK</string>
-    <string name="pick_color_here">Simulan ang pagpili!</string>
-    <string name="color_blind_enhancer">Color-blind enhancer</string>
-    <string name="color_blind_enhancer_title">Color-blind enhancer</string>
+    <string name="color_blind_enhancer">Pampahusay para sa color blindness</string>
+    <string name="color_blind_enhancer_title">Pampahusay para sa color blindness</string>
     <string name="monochrome_mode">Monochrome mode</string>
-    <string name="color_blind_enhancement">Color-blind enhancement</string>
+    <string name="color_blind_enhancement">Pagpapahusay para sa color blindness</string>
     <string name="drastic_mode">Matinding mode</string>
-    <string name="edge_contrast_mode">Edge contrast mode</string>
-    <string name="thermal_mode">Thermal imaging mode</string>
-    <string name="mri_mode">MRI imaging mode</string>
-    <string name="xray_mode">X-ray imaging mode</string>
+    <string name="edge_contrast_mode">Mode ng edge contrast</string>
+    <string name="thermal_mode">Mode ng thermal imaging</string>
+    <string name="mri_mode">Mode ng MRI imaging</string>
+    <string name="xray_mode">Mode ng X-ray imaging</string>
     <string name="animate_mode">Animated style mode</string>
-    <string name="cyber_mode">Cyber style mode</string>
-    <string name="intrinsic_mode">Intrinsic (ML) mode</string>
+    <string name="cyber_mode">Mode na istilong cyber</string>
+    <string name="intrinsic_mode">Mode na intrinsic (ML)</string>
     <string name="mode_normal">Normal</string>
     <string name="filter_grid_title">Pumili ng filter</string>
     <string name="choose_theme">Pumili ng tema</string>

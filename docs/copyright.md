@@ -9,8 +9,9 @@ Color Picker is built with open-source technologies. We acknowledge and comply w
 - Jetpack Compose Material 3 for UI components
 - CameraX for camera integration
 - Coil for image loading
-- Ktor for lightweight networking
-- Navigation Compose and Accompanist Navigation Animation for in-app navigation
+- Firebase Analytics for usage statistics
+- Navigation Compose for in-app navigation
+- Fredoka and Nunito fonts, under the SIL Open Font License
 
 ## License notes
 All third-party libraries remain the property of their respective owners. Their original licenses are preserved and credited so you can review them in detail.

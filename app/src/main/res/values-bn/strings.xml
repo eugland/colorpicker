@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">রং</string>
+    <string name="app_name">কালার পিকার</string>
 
     <string name="back">পিছনে</string>
     <string name="clear">মুছুন</string>
@@ -13,15 +13,13 @@
 
     <string name="more_options">আরও বিকল্প</string>
     <string name="palette">প্যালেট</string>
-    <string name="camera">Picker</string>
-    <string name="explore">অন্বেষণ</string>
+    <string name="camera">পিকার</string>
 
     <string name="follows_your_device_language">আপনার ডিভাইসের ভাষা অনুসরণ করে</string>
     <string name="choose_language">ভাষা নির্বাচন করুন</string>
     <string name="choose_language_description">অ্যাপে যে ভাষা ব্যবহার করতে চান তা নির্বাচন করুন।</string>
 
     <string name="recent_colors">সাম্প্রতিক রং</string>
-    <string name="view_more">আরও দেখুন</string>
     <string name="show_less">কম দেখান</string>
     <string name="show_more">আরও দেখান</string>
 
@@ -41,7 +39,7 @@
     <string name="picker_sensitivity_medium">মাঝারি</string>
     <string name="picker_sensitivity_high">বেশি</string>
 
-    <string name="language_system_default">System default</string>
+    <string name="language_system_default">সিস্টেম ডিফল্ট</string>
 
     <string name="language_english">English</string>
     <string name="language_spanish">Español</string>
@@ -97,6 +95,7 @@
     <string name="color_slider">রঙ স্লাইডার</string>
     <string name="removed_from_my_colors">আমার রং থেকে সরানো হয়েছে</string>
     <string name="saved_to_my_colors">আমার রং-এ সংরক্ষিত</string>
+    <string name="my_colors">আমার রং</string>
     <string name="no_palettes_available">কোনও প্যালেট নেই। আগে একটি তৈরি করুন।</string>
     <string name="add_to_palette">প্যালেটে যোগ করুন</string>
     <string name="palette_scheme_square">বর্গাকার প্যালেট</string>
@@ -132,13 +131,10 @@
     <string name="similar_colors">সদৃশ রং</string>
 
     <string name="pick_color_here_description">লাইভ রঙ বাছাইয়ের জন্য ট্যাপ করুন</string>
-    <string name="from_album">অ্যালবাম থেকে</string>
     <string name="from_album_subtitle">একটি ছবি থেকে রং তুলুন</string>
     <string name="from_gallery">গ্যালারি থেকে</string>
-    <string name="tools">টুলস</string>
     <string name="color_slider_description">RGB বা HSL সামঞ্জস্য করুন এবং লাইভ নাম ও হেক্স দেখুন। সংরক্ষণ করুন বা প্যালেট তৈরি করুন।</string>
     <string name="color_blind_enhancer_description">রঙ-দৃষ্টি সমস্যার জন্য টিউন করা লাইভ ক্যামেরা ভিউ</string>
-    <string name="open">খুলুন</string>
 
     <string name="filter_selector_label">ফিল্টার</string>
     <string name="settings_title">সেটিংস</string>
@@ -169,8 +165,7 @@
     <string name="rate_us_description">Play Store-এ একটি দ্রুত রেটিং দিন।</string>
 
     <string name="share_app_text">Google Play-এ Color Picker দেখুন: %1$s</string>
-    <string name="camera_title">Picker</string>
-    <string name="camera_intro">লাইভ বা ছবি থেকে রং তুলুন। যেকোনো সোয়াচে ট্যাপ করে কপি করুন।</string>
+    <string name="camera_title">পিকার</string>
 
     <string name="photo_picking">ছবি থেকে পিকিং</string>
     <string name="more_info">আরও তথ্য</string>
@@ -204,7 +199,6 @@
     <string name="no_matching_colors">মিলে যাওয়া কোনো রঙ নেই</string>
 
     <string name="palette_bar_clear">প্যালেট পরিষ্কার করুন</string>
-    <string name="palette_bar_palette">প্যালেট</string>
     <string name="palette_bar_add_color">রং যোগ করুন</string>
     <string name="palette_details">প্যালেটের বিস্তারিত</string>
     <string name="palette_missing">এই প্যালেটটি আর পাওয়া যাচ্ছে না।</string>
@@ -213,12 +207,14 @@
     <string name="palette_description_label">বিবরণ</string>
     <string name="copy_all_hex">HEX কপি করুন</string>
     <string name="export_css">CSS কপি করুন</string>
-    <string name="view_more_indicator">আরও দেখুন ›</string>
     <string name="save_changes">পরিবর্তন সংরক্ষণ করুন</string>
     <string name="edit_palette">সম্পাদনা</string>
     <string name="palette_updated">প্যালেট আপডেট হয়েছে</string>
     <string name="copied_all_hex">সব HEX মান কপি হয়েছে</string>
     <string name="exported_css">CSS ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="export_csv">CSV কপি করুন</string>
+    <string name="exported_csv">CSV ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="color_match_percent">%1$d%% মিল</string>
     <string name="splash_loading_message">আপনার প্যালেট প্রস্তুত করা হচ্ছে…</string>
     <string name="see_more">আরও দেখুন</string>
     <string name="create_new_palette">নতুন প্যালেট তৈরি করুন</string>
@@ -237,7 +233,6 @@
     <string name="magenta_label">ম্যাজেন্টা</string>
     <string name="value_label">মান</string>
     <string name="cmyk_label">CMYK</string>
-    <string name="pick_color_here">রঙ বাছাই শুরু করুন!</string>
     <string name="color_blind_enhancer">রঙ-অন্ধত্ব সহায়ক</string>
     <string name="color_blind_enhancer_title">রঙ-অন্ধত্ব সহায়ক</string>
     <string name="monochrome_mode">একবর্ণ মোড</string>

@@ -3,9 +3,9 @@ package com.primortex.color.app
 interface ColorNavigator {
     fun openPaletteTab()
     fun openCameraTab()
-    fun openExploreTab()
-    fun openLiveCamera()
     fun openColorSlider()
+    fun openLiveCamera()
+    fun openSettings()
     fun openColorBlindEnhancer(mode: String? = null)
     fun openPhotoPick(uriString: String)
     fun openPaletteDetail(id: String, edit: Boolean = false)

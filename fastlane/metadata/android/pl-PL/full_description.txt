@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture to selektor kolorów, wykrywacz kolorów i kreator palet na Twój telefon. Skieruj aparat na dowolny przedmiot lub otwórz zdjęcie, a od razu zobaczysz nazwę koloru oraz kody HEX, RGB, HSV i HSL. Zapisuj ulubione kolory i twórz palety do swojego kolejnego projektu.
+
+Bez reklam. Bez konta. Prosty, spokojny wygląd.
+
+ROZPOZNAWANIE KOLORÓW APARATEM
+• Selektor kolorów na żywo: wyceluj celownik i odczytaj nazwę oraz kod koloru w czasie rzeczywistym
+• Powiększaj gestem szczypania, by zobaczyć drobne szczegóły
+• Zmieniaj rozmiar i kształt celownika
+• Każdy wynik pokazuje, jak bardzo nazwa jest zbliżona do prawdziwego koloru
+
+POBIERANIE KOLORÓW ZE ZDJĘĆ
+• Otwórz dowolny obraz z galerii i stuknij, aby pobrać kolor, jak pipetą
+• Udostępnij obraz z innej aplikacji prosto do selektora kolorów
+• Zbierz kilka kolorów z jednego zdjęcia i zachowaj je jako paletę
+
+NAZWY I KODY KOLORÓW
+• Ponad 1000 nazw kolorów
+• Wartości HEX, RGB, HSV i HSL gotowe do skopiowania
+• Wyszukuj kolory po nazwie lub kodzie HEX
+• Kontrast z białym i czarnym tekstem
+• Podobne kolory, odcienie, tinty i tony
+
+GENERATOR PALET
+• Pomysły na harmonię kolorów: komplementarna, analogiczna, triadyczna, dzielona komplementarna, tetradyczna i kwadratowa
+• Palety z nazwami, tagami i notatkami
+• Zmieniaj kolejność, edytuj i usuwaj kolory
+• Kopiuj wszystkie wartości HEX lub eksportuj paletę jako zmienne CSS albo CSV
+
+WIĘCEJ NARZĘDZI
+• Suwak kolorów: mieszaj kolor suwakami RGB, HSL, HSV lub CMYK i oglądaj jego nazwę na żywo
+• Wspomaganie przy daltonizmie: podgląd z aparatu na żywo, który ułatwia rozróżnianie kolorów (Android 13 i nowszy)
+• Jasny i ciemny motyw
+• 34 języki
+
+DLA KOGO
+• Projektanci i artyści: łap kolory ze świata i zamieniaj je w palety
+• Programiści stron i aplikacji: pobieraj kody HEX i RGB oraz kopiuj CSS jednym stuknięciem
+• Dom i majsterkowanie: sprawdź nazwę i kod koloru ściany, tkaniny lub przedmiotu i zabierz go do sklepu jako punkt odniesienia
+• Osoby z daltonizmem: odczytaj nazwę koloru, którego nie potrafisz odróżnić
+• Każdy, kto pyta: „jaki to kolor?”
+
+PRYWATNOŚĆ
+• Klatki z aparatu i zdjęcia są przetwarzane na Twoim urządzeniu i nigdy nie są przesyłane
+• Zapisane kolory i palety zostają na Twoim urządzeniu
+• Bez konta i logowania
+• Aplikacja zbiera anonimowe statystyki użycia, które pomagają nam ją ulepszać
+
+Uwaga: kolory służą wyłącznie jako odniesienie. Aparat, światło i ekran zmieniają wygląd koloru, więc wyniki mogą różnić się od prawdziwego przedmiotu.

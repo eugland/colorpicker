@@ -37,7 +37,6 @@ class FirebaseAnalyticsClient @Inject constructor(
         analytics.logEvent("palette_create") {
             param("source", source)
             param("palette_id", palette.id)
-            param("palette_name", palette.name)
             param("color_count", palette.colors.size.toLong())
         }
     }
@@ -83,7 +82,6 @@ class FirebaseAnalyticsClient @Inject constructor(
     override fun logFirstPaletteCreated(palette: Palette) {
         analytics.logEvent("first_palette_create") {
             param("palette_id", palette.id)
-            param("palette_name", palette.name)
             param("color_count", palette.colors.size.toLong())
         }
     }

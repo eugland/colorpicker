@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture is een kleurkiezer, kleurdetector en palettenmaker voor je telefoon. Richt de camera op een willekeurig object, of open een foto, en zie meteen de kleurnaam en de HEX-, RGB-, HSV- en HSL-codes. Bewaar de kleuren die je mooi vindt en maak paletten voor je volgende project.
+
+Geen advertenties. Geen account. Eenvoudig, rustig ontwerp.
+
+KLEUREN HERKENNEN MET DE CAMERA
+• Live kleurkiezer: richt het kruisje en lees de kleurnaam en code in realtime af
+• Knijp om in te zoomen op kleine details
+• Wijzig de grootte en vorm van het kruisje
+• Elk resultaat laat zien hoe dicht de naam bij de echte kleur ligt
+
+KLEUREN KIEZEN UIT FOTO'S
+• Open een afbeelding uit je galerij en tik om een kleur te pipetteren
+• Deel een afbeelding uit een andere app rechtstreeks naar de kleurkiezer
+• Verzamel meerdere kleuren uit één foto en bewaar ze als palet
+
+KLEURNAMEN EN CODES
+• Meer dan 1.000 kleurnamen
+• HEX-, RGB-, HSV- en HSL-waarden, klaar om te kopiëren
+• Zoek kleuren op naam of HEX-code
+• Contrast met witte en zwarte tekst
+• Vergelijkbare kleuren, tinten, tonen en schakeringen
+
+PALETGENERATOR
+• Ideeën voor kleurharmonie: complementair, analoog, triadisch, gesplitst complementair, tetradisch en vierkant
+• Paletten met namen, tags en notities
+• Kleuren herschikken, bewerken en verwijderen
+• Kopieer alle HEX-waarden, of exporteer een palet als CSS-variabelen of CSV
+
+MEER HULPMIDDELEN
+• Kleurenbalk: meng een kleur met RGB-, HSL-, HSV- of CMYK-schuifregelaars en zie de naam live
+• Kleurenblindheidsverbeteraar: een live camerabeeld waarmee je kleuren makkelijker uit elkaar houdt (Android 13 en hoger)
+• Licht en donker thema
+• 34 talen
+
+VOOR WIE IS HET
+• Ontwerpers en kunstenaars: leg kleuren uit de wereld vast en maak er paletten van
+• Web- en appontwikkelaars: krijg HEX- en RGB-codes en kopieer CSS met één tik
+• Huis- en klusprojecten: zoek de naam en code van de kleur van een muur, stof of voorwerp en neem die als referentie mee naar de winkel
+• Mensen met kleurenblindheid: lees de naam af van een kleur die je niet kunt onderscheiden
+• Iedereen die zich afvraagt: "welke kleur is dit?"
+
+PRIVACY
+• Camerabeelden en foto's worden op je apparaat verwerkt en worden nooit geüpload
+• Opgeslagen kleuren en paletten blijven op je apparaat
+• Geen account en geen aanmelding
+• De app verzamelt anonieme gebruiksstatistieken om ons te helpen hem te verbeteren
+
+Let op: kleuren zijn alleen ter referentie. De camera, het licht en het scherm veranderen hoe een kleur eruitziet, dus resultaten kunnen afwijken van het echte object.

@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -26,7 +27,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.CircleShape
@@ -34,10 +34,11 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material.icons.filled.PhotoCamera
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.Palette
+import androidx.compose.material.icons.outlined.ChevronRight
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -78,15 +79,18 @@ import com.primortex.color.service.PaletteService
 import com.primortex.color.service.argbToHex
 import com.primortex.color.ui.components.ColorDetailsBottomSheet
 import com.primortex.color.ui.components.ScreenScaffold
+import com.primortex.color.ui.theme.swatchMat
 import com.primortex.color.ui.components.SwatchSection
 import com.primortex.color.ui.TestTags
-import com.primortex.color.ui.components.WaterCard
+import com.primortex.color.ui.components.BuddyMood
+import com.primortex.color.ui.components.ColorBuddy
 import kotlinx.coroutines.delay
 
 
 @Composable
 fun PaletteRoute(
     innerPadding: PaddingValues,
+    onOpenSettings: () -> Unit,
     onOpenPalette: (String) -> Unit,
     onOpenLiveCameraPicker: () -> Unit,
     onOpenRecentColors: () -> Unit,
@@ -97,6 +101,7 @@ fun PaletteRoute(
     val viewModel: PaletteViewModel = hiltViewModel()
     PaletteScreen(
         innerPadding = innerPadding,
+        onOpenSettings = onOpenSettings,
         onOpenPalette = { palette ->
             viewModel.selectPalette(palette)
             onOpenPalette(palette.id)
@@ -130,6 +135,7 @@ fun PaletteListRoute(
 @Composable
 fun PaletteScreen(
     innerPadding: PaddingValues,
+    onOpenSettings: () -> Unit,
     onOpenPalette: (Palette) -> Unit,
     onOpenLiveCameraPicker: () -> Unit,
     onOpenRecentColors: () -> Unit,
@@ -153,13 +159,37 @@ fun PaletteScreen(
     var showClearPalettesDialog by remember { mutableStateOf(false) }
     val paletteThreshold = 3
 
+    // Lists load a moment after launch; wait before calling the collection empty.
+    val isEmpty = recents.isEmpty() && savedColors.isEmpty() && savedPalettes.isEmpty()
+    var showWelcome by remember { mutableStateOf(false) }
+    LaunchedEffect(isEmpty) {
+        if (isEmpty) delay(300)
+        showWelcome = isEmpty
+    }
+
     ScreenScaffold(
-        R.string.palette,
-        innerPadding
+        R.string.my_colors,
+        innerPadding,
+        contentBehindBottomBar = true,
+        actions = {
+            IconButton(
+                onClick = onOpenSettings,
+                modifier = Modifier.testTag(TestTags.SHELF_SETTINGS_BUTTON)
+            ) {
+                Icon(
+                    imageVector = Icons.Outlined.Settings,
+                    contentDescription = stringResource(R.string.settings_title)
+                )
+            }
+        }
     ) {
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(bottom = 24.dp),
+            // The list runs behind the floating tab bar; this lets its end scroll clear of it.
+            contentPadding = PaddingValues(
+                top = 4.dp,
+                bottom = innerPadding.calculateBottomPadding() + 8.dp
+            ),
             verticalArrangement = Arrangement.spacedBy(0.dp)
         ) {
             item {
@@ -171,8 +201,7 @@ fun PaletteScreen(
                         viewModel.addSearchPick(PickedColor(argb = top.argb, name = top.name))
                         searchQuery = ""
                     },
-                    onClear = { searchQuery = "" },
-                    onOpenLiveCameraPicker = onOpenLiveCameraPicker
+                    onClear = { searchQuery = "" }
                 )
             }
 
@@ -205,9 +234,9 @@ fun PaletteScreen(
                         Box(
                             Modifier
                                 .size(32.dp)
-                                .clip(CircleShape)
-                                .background(Color(s.argb))
-                                .border(1.dp, MaterialTheme.colorScheme.outlineVariant, CircleShape)
+                                .background(MaterialTheme.colorScheme.swatchMat, CircleShape)
+                                .padding(3.dp)
+                                .background(Color(s.argb), CircleShape)
                         )
 
                         Spacer(Modifier.width(12.dp))
@@ -229,32 +258,23 @@ fun PaletteScreen(
                 }
             }
 
-            item { Spacer(Modifier.height(16.dp)) }
-            item {
-                SwatchSection(
-                    title = stringResource(R.string.recent_colors),
-                    picks = recents.map { pick ->
-                        pick.copy(name = "")
-                    },
-                    emptyMessage = stringResource(R.string.no_recent_colors),
-                    onSwatchClick = { pick -> detailPick = pick },
-                    threshold = 10,
-                    showFooterToggle = false,
-                    showEndSeeMore = true,
-                    onEndSeeMore = onOpenRecentColors,
-                    swatchSize = 48.dp,
-                    swatchShape = CircleShape,
-                    swatchLabelBelow = false,
-                    actions = {
-                        if (recents.isNotEmpty()) {
-                            TextButton(onClick = onOpenRecentColors) {
-                                Text(stringResource(R.string.see_more))
-                            }
-                        }
-                    }
-                )
+            if (showWelcome) {
+                item { Spacer(Modifier.height(16.dp)) }
+                item { WelcomeCard(onStartPicking = onOpenLiveCameraPicker) }
             }
 
+            if (recents.isNotEmpty()) {
+                item { Spacer(Modifier.height(16.dp)) }
+                item {
+                    RecentCard(
+                        recents = recents,
+                        onOpenColor = { pick -> detailPick = pick },
+                        onSeeMore = onOpenRecentColors
+                    )
+                }
+            }
+
+            if (savedColors.isNotEmpty()) {
             item { Spacer(Modifier.height(16.dp)) }
             item {
                 SwatchSection(
@@ -270,15 +290,15 @@ fun PaletteScreen(
                     swatchShape = CircleShape,
                     swatchLabelBelow = false,
                     actions = {
-                        if (savedColors.isNotEmpty()) {
-                            TextButton(onClick = onOpenSavedColors) {
-                                Text(stringResource(R.string.see_more))
-                            }
+                        TextButton(onClick = onOpenSavedColors) {
+                            Text(stringResource(R.string.see_more))
                         }
                     }
                 )
             }
+            }
 
+            if (savedPalettes.isNotEmpty()) {
             item { Spacer(Modifier.height(16.dp)) }
 
             item {
@@ -293,24 +313,15 @@ fun PaletteScreen(
                         style = MaterialTheme.typography.titleMedium,
                         modifier = Modifier.weight(1f)
                     )
-                    if (savedPalettes.isNotEmpty()) {
-                        TextButton(onClick = onOpenSavedPalettes) {
-                            Text(stringResource(R.string.see_more))
-                        }
+                    TextButton(onClick = onOpenSavedPalettes) {
+                        Text(stringResource(R.string.see_more))
                     }
                 }
             }
 
             item { Spacer(Modifier.height(12.dp)) }
 
-            if (savedPalettes.isEmpty()) {
-                item {
-                    Text(
-                        stringResource(R.string.no_saved_palettes),
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
-            } else {
+            run {
                 val hasMoreThanThreshold = savedPalettes.size > paletteThreshold
                 val visiblePalettes = if (hasMoreThanThreshold) {
                     savedPalettes.take(paletteThreshold)
@@ -337,6 +348,7 @@ fun PaletteScreen(
                         }
                     }
                 }
+            }
             }
 
             item { Spacer(Modifier.height(16.dp)) }
@@ -492,8 +504,7 @@ private fun ColorSearchBar(
     query: String,
     onQueryChange: (String) -> Unit,
     onClear: () -> Unit,
-    onSubmit: () -> Unit = {},
-    onOpenLiveCameraPicker: () -> Unit
+    onSubmit: () -> Unit = {}
 ) {
     val prompts = remember {
         listOf(
@@ -523,30 +534,15 @@ private fun ColorSearchBar(
     }
 
     Column {
-        WaterCard(
-            icon = Icons.Filled.PhotoCamera,
-            title = stringResource(R.string.pick_color_here),
-            description = stringResource(R.string.pick_color_here_description),
-            gradientColors = listOf(
-                Color(0xFF1B6EF3),
-                Color(0xFF2FD1C6),
-                Color(0xFF5EC8FF),
-                Color(0xFF3561E8)
-            ),
-            onClick = onOpenLiveCameraPicker
-        )
-        Spacer(Modifier.height(16.dp))
-
-        Text(
-            stringResource(R.string.quick_color_lookup),
-            style = MaterialTheme.typography.titleMedium
-        )
-        Spacer(Modifier.height(12.dp))
-
         OutlinedTextField(
             value = query,
             onValueChange = onQueryChange,
-            leadingIcon = { Icon(Icons.Outlined.Palette, contentDescription = null) },
+            leadingIcon = {
+                Icon(
+                    Icons.Outlined.Search,
+                    contentDescription = stringResource(R.string.quick_color_lookup)
+                )
+            },
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
             keyboardActions = KeyboardActions(
                 onSearch = { onSubmit() },
@@ -590,6 +586,120 @@ private fun ColorSearchBar(
     }
 }
 
+/** The latest pick, large, with the picks before it in a strip underneath. */
+@Composable
+private fun RecentCard(
+    recents: List<PickedColor>,
+    onOpenColor: (PickedColor) -> Unit,
+    onSeeMore: () -> Unit
+) {
+    val latest = recents.first()
+    val earlier = recents.drop(1).take(5)
+    Surface(
+        modifier = Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.extraLarge,
+        color = MaterialTheme.colorScheme.surfaceContainerLowest,
+        shadowElevation = 1.dp
+    ) {
+        Column {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable { onOpenColor(latest) }
+                    .padding(20.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                ColorBuddy(argb = latest.argb, size = 84.dp)
+                Spacer(Modifier.width(18.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        stringResource(R.string.recent_colors),
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Text(
+                        latest.name.ifBlank { argbToHex(latest.argb) },
+                        style = MaterialTheme.typography.headlineSmall,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        argbToHex(latest.argb),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+            if (earlier.isNotEmpty()) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 20.dp, end = 8.dp, bottom = 12.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(
+                        modifier = Modifier.weight(1f),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        earlier.forEach { pick ->
+                            Box(
+                                Modifier
+                                    .size(40.dp)
+                                    .clip(CircleShape)
+                                    .clickable { onOpenColor(pick) }
+                                    .background(MaterialTheme.colorScheme.swatchMat)
+                                    .padding(3.dp)
+                                    .background(Color(pick.argb), CircleShape)
+                            )
+                        }
+                    }
+                    IconButton(onClick = onSeeMore) {
+                        Icon(
+                            Icons.Outlined.ChevronRight,
+                            contentDescription = stringResource(R.string.see_more)
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** Shown only while nothing has been picked or saved yet. */
+@Composable
+private fun WelcomeCard(onStartPicking: () -> Unit) {
+    Surface(
+        modifier = Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.extraLarge,
+        color = MaterialTheme.colorScheme.surfaceContainerLowest,
+        shadowElevation = 1.dp
+    ) {
+        Column(
+            modifier = Modifier.padding(horizontal = 24.dp, vertical = 32.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.Bottom
+            ) {
+                ColorBuddy(argb = 0xFF8ECAE6.toInt(), size = 60.dp, mood = BuddyMood.Sleepy)
+                ColorBuddy(argb = 0xFFFFD166.toInt(), size = 84.dp, mood = BuddyMood.Sleepy)
+                ColorBuddy(argb = 0xFFB8D8B8.toInt(), size = 52.dp, mood = BuddyMood.Sleepy)
+            }
+            Spacer(Modifier.height(20.dp))
+            Text(
+                stringResource(R.string.no_saved_colors),
+                style = MaterialTheme.typography.titleMedium
+            )
+            Spacer(Modifier.height(16.dp))
+            Button(onClick = onStartPicking) {
+                Text(stringResource(R.string.live_picking))
+            }
+        }
+    }
+}
+
+/** One saved palette: its colors as a strip of blocks, then name, tags and note. */
 @Composable
 private fun PaletteCard(
     palette: Palette,
@@ -597,58 +707,55 @@ private fun PaletteCard(
     modifier: Modifier = Modifier,
 ) {
     Surface(
-        shape = RoundedCornerShape(16.dp),
-        tonalElevation = 2.dp,
-        modifier = modifier
-            .fillMaxWidth()
-            .clickable(onClick = onOpen)
+        onClick = onOpen,
+        shape = MaterialTheme.shapes.large,
+        color = MaterialTheme.colorScheme.surfaceContainerLowest,
+        shadowElevation = 1.dp,
+        modifier = modifier.fillMaxWidth()
     ) {
-        Column(Modifier.padding(12.dp)) {
-            Text(
-                palette.name,
-                style = MaterialTheme.typography.titleSmall,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
-            )
-            if (palette.tags.isNotEmpty()) {
+        Column {
+            Row(
+                Modifier
+                    .fillMaxWidth()
+                    .height(56.dp)
+                    .background(MaterialTheme.colorScheme.surfaceVariant)
+            ) {
+                palette.colors.take(PaletteService.MAX_COLORS_PER_PALETTE).forEach { p ->
+                    Box(
+                        Modifier
+                            .weight(1f)
+                            .fillMaxHeight()
+                            .background(Color(p.argb))
+                    )
+                }
+            }
+            Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
                 Text(
-                    palette.tags.joinToString(" • "),
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    palette.name,
+                    style = MaterialTheme.typography.titleSmall,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
-            }
-
-            if (palette.note.isNotBlank()) {
-                Spacer(Modifier.height(6.dp))
-                Text(
-                    palette.note,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
-                )
-            }
-
-            Spacer(Modifier.height(8.dp))
-
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                items(palette.colors.take(PaletteService.MAX_COLORS_PER_PALETTE)) { p ->
-                    Box(
-                        Modifier
-                            .size(28.dp)
-                            .clip(CircleShape)
-                            .background(Color(p.argb))
-                            .border(1.dp, MaterialTheme.colorScheme.outlineVariant, CircleShape)
+                if (palette.tags.isNotEmpty()) {
+                    Text(
+                        palette.tags.joinToString(" \u2022 "),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+                if (palette.note.isNotBlank()) {
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        palette.note,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
                     )
                 }
             }
         }
     }
 }
-
-
-
-
-

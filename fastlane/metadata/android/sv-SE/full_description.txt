@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture är en färgväljare, färgdetektor och palettskapare för din telefon. Rikta kameran mot vilket föremål som helst, eller öppna ett foto, och se färgnamnet och dess HEX-, RGB-, HSV- och HSL-koder direkt. Spara färgerna du gillar och bygg paletter till ditt nästa projekt.
+
+Inga annonser. Inget konto. Enkel, lugn design.
+
+IDENTIFIERA FÄRGER MED KAMERAN
+• Live-färgväljare: sikta med hårkorset och läs färgnamn och kod i realtid
+• Zooma med två fingrar för små detaljer
+• Ändra hårkorsets storlek och form
+• Varje resultat visar hur nära namnet ligger den verkliga färgen
+
+VÄLJ FÄRGER FRÅN FOTON
+• Öppna valfri bild från galleriet och tryck för att ta ett färgprov, som med en pipett
+• Dela en bild från en annan app direkt till färgväljaren
+• Samla flera färger från ett foto och spara dem som en palett
+
+FÄRGNAMN OCH KODER
+• Mer än 1 000 färgnamn
+• HEX-, RGB-, HSV- och HSL-värden, redo att kopiera
+• Sök färger på namn eller HEX-kod
+• Kontrast mot vit och svart text
+• Liknande färger, skuggor, toner och nyanser
+
+PALETTGENERATOR
+• Idéer för färgharmonier: komplementfärger, analoga, triadiska, delad komplementfärg, tetradiska och kvadratiska
+• Paletter med namn, taggar och anteckningar
+• Ändra ordning på, redigera och ta bort färger
+• Kopiera alla HEX-värden, eller exportera en palett som CSS-variabler eller CSV
+
+FLER VERKTYG
+• Färgskjutreglage: blanda en färg med RGB-, HSL-, HSV- eller CMYK-reglage och se namnet live
+• Färgblindhjälp: en live-kameravy som gör det lättare att skilja färger åt (Android 13 och senare)
+• Ljust och mörkt tema
+• 34 språk
+
+VEM ÄR DEN FÖR
+• Designers och konstnärer: fånga färger från världen omkring dig och gör dem till paletter
+• Webb- och apputvecklare: hämta HEX- och RGB-koder och kopiera CSS med ett tryck
+• Hem- och gör-det-själv-projekt: hitta namn och kod för färgen på en vägg, ett tyg eller ett föremål och ta med den till butiken som referens
+• Personer med färgblindhet: läs namnet på en färg som du inte kan skilja från andra
+• Alla som undrar "vilken färg är det här?"
+
+INTEGRITET
+• Kamerabilder och foton bearbetas på din enhet och laddas aldrig upp
+• Sparade färger och paletter stannar på din enhet
+• Inget konto och ingen inloggning
+• Appen samlar in anonym användningsstatistik som hjälper oss att förbättra den
+
+Obs: färgerna är endast till referens. Kameran, ljuset och skärmen påverkar hur en färg ser ut, så resultaten kan skilja sig från det verkliga föremålet.

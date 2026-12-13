@@ -3,8 +3,9 @@ package com.primortex.color.features.crosshair
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -12,7 +13,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.FilterChip
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -29,8 +29,11 @@ import com.primortex.color.data.enums.CrosshairShape
 import com.primortex.color.data.enums.CrosshairSize
 import com.primortex.color.data.enums.PickerSensitivity
 import com.primortex.color.service.SettingsService
+import com.primortex.color.ui.components.CozyCard
+import com.primortex.color.ui.components.CozySectionTitle
 import com.primortex.color.ui.components.CrosshairIndicator
 import com.primortex.color.ui.components.ScreenScaffold
+import com.primortex.color.ui.theme.PastelSky
 
 @Composable
 fun CrosshairSettingsRoute(
@@ -64,22 +67,24 @@ fun CrosshairSettingsScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .verticalScroll(rememberScrollState()),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
+            // Peach, not paper: the crosshair has a white rim that paper would hide.
             Surface(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(120.dp)
-                    .padding(vertical = 8.dp),
-                tonalElevation = 2.dp,
-                shape = MaterialTheme.shapes.large
+                    .height(140.dp),
+                color = MaterialTheme.colorScheme.tertiaryContainer,
+                shape = MaterialTheme.shapes.extraLarge
             ) {
                 Box(
                     modifier = Modifier.fillMaxSize(),
                     contentAlignment = Alignment.Center
                 ) {
+                    // Filled with a color, as when it sits on a sampled one. The theme's
+                    // primary is cream in dark, which hides the rim.
                     CrosshairIndicator(
-                        argb = MaterialTheme.colorScheme.primary.toArgb(),
+                        argb = PastelSky.toArgb(),
                         size = crosshairSize,
                         shape = crosshairShape
                     )
@@ -89,11 +94,12 @@ fun CrosshairSettingsScreen(
             Text(
                 stringResource(R.string.picker_crosshair_description),
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(horizontal = 8.dp)
             )
 
-            SectionHeader(stringResource(R.string.size))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            CozySectionTitle(stringResource(R.string.size))
+            ChipCard {
                 CrosshairSize.values().forEach { size ->
                     FilterChip(
                         selected = crosshairSize == size,
@@ -103,8 +109,8 @@ fun CrosshairSettingsScreen(
                 }
             }
 
-            SectionHeader(stringResource(R.string.shape))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            CozySectionTitle(stringResource(R.string.shape))
+            ChipCard {
                 CrosshairShape.values().forEach { shape ->
                     FilterChip(
                         selected = crosshairShape == shape,
@@ -122,13 +128,8 @@ fun CrosshairSettingsScreen(
                 }
             }
 
-            SectionHeader(stringResource(R.string.sensitivity))
-            Text(
-                stringResource(R.string.sensitivity_description),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            CozySectionTitle(stringResource(R.string.sensitivity))
+            ChipCard(description = stringResource(R.string.sensitivity_description)) {
                 PickerSensitivity.values().forEach { sensitivity ->
                     FilterChip(
                         selected = pickerSensitivity == sensitivity,
@@ -141,17 +142,21 @@ fun CrosshairSettingsScreen(
     }
 }
 
+/** Paper card that holds one group of chips. Chips wrap when a translation runs long. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun SectionHeader(title: String) {
-    androidx.compose.foundation.layout.Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text(
-            title.uppercase(),
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-        HorizontalDivider()
+private fun ChipCard(description: String? = null, chips: @Composable () -> Unit) {
+    CozyCard {
+        Column(modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+            if (description != null) {
+                Text(
+                    description,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(top = 8.dp, bottom = 4.dp)
+                )
+            }
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) { chips() }
+        }
     }
 }
-
-
-

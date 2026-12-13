@@ -1,0 +1,1 @@
+Identifica colores con la cámara o fotos. Nombre del color, HEX, RGB. Paletas.

@@ -1,84 +1,76 @@
 ﻿<resources>
     <string name="info_copyright_ownership_heading">Tulajdonjog</string>
-    <string name="info_copyright_ownership_p1">&#169; 2025 Primortex. Minden jog fenntartva. A Color Picker neve, logoja, felulete es alkalmazas-eroforrasai a Primortex tulajdonat kepezik, es irasbeli engedely nelkul nem hasznalhatok ujra.</string>
+    <string name="info_copyright_ownership_p1">© 2025 Primortex. Minden jog fenntartva. A Color Picker, beleértve a nevét, logóját, felhasználói felületét és alkalmazáselemeit, a Primortex tulajdona, és írásbeli engedély nélkül nem használható fel újra.</string>
 
-    <string name="info_copyright_third_party_heading">Harmadik fel komponensek</string>
-    <string name="info_copyright_third_party_p1">A Color Picker nyilt forraskodu technologiakra epul. Elismerjuk es betartjuk az osszes hasznalt konyvtar licencet.</string>
-    <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 UI komponensekhez</string>
-    <string name="info_copyright_third_party_b2">CameraX kamera-integraciohoz</string>
-    <string name="info_copyright_third_party_b3">Coil kepbetolteshez</string>
-    <string name="info_copyright_third_party_b4">Ktor konnyu halozati muveletekhez</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose es Accompanist Navigation Animation alkalmazason beluli navigaciohoz</string>
+    <string name="info_copyright_third_party_heading">Harmadik féltől származó összetevők</string>
+    <string name="info_copyright_third_party_p1">A Color Picker nyílt forráskódú technológiákkal készült. Elismerjük és betartjuk az általunk használt összes könyvtár licencfeltételeit.</string>
+    <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 a felhasználói felület elemeihez</string>
+    <string name="info_copyright_third_party_b2">CameraX a kamera integrációjához</string>
+    <string name="info_copyright_third_party_b3">Coil a képek betöltéséhez</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics a használati statisztikákhoz</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose az alkalmazáson belüli navigációhoz</string>
+    <string name="info_copyright_third_party_b6">Fredoka és Nunito betűtípusok a SIL Open Font License alatt</string>
 
-    <string name="info_copyright_license_notes_heading">Licenc-megjegyzesek</string>
-    <string name="info_copyright_license_notes_p1">Minden harmadik fel konyvtara a megfelelo tulajdonosok tulajdona marad. Az eredeti licencek megmaradnak es hivatkozva vannak reszletes attekinteshez.</string>
+    <string name="info_copyright_license_notes_heading">Licencmegjegyzések</string>
+    <string name="info_copyright_license_notes_p1">Minden harmadik féltől származó könyvtár a megfelelő tulajdonosának tulajdona marad. Az eredeti licenceket megőrizzük és feltüntetjük, hogy részletesen áttekinthesd őket.</string>
 
-    <string name="info_privacy_on_device_heading">Eszkozon torteno feldolgozas</string>
-    <string name="info_privacy_on_device_p1">A szinmintavetel helyben tortenik. A kamera-elonezetek es a kivalasztott kepek csak a szinertekek kinyeresehez elemzodnek, es nem kerulnek a szervereinkre.</string>
+    <string name="info_privacy_on_device_heading">Feldolgozás az eszközön</string>
+    <string name="info_privacy_on_device_p1">A színmintavételezés helyben történik. A kamera előnézetét és a kiválasztott fotókat csak a színértékek kinyeréséhez elemezzük, és nem továbbítjuk a szervereinkre.</string>
 
-    <string name="info_privacy_permissions_heading">Engedelyek es adatok</string>
-    <string name="info_privacy_permissions_p1">Az alkalmazas csak a szinkivalasztashoz szukseges funkciokhoz ker hozzaferest, peldaul kamera es fototar. Ezeket az engedelyeket barmikor visszavonhatja a keszulek beallitasainal.</string>
-    <string name="info_privacy_permissions_b1">A kamera-hozzaferes eloben vett mintavetelre szolgál, es mi nem rogzitjuk vagy taroljuk.</string>
-    <string name="info_privacy_permissions_b2">A foto-hozzaferest csak akkor hasznaljuk, ha kepet valaszt mintavetelhez.</string>
+    <string name="info_privacy_permissions_heading">Engedélyek és adatok</string>
+    <string name="info_privacy_permissions_p1">Az alkalmazás csak a színválasztáshoz szükséges funkciókhoz kér hozzáférést, például a kamerához és a fotótárhoz. Ezeket az engedélyeket bármikor visszavonhatod az eszköz beállításaiban.</string>
+    <string name="info_privacy_permissions_b1">A kamerahozzáférést az élő mintavételezéshez használjuk, és mi soha nem rögzítjük vagy tároljuk.</string>
+    <string name="info_privacy_permissions_b2">A fotókhoz való hozzáférést csak akkor használjuk, ha te választasz ki egy képet mintavételezésre.</string>
 
-    <string name="info_privacy_network_heading">Halozathasznalat</string>
-    <string name="info_privacy_network_p1">A halozati kerelmek opcionális tamogato adatokra korlatozodnak, peldaul palettanevek vagy hasznalati utmutatok. Szemelyes kep vagy kamerakepkocka nem kerul feltoltesre.</string>
-    <string name="info_privacy_network_b1">Ha teljesen offline elmenyt szeretne, rendszer-szinten visszavonhatja a halozati hozzaferest.</string>
+    <string name="info_privacy_network_heading">Hálózathasználat</string>
+    <string name="info_privacy_network_p1">Az alkalmazás a Google Analytics for Firebase szolgáltatást használja, hogy megtudja, hogyan használják. Használati eseményeket küld a Google-nek: a megnyitott képernyőket, a kiválasztott vagy mentett színek értékeit és nevét, valamint a létrehozott paletták nevét és méretét. A Google emellett eszközadatokat is kap, például a modellt, a rendszerverziót, a nyelvet és az országot, valamint alkalmazás- és hirdetési azonosítókat. A fotók és a kameraképkockák soha nem kerülnek feltöltésre.</string>
+    <string name="info_privacy_network_b1">A visszajelzés, az értékelés és a megosztás műveletei megnyitják az e-mail-alkalmazásodat, a Google Playt vagy egy általad választott alkalmazást. Ezekre a szolgáltatásokra a saját adatvédelmi szabályzatuk vonatkozik.</string>
 
-    <string name="info_privacy_retention_heading">Adatmegorzes</string>
-    <string name="info_privacy_retention_p1">A mentett szinek es palettak az eszkozon maradnak, amig torli oket. Az appadatok torlese vagy az alkalmazas eltavolitasa eltavolitja a mentett elemeket.</string>
+    <string name="info_privacy_retention_heading">Adatmegőrzés</string>
+    <string name="info_privacy_retention_p1">A mentett színek és paletták az eszközödön maradnak, amíg törölöd őket. Az alkalmazásadatok törlése vagy az eltávolítás törli a mentett elemeket.</string>
 
-    <string name="info_privacy_contact_heading">Kapcsolat es visszajelzes</string>
-    <string name="info_privacy_contact_p1">Ha kapcsolatba lep a tamogatassal, csak az On altal megadott informaciokat hasznaljuk a valaszadashoz.</string>
+    <string name="info_privacy_contact_heading">Kapcsolat és visszajelzés</string>
+    <string name="info_privacy_contact_p1">A visszajelzést a saját e-mail-alkalmazásodból küldött e-mailként továbbítjuk. A piszkozat tartalmazza az alkalmazás verzióját, az Android-verziót és az eszköz típusát, ezeket az adatokat elküldés előtt törölheted. Amit elküldesz, azt kizárólag a megkeresésed megválaszolására használjuk.</string>
 
-    <string name="info_terms_acceptance_heading">Feltetelek elfogadasa</string>
-    <string name="info_terms_acceptance_p1">A Color Picker hasznalataval elfogadja ezeket a szolgaltatasi felteteleket. Ha nem ert egyet, hagyja abba az alkalmazas hasznalatat.</string>
+    <string name="info_terms_acceptance_heading">A feltételek elfogadása</string>
+    <string name="info_terms_acceptance_p1">A Color Picker használatával elfogadod jelen szolgáltatási feltételeket. Ha nem értesz egyet, kérjük, hagyd abba az alkalmazás használatát.</string>
 
-    <string name="info_terms_usage_heading">Alkalmazashasznalat</string>
-    <string name="info_terms_usage_p1">A Color Picker szemelyes es professzionalis szinreferenciahoz keszult. On felel az alkalmazas hasznalatanak modjaert es a valasztasok eredmenyeiert.</string>
-    <string name="info_terms_usage_b1">Ne hasznalja az alkalmazast olyan modon, amely serti az ervenyes jogszabalyokat vagy eloirasokat.</string>
-    <string name="info_terms_usage_b2">Ne probalja visszafejteni, manipulalni vagy visszaelni az alkalmazas szolgaltatasaival.</string>
+    <string name="info_terms_usage_heading">Az alkalmazás használata</string>
+    <string name="info_terms_usage_p1">A Color Picker személyes és szakmai színreferenciaként áll rendelkezésre. Te felelsz azért, hogyan használod az alkalmazást, és a színválasztásaid bármilyen eredményéért.</string>
+    <string name="info_terms_usage_b1">Ne használd az alkalmazást a hatályos törvényeket vagy előírásokat sértő módon.</string>
+    <string name="info_terms_usage_b2">Ne próbáld visszafejteni, manipulálni vagy visszaélésszerűen használni az alkalmazás szolgáltatásait.</string>
 
     <string name="info_terms_ip_heading">Szellemi tulajdon</string>
-    <string name="info_terms_ip_p1">Az alkalmazas es minden kapcsolodo tartalom a Primortex vagy licencadói tulajdona. Nem masolhato, nem modosithato es nem terjesztheto ujra, kiveve ahol azt a jog engedi.</string>
+    <string name="info_terms_ip_p1">Az alkalmazás és az összes kapcsolódó tartalom a Primortex vagy licencadói tulajdona. Az alkalmazás egyetlen részét sem másolhatod, módosíthatod vagy terjesztheted tovább, kivéve, ha a jog ezt megengedi.</string>
 
-    <string name="info_terms_availability_heading">Tartalom es elerhetoseg</string>
-    <string name="info_terms_availability_p1">A funkciokat barmikor frissithetjuk vagy megszuntethetjuk. Az opcionális online tartalom jelen allapotban erheto el, es elozetes ertesites nelkul valtozhat.</string>
+    <string name="info_terms_availability_heading">Tartalom és elérhetőség</string>
+    <string name="info_terms_availability_p1">A funkciókat bármikor frissíthetjük vagy megszüntethetjük. Az opcionális online tartalom úgy áll rendelkezésre, ahogy van, és előzetes értesítés nélkül megváltozhat.</string>
 
-    <string name="info_terms_liability_heading">Felelossegkorlatozas</string>
-    <string name="info_terms_liability_p1">A Color Picker garanciak nelkul, jelen allapotban erheto el. A jog altal megengedett mertekben nem vallalunk felelosseget az alkalmazas hasznalatabol eredő karokert.</string>
+    <string name="info_terms_liability_heading">A felelősség korlátozása</string>
+    <string name="info_terms_liability_p1">A Color Picker úgy áll rendelkezésre, ahogy van, bármilyen jellegű garancia nélkül. A jog által megengedett mértékben nem vállalunk felelősséget az alkalmazás használatából eredő károkért.</string>
 
     <string name="info_terms_contact_heading">Kapcsolat</string>
-    <string name="info_terms_contact_p1">Ha kerdese van ezekkel a feltetelekkel kapcsolatban, lepjen kapcsolatba velunk az alkalmazason beluli visszajelzo urlapon.</string>
+    <string name="info_terms_contact_p1">Ha kérdésed van ezekkel a feltételekkel kapcsolatban, használd az alkalmazás beállításaiban a „%1$s” lehetőséget, és írj nekünk e-mailt.</string>
 
-    <string name="info_usage_quick_index_heading">Gyors index</string>
-    <string name="info_usage_quick_index_p1">Ugorjon azonnal a szukseges feladatra.</string>
-    <string name="info_usage_quick_index_b1">Szin kivalasztasa Live Camera nezetbol</string>
-    <string name="info_usage_quick_index_b2">Szin kivalasztasa foto alapjan</string>
-    <string name="info_usage_quick_index_b3">Minta mentese palettaba</string>
-    <string name="info_usage_quick_index_b4">Szinertekek osszehasonlitasa es masolasa</string>
-    <string name="info_usage_quick_index_b5">Palettak rendszerezese</string>
-    <string name="info_usage_quick_index_b6">Szinertekek megosztasa vagy exportalasa</string>
+    <string name="info_usage_live_camera_heading">Szín kiválasztása az élő kamerával</string>
+    <string name="info_usage_live_camera_p1">Nyisd meg a „%1$s” lapot, és koppints a „%2$s” elemre. Irányítsd a célkeresztet a célpontra, és csípd össze az ujjaidat a pontosabb nagyításhoz. Koppints a „%3$s” elemre a szín összegyűjtéséhez, majd a „%4$s” elemre, hogy a kiválasztott színeidet palettaként megőrizd.</string>
+    <string name="info_usage_live_camera_b1">A célkereszt méretét és alakját a „%1$s” &gt; „%2$s” alatt módosíthatod.</string>
+    <string name="info_usage_live_camera_b2">Gyenge fényviszonyok esetén tartsd stabilan a telefont, vagy használj állványt.</string>
+    <string name="info_usage_live_camera_b3">A színek csak tájékoztató jellegűek. A kamera, a fény és a képernyő megváltoztatja a színek megjelenését, ezért az eredmények eltérhetnek a valódi tárgytól.</string>
 
-    <string name="info_usage_live_camera_heading">Szin kivalasztasa Live Camera nezetbol</string>
-    <string name="info_usage_live_camera_p1">Nyissa meg a Live Camera nezetet az Explore vagy Camera fulrol. Irazitsa a celkeresztet a celra, csippentessel zoomoljon pontositashoz, majd erintse meg a minta-elonezetet a rogziteshez.</string>
-    <string name="info_usage_live_camera_b1">A jobb pontossagert allitsa a celkereszt meretet es alakjat az Explore &gt; Settings menuben.</string>
-    <string name="info_usage_live_camera_b2">Gyenge fenyben hasznaljon stabil fogast vagy allvanyt.</string>
+    <string name="info_usage_photo_heading">Szín kiválasztása fotóról</string>
+    <string name="info_usage_photo_p1">A „%1$s” lapon koppints a „%2$s” elemre, és válassz ki egy képet. Ezután koppints bárhová a fotón, hogy mintát végy az adott pont színéből.</string>
+    <string name="info_usage_photo_b2">A Vissza gombbal mentés nélkül visszatérhetsz, ha csak meg szeretnél vizsgálni egy színt.</string>
 
-    <string name="info_usage_photo_heading">Szin kivalasztasa foto alapjan</string>
-    <string name="info_usage_photo_p1">Valassza a Photo Pick lehetoseget, valasszon kepet a galeriabol, majd erintse meg a foto barmely pontjat az ottani szin mintazashoz.</string>
-    <string name="info_usage_photo_b1">Erintes elott nagyitsa fel a kepet az apro reszletek elkulonitesehez.</string>
-    <string name="info_usage_photo_b2">Ha csak ellenorizni szeretne egy szint, lepjen vissza mentes nelkul.</string>
+    <string name="info_usage_save_reuse_heading">Színminták mentése és újrahasználata</string>
+    <string name="info_usage_save_reuse_p1">Kiválasztás közben koppints a „%1$s” elemre a színek gyűjtéséhez, majd a „%2$s” elemre, hogy palettaként megőrizd őket. Egyetlen szín megőrzéséhez nyisd meg, és koppints a szívre. A mentett elemek a „%3$s” lapon jelennek meg.</string>
+    <string name="info_usage_save_reuse_b1">Koppints bármelyik mentett színre a részletei megnyitásához, és másold ki a HEX, RGB, HSV vagy HSL értékeit.</string>
+    <string name="info_usage_save_reuse_b2">Mentett szín eltávolításához nyisd meg, és koppints újra a szívre.</string>
 
-    <string name="info_usage_save_reuse_heading">Mintak mentese es ujrafelhasznalasa</string>
-    <string name="info_usage_save_reuse_p1">A szin rogzitese utan erintse meg a Save gombot a palettaba menteshez. Minden mentett minta HEX, RGB es HSL ertekeket tarol masolashoz.</string>
-    <string name="info_usage_save_reuse_b1">Erintsen meg egy mentett mintat a HEX kod masolasahoz, vagy nyissa meg a reszleteket tovabbi formatumokhoz.</string>
-    <string name="info_usage_save_reuse_b2">Hosszan nyomja vagy hasznalja a szerkesztesi muveleteket (ha elerheto) a mar nem szukseges szinek torlesehez.</string>
+    <string name="info_usage_compare_share_heading">Értékek összehasonlítása és másolása</string>
+    <string name="info_usage_compare_share_p1">Nyiss meg egy színt, hogy egymás mellett lásd a formátumait, a fehér és fekete szöveggel alkotott kontrasztját, valamint a hozzá illő harmóniákat. A másolás gombokkal illeszd be az értékeket a tervező- vagy fejlesztőeszközeidbe.</string>
 
-    <string name="info_usage_compare_share_heading">Ertekek osszehasonlitasa es megosztasa</string>
-    <string name="info_usage_compare_share_p1">Nyisson meg egy mentett mintat a formatumok egymas melletti osszehasonlitashoz. Hasznalja a masolas vagy megosztas funkciot az ertekek kuldesere a tervezesi vagy fejlesztoi eszkozeibe.</string>
-
-    <string name="info_usage_organize_heading">Palettak rendszerezese</string>
-    <string name="info_usage_organize_p1">Nyissa meg a Palette fulet a kapcsolodo mintak csoportositasahoz. Rendezze at vagy torolje az elemeket, hogy a paletta az aktualis projektre fokuszaljon.</string>
+    <string name="info_usage_organize_heading">Paletták rendszerezése</string>
+    <string name="info_usage_organize_p1">Nyiss meg egy palettát a „%1$s” lapon, és koppints a szerkesztés gombra. Húzással átrendezheted a színeket, elhúzással eltávolíthatod őket, és megadhatsz nevet, címkéket vagy leírást.</string>
 </resources>
 

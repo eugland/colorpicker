@@ -3,9 +3,14 @@ package com.primortex.color.service
 import android.graphics.Color as AColor
 import androidx.core.graphics.ColorUtils
 import kotlin.math.abs
+import kotlin.math.atan2
+import kotlin.math.cos
+import kotlin.math.exp
+import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.pow
+import kotlin.math.sin
 import kotlin.math.sqrt
 
 data class Rgb(val r: Int, val g: Int, val b: Int)
@@ -146,6 +151,65 @@ fun deltaE76(p: Lab, q: Lab): Float {
     val da = p.a - q.a
     val db = p.b - q.b
     return sqrt(dl * dl + da * da + db * db)
+}
+
+/**
+ * CIEDE2000 color difference. It follows what people see more closely than [deltaE76]:
+ * a value near 1 is the smallest difference that a person can notice.
+ */
+fun deltaE2000(p: Lab, q: Lab): Float {
+    fun rad(degrees: Double) = Math.toRadians(degrees)
+    fun hue(b: Double, a: Double): Double {
+        if (a == 0.0 && b == 0.0) return 0.0
+        val h = Math.toDegrees(atan2(b, a))
+        return if (h < 0) h + 360.0 else h
+    }
+    val pow25to7 = 6103515625.0
+
+    val l1 = p.l.toDouble()
+    val l2 = q.l.toDouble()
+    val b1 = p.b.toDouble()
+    val b2 = q.b.toDouble()
+    val cBar = (hypot(p.a.toDouble(), b1) + hypot(q.a.toDouble(), b2)) / 2.0
+    val g = 0.5 * (1.0 - sqrt(cBar.pow(7) / (cBar.pow(7) + pow25to7)))
+    val a1 = (1.0 + g) * p.a
+    val a2 = (1.0 + g) * q.a
+    val c1 = hypot(a1, b1)
+    val c2 = hypot(a2, b2)
+    val h1 = hue(b1, a1)
+    val h2 = hue(b2, a2)
+
+    val dL = l2 - l1
+    val dC = c2 - c1
+    val dh = when {
+        c1 * c2 == 0.0 -> 0.0
+        abs(h2 - h1) <= 180.0 -> h2 - h1
+        h2 - h1 > 180.0 -> h2 - h1 - 360.0
+        else -> h2 - h1 + 360.0
+    }
+    val dH = 2.0 * sqrt(c1 * c2) * sin(rad(dh / 2.0))
+
+    val lBar = (l1 + l2) / 2.0
+    val cBarPrime = (c1 + c2) / 2.0
+    val hBar = when {
+        c1 * c2 == 0.0 -> h1 + h2
+        abs(h1 - h2) <= 180.0 -> (h1 + h2) / 2.0
+        h1 + h2 < 360.0 -> (h1 + h2 + 360.0) / 2.0
+        else -> (h1 + h2 - 360.0) / 2.0
+    }
+    val t = 1.0 - 0.17 * cos(rad(hBar - 30.0)) + 0.24 * cos(rad(2.0 * hBar)) +
+        0.32 * cos(rad(3.0 * hBar + 6.0)) - 0.20 * cos(rad(4.0 * hBar - 63.0))
+    val dTheta = 30.0 * exp(-((hBar - 275.0) / 25.0).pow(2))
+    val rC = 2.0 * sqrt(cBarPrime.pow(7) / (cBarPrime.pow(7) + pow25to7))
+    val sL = 1.0 + 0.015 * (lBar - 50.0).pow(2) / sqrt(20.0 + (lBar - 50.0).pow(2))
+    val sC = 1.0 + 0.045 * cBarPrime
+    val sH = 1.0 + 0.015 * cBarPrime * t
+    val rT = -sin(rad(2.0 * dTheta)) * rC
+
+    val lTerm = dL / sL
+    val cTerm = dC / sC
+    val hTerm = dH / sH
+    return sqrt(lTerm * lTerm + cTerm * cTerm + hTerm * hTerm + rT * cTerm * hTerm).toFloat()
 }
 
 fun argbToHslString(argb: Int): String {

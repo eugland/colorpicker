@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture là ứng dụng chọn màu, nhận diện màu và tạo bảng màu cho điện thoại của bạn. Hướng camera vào bất kỳ vật nào, hoặc mở một bức ảnh, và xem ngay tên màu cùng mã HEX, RGB, HSV và HSL. Lưu những màu bạn thích và tạo bảng màu cho dự án tiếp theo.
+
+Không quảng cáo. Không cần tài khoản. Thiết kế đơn giản, nhẹ nhàng.
+
+NHẬN DIỆN MÀU BẰNG CAMERA
+• Chọn màu trực tiếp: ngắm tâm ngắm và đọc tên màu cùng mã màu theo thời gian thực
+• Chụm hai ngón tay để phóng to các chi tiết nhỏ
+• Thay đổi kích thước và hình dạng tâm ngắm
+• Mỗi kết quả cho biết tên màu gần với màu thật đến mức nào
+
+CHỌN MÀU TỪ ẢNH
+• Mở bất kỳ ảnh nào từ thư viện và chạm để lấy mẫu màu, như một ống hút màu
+• Chia sẻ ảnh từ ứng dụng khác thẳng vào ứng dụng chọn màu
+• Thu thập nhiều màu từ một bức ảnh và lưu thành bảng màu
+
+TÊN VÀ MÃ MÀU
+• Hơn 1.000 tên màu
+• Giá trị HEX, RGB, HSV và HSL, sẵn sàng để sao chép
+• Tìm màu theo tên hoặc mã HEX
+• Độ tương phản với chữ trắng và chữ đen
+• Màu tương tự, sắc độ tối, sắc độ sáng và tông màu
+
+TẠO BẢNG MÀU
+• Gợi ý phối màu hài hòa: bổ túc, tương đồng, bộ ba, bổ túc chia đôi, bộ bốn và hình vuông
+• Bảng màu có tên, thẻ và ghi chú
+• Sắp xếp lại, chỉnh sửa và xóa màu
+• Sao chép tất cả giá trị HEX, hoặc xuất bảng màu dưới dạng biến CSS hoặc CSV
+
+THÊM CÔNG CỤ
+• Thanh trượt màu: pha một màu bằng các thanh trượt RGB, HSL, HSV hoặc CMYK và xem tên màu trực tiếp
+• Hỗ trợ mù màu: chế độ xem camera trực tiếp giúp dễ phân biệt màu hơn (Android 13 trở lên)
+• Giao diện sáng và tối
+• 34 ngôn ngữ
+
+DÀNH CHO AI
+• Nhà thiết kế và nghệ sĩ: bắt màu từ thế giới xung quanh và biến chúng thành bảng màu
+• Lập trình viên web và ứng dụng: lấy mã HEX và RGB, sao chép CSS chỉ với một chạm
+• Dự án nhà cửa và tự làm: tìm tên và mã màu của bức tường, tấm vải hay đồ vật rồi mang đến cửa hàng làm tham chiếu
+• Người mù màu: đọc tên của màu mà bạn không phân biệt được
+• Bất cứ ai từng hỏi "đây là màu gì?"
+
+QUYỀN RIÊNG TƯ
+• Khung hình camera và ảnh được xử lý trên thiết bị của bạn và không bao giờ được tải lên
+• Màu và bảng màu đã lưu vẫn nằm trên thiết bị của bạn
+• Không cần tài khoản, không cần đăng nhập
+• Ứng dụng thu thập thống kê sử dụng ẩn danh để giúp chúng tôi cải thiện ứng dụng
+
+Lưu ý: màu chỉ mang tính tham khảo. Camera, ánh sáng và màn hình làm thay đổi cách màu hiển thị, nên kết quả có thể khác với vật thật.

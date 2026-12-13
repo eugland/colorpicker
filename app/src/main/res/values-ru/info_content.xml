@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 для UI-компонентов</string>
     <string name="info_copyright_third_party_b2">CameraX для интеграции камеры</string>
     <string name="info_copyright_third_party_b3">Coil для загрузки изображений</string>
-    <string name="info_copyright_third_party_b4">Ktor для легкого сетевого взаимодействия</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose и Accompanist Navigation Animation для навигации в приложении</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics для статистики использования</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose для навигации внутри приложения</string>
+    <string name="info_copyright_third_party_b6">шрифты Fredoka и Nunito по лицензии SIL Open Font License</string>
 
     <string name="info_copyright_license_notes_heading">Примечания по лицензиям</string>
     <string name="info_copyright_license_notes_p1">Все сторонние библиотеки остаются собственностью соответствующих правообладателей. Их оригинальные лицензии сохраняются и указываются для детального ознакомления.</string>
@@ -18,18 +19,18 @@
 
     <string name="info_privacy_permissions_heading">Разрешения и данные</string>
     <string name="info_privacy_permissions_p1">Приложение запрашивает доступ только к функциям, необходимым для выбора цвета, таким как камера и библиотека фото. Вы можете отозвать эти разрешения в любой момент в настройках устройства.</string>
-    <string name="info_privacy_permissions_b1">Доступ к камере используется для live-выбора и никогда не записывается и не хранится нами.</string>
+    <string name="info_privacy_permissions_b1">Доступ к камере используется для выбора цвета в реальном времени и никогда не записывается и не хранится нами.</string>
     <string name="info_privacy_permissions_b2">Доступ к фото используется только когда вы выбираете изображение для выборки цвета.</string>
 
     <string name="info_privacy_network_heading">Использование сети</string>
-    <string name="info_privacy_network_p1">Сетевые запросы ограничены получением необязательных вспомогательных данных, например названий палитр или руководств. Личные изображения и кадры камеры не загружаются.</string>
-    <string name="info_privacy_network_b1">Если вы предпочитаете полностью офлайн-режим, вы можете отключить доступ к сети на уровне системы.</string>
+    <string name="info_privacy_network_p1">Приложение использует Google Analytics for Firebase, чтобы узнавать, как оно используется. Оно отправляет в Google события использования: открываемые вами экраны, значения и названия цветов, которые вы выбираете или сохраняете, а также названия и размеры создаваемых вами палитр. Google также получает сведения об устройстве, такие как модель, версия системы, язык и страна, а также идентификаторы приложения и рекламы. Фото и кадры камеры никогда не загружаются.</string>
+    <string name="info_privacy_network_b1">Действия «отзыв», «оценка» и «поделиться» открывают ваше почтовое приложение, Google Play или выбранное вами приложение. Эти сервисы действуют в соответствии со своими политиками конфиденциальности.</string>
 
     <string name="info_privacy_retention_heading">Хранение данных</string>
     <string name="info_privacy_retention_p1">Сохраненные цвета и палитры остаются на вашем устройстве, пока вы их не удалите. Очистка данных приложения или удаление приложения удалит сохраненные элементы.</string>
 
     <string name="info_privacy_contact_heading">Контакты и обратная связь</string>
-    <string name="info_privacy_contact_p1">Если вы обращаетесь в поддержку, мы используем только предоставленную вами информацию для ответа на запрос.</string>
+    <string name="info_privacy_contact_p1">Отзыв отправляется как письмо из вашего собственного почтового приложения. Черновик содержит версию приложения, версию Android и модель устройства; перед отправкой эти данные можно удалить. Мы используем присланное вами только для ответа на ваше обращение.</string>
 
     <string name="info_terms_acceptance_heading">Принятие условий</string>
     <string name="info_terms_acceptance_p1">Используя Color Picker, вы соглашаетесь с этими условиями обслуживания. Если вы не согласны, прекратите использование приложения.</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">Color Picker предоставляется как есть, без каких-либо гарантий. В пределах, разрешенных законом, мы не несем ответственности за ущерб, возникший при использовании приложения.</string>
 
     <string name="info_terms_contact_heading">Контакты</string>
-    <string name="info_terms_contact_p1">Если у вас есть вопросы по этим условиям, свяжитесь с нами через форму обратной связи в приложении.</string>
+    <string name="info_terms_contact_p1">Если у вас есть вопросы по этим условиям, воспользуйтесь пунктом «%1$s» в настройках приложения, чтобы написать нам на почту.</string>
 
-    <string name="info_usage_quick_index_heading">Быстрый индекс</string>
-    <string name="info_usage_quick_index_p1">Перейдите сразу к нужной задаче.</string>
-    <string name="info_usage_quick_index_b1">Выбрать цвет с live-камеры</string>
-    <string name="info_usage_quick_index_b2">Выбрать цвет с фото</string>
-    <string name="info_usage_quick_index_b3">Сохранить образец в палитру</string>
-    <string name="info_usage_quick_index_b4">Сравнить и скопировать цветовые значения</string>
-    <string name="info_usage_quick_index_b5">Организовать палитры</string>
-    <string name="info_usage_quick_index_b6">Поделиться или экспортировать цветовые значения</string>
-
-    <string name="info_usage_live_camera_heading">Выбрать цвет с live-камеры</string>
-    <string name="info_usage_live_camera_p1">Откройте Live Camera на вкладке Explore или Camera. Наведите прицел на объект, увеличьте щипком для точности и нажмите на превью образца, чтобы зафиксировать цвет.</string>
-    <string name="info_usage_live_camera_b1">Настройте размер и форму прицела в Explore &gt; Settings для большей точности.</string>
+    <string name="info_usage_live_camera_heading">Выбрать цвет с камеры в реальном времени</string>
+    <string name="info_usage_live_camera_p1">Откройте вкладку «%1$s» и нажмите «%2$s». Наведите прицел на объект и увеличьте масштаб щипком для точности. Нажмите «%3$s», чтобы собрать цвет, затем «%4$s», чтобы сохранить выбранные цвета как палитру.</string>
+    <string name="info_usage_live_camera_b1">Измените размер и форму прицела в разделе «%1$s» &gt; «%2$s».</string>
     <string name="info_usage_live_camera_b2">В условиях слабого освещения держите устройство устойчиво или используйте штатив.</string>
+    <string name="info_usage_live_camera_b3">Цвета даны только для ориентира. Камера, освещение и экран меняют вид цвета, поэтому результаты могут отличаться от реального предмета.</string>
 
     <string name="info_usage_photo_heading">Выбрать цвет с фото</string>
-    <string name="info_usage_photo_p1">Выберите Photo Pick, откройте изображение из галереи и нажмите в любой точке фото, чтобы взять цвет в этом месте.</string>
-    <string name="info_usage_photo_b1">Перед нажатием увеличьте фото, чтобы точнее выделить мелкие детали.</string>
+    <string name="info_usage_photo_p1">На вкладке «%1$s» нажмите «%2$s» и выберите изображение. Затем нажмите в любой точке фото, чтобы взять цвет в этом месте.</string>
     <string name="info_usage_photo_b2">Если нужно только посмотреть цвет, вернитесь назад без сохранения.</string>
 
     <string name="info_usage_save_reuse_heading">Сохранение и повторное использование образцов</string>
-    <string name="info_usage_save_reuse_p1">После захвата цвета нажмите Save, чтобы сохранить его в палитру. Каждый сохраненный образец содержит значения HEX, RGB и HSL для копирования.</string>
-    <string name="info_usage_save_reuse_b1">Нажмите на сохраненный образец, чтобы скопировать HEX-код или открыть детали с другими форматами.</string>
-    <string name="info_usage_save_reuse_b2">Удерживайте или используйте действия редактирования (если доступны), чтобы удалить ненужные цвета.</string>
+    <string name="info_usage_save_reuse_p1">Во время выбора нажимайте «%1$s», чтобы собирать цвета, затем «%2$s», чтобы сохранить их как палитру. Чтобы сохранить один цвет, откройте его и нажмите на сердечко. Сохранённые элементы появляются на вкладке «%3$s».</string>
+    <string name="info_usage_save_reuse_b1">Нажмите на любой сохранённый цвет, чтобы открыть его сведения и скопировать значения HEX, RGB, HSV или HSL.</string>
+    <string name="info_usage_save_reuse_b2">Чтобы удалить сохранённый цвет, откройте его и снова нажмите на сердечко.</string>
 
-    <string name="info_usage_compare_share_heading">Сравнение и обмен значениями</string>
-    <string name="info_usage_compare_share_p1">Откройте сохраненный образец, чтобы сравнить форматы рядом. Используйте копирование или общий доступ, чтобы отправить значения в ваши инструменты дизайна или разработки.</string>
+    <string name="info_usage_compare_share_heading">Сравнение и копирование значений</string>
+    <string name="info_usage_compare_share_p1">Откройте цвет, чтобы увидеть его форматы рядом друг с другом, его контраст с белым и чёрным текстом и подходящие гармонии. Используйте кнопки копирования, чтобы вставлять значения в свои инструменты дизайна или разработки.</string>
 
     <string name="info_usage_organize_heading">Организация палитр</string>
-    <string name="info_usage_organize_p1">Откройте вкладку Palette, чтобы сгруппировать связанные образцы. Переставляйте или удаляйте элементы, чтобы держать палитру сфокусированной на текущем проекте.</string>
+    <string name="info_usage_organize_p1">Откройте палитру на вкладке «%1$s» и нажмите кнопку редактирования. Перетаскивайте, чтобы менять порядок цветов, смахивайте, чтобы удалять их, и добавляйте название, теги или описание.</string>
 </resources>
 

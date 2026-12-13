@@ -23,30 +23,27 @@ class NavColorNavigator(
         navigate(route, builder)
     }
 
-    override fun openPaletteTab() {
-        nav.navigateIfNotCurrent(Routes.Tab.PALETTE) {
+    // Shelf (palette) is the start destination; every tab pops back to it.
+    private fun openTab(route: String) {
+        nav.navigateIfNotCurrent(route) {
             popUpTo(Routes.Tab.PALETTE) { inclusive = false }
         }
     }
 
-    override fun openCameraTab() {
-        nav.navigateIfNotCurrent(Routes.Tab.CAMERA) {
-            popUpTo(Routes.Tab.PALETTE) { inclusive = false }
-        }
-    }
+    override fun openPaletteTab() = openTab(Routes.Tab.PALETTE)
 
-    override fun openExploreTab() {
-        nav.navigateIfNotCurrent(Routes.Tab.EXPLORE) {
-            popUpTo(Routes.Tab.PALETTE) { inclusive = false }
-        }
+    override fun openCameraTab() = openTab(Routes.Tab.CAMERA)
+
+    override fun openColorSlider() {
+        nav.navigateIfNotCurrent(Routes.Tool.SLIDER)
     }
 
     override fun openLiveCamera() {
         nav.navigateIfNotCurrent(Routes.Camera.LIVE)
     }
 
-    override fun openColorSlider() {
-        nav.navigateIfNotCurrent(Routes.Tool.SLIDER)
+    override fun openSettings() {
+        nav.navigateIfNotCurrent(Routes.Settings.HOME)
     }
 
     override fun openColorBlindEnhancer(mode: String?) {
@@ -61,7 +58,7 @@ class NavColorNavigator(
     }
 
     override fun openPhotoPick(uriString: String) {
-        val encoded = java.net.URLEncoder.encode(uriString, "UTF-8")
+        val encoded = android.net.Uri.encode(uriString)
         nav.navigate(Routes.Camera.photoPickWith(encoded))
     }
 

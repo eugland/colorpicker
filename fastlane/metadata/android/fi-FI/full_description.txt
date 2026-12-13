@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture on värinpoimija, värintunnistin ja paletinluoja puhelimellesi. Suuntaa kamera mihin tahansa esineeseen tai avaa valokuva, niin näet heti värin nimen sekä sen HEX-, RGB-, HSV- ja HSL-koodit. Tallenna suosikkivärisi ja rakenna paletteja seuraavaa projektiasi varten.
+
+Ei mainoksia. Ei tiliä. Yksinkertainen ja rauhallinen ulkoasu.
+
+TUNNISTA VÄRIT KAMERALLA
+• Reaaliaikainen värinpoimija: kohdista tähtäin ja lue värin nimi ja koodi reaaliajassa
+• Zoomaa nipistämällä pieniin yksityiskohtiin
+• Muuta tähtäimen kokoa ja muotoa
+• Jokainen tulos näyttää, kuinka lähellä nimi on todellista väriä
+
+POIMI VÄRIT VALOKUVISTA
+• Avaa mikä tahansa kuva galleriasta ja napauta ottaaksesi värinäytteen, kuin pipetillä
+• Jaa kuva toisesta sovelluksesta suoraan värinpoimijaan
+• Kerää useita värejä yhdestä kuvasta ja tallenna ne paletiksi
+
+VÄRIEN NIMET JA KOODIT
+• Yli 1 000 värin nimeä
+• HEX-, RGB-, HSV- ja HSL-arvot valmiina kopioitaviksi
+• Hae värejä nimen tai HEX-koodin perusteella
+• Kontrasti valkoiseen ja mustaan tekstiin
+• Samankaltaiset värit, sävyt, vaalennetut ja tummennetut sävyt
+
+PALETTIGENERAATTORI
+• Ideoita värien harmoniaan: komplementti, analoginen, triadinen, jaettu komplementti, tetradinen ja neliö
+• Paletit nimillä, tunnisteilla ja muistiinpanoilla
+• Järjestä, muokkaa ja poista värejä
+• Kopioi kaikki HEX-arvot tai vie paletti CSS-muuttujina tai CSV-tiedostona
+
+LISÄTYÖKALUT
+• Väriliukusäädin: sekoita väri RGB-, HSL-, HSV- tai CMYK-liukusäätimillä ja näe sen nimi reaaliajassa
+• Värisokeuden apu: kameran live-näkymä, jossa värit erottuvat toisistaan helpommin (Android 13 ja uudempi)
+• Vaalea ja tumma teema
+• 34 kieltä
+
+KENELLE SE ON TARKOITETTU
+• Suunnittelijat ja taiteilijat: tallenna värejä ympäröivästä maailmasta ja tee niistä paletteja
+• Web- ja sovelluskehittäjät: hae HEX- ja RGB-koodit ja kopioi CSS yhdellä napautuksella
+• Koti ja tee se itse -projektit: selvitä seinän, kankaan tai esineen värin nimi ja koodi ja ota se mukaan kauppaan vertailukohdaksi
+• Värisokeat: lue sellaisen värin nimi, jota et erota
+• Kaikki, jotka kysyvät: "Mikä väri tämä on?"
+
+YKSITYISYYS
+• Kamerakuvat ja valokuvat käsitellään laitteellasi, eikä niitä koskaan lähetetä verkkoon
+• Tallennetut värit ja paletit pysyvät laitteellasi
+• Ei tiliä eikä kirjautumista
+• Sovellus kerää anonyymejä käyttötilastoja, joiden avulla voimme parantaa sitä
+
+Huomautus: värit ovat vain viitteellisiä. Kamera, valo ja näyttö muuttavat värin ulkonäköä, joten tulokset voivat poiketa todellisesta esineestä.

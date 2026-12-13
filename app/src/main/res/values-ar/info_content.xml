@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 لمكونات واجهة المستخدم</string>
     <string name="info_copyright_third_party_b2">CameraX لتكامل الكاميرا</string>
     <string name="info_copyright_third_party_b3">Coil لتحميل الصور</string>
-    <string name="info_copyright_third_party_b4">Ktor للشبكات الخفيفة</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose و Accompanist Navigation Animation للتنقل داخل التطبيق</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics لإحصاءات الاستخدام</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose للتنقل داخل التطبيق</string>
+    <string name="info_copyright_third_party_b6">خطّا Fredoka وNunito بموجب SIL Open Font License</string>
 
     <string name="info_copyright_license_notes_heading">ملاحظات الترخيص</string>
     <string name="info_copyright_license_notes_p1">تظل جميع مكتبات الطرف الثالث ملكاً لأصحابها. يتم الحفاظ على تراخيصها الأصلية مع الإشارة إليها حتى تتمكن من مراجعتها بالتفصيل.</string>
@@ -22,14 +23,14 @@
     <string name="info_privacy_permissions_b2">يُستخدم الوصول إلى الصور فقط عند اختيار صورة للمعاينة.</string>
 
     <string name="info_privacy_network_heading">استخدام الشبكة</string>
-    <string name="info_privacy_network_p1">طلبات الشبكة تقتصر على جلب بيانات داعمة اختيارية مثل أسماء اللوحات أو أدلة الاستخدام. لا يتم رفع الصور الشخصية أو إطارات الكاميرا.</string>
-    <string name="info_privacy_network_b1">إذا كنت تفضل تجربة غير متصلة بالكامل، يمكنك إلغاء الوصول إلى الشبكة على مستوى النظام.</string>
+    <string name="info_privacy_network_p1">يستخدم التطبيق Google Analytics for Firebase لمعرفة كيفية استخدامه. ويرسل أحداث الاستخدام إلى Google: الشاشات التي تفتحها، وقيم وأسماء الألوان التي تلتقطها أو تحفظها، وأسماء وأحجام اللوحات التي تنشئها. كما تتلقى Google بيانات الجهاز مثل الطراز وإصدار النظام واللغة والدولة، إضافة إلى معرّفات التطبيق والإعلانات. لا يتم رفع الصور أو إطارات الكاميرا أبدًا.</string>
+    <string name="info_privacy_network_b1">تفتح إجراءات الملاحظات والتقييم والمشاركة تطبيق البريد الإلكتروني لديك أو Google Play أو تطبيقًا تختاره. تخضع هذه الخدمات لسياسات الخصوصية الخاصة بها.</string>
 
     <string name="info_privacy_retention_heading">الاحتفاظ بالبيانات</string>
     <string name="info_privacy_retention_p1">تبقى الألوان واللوحات المحفوظة على جهازك حتى تقوم بحذفها. مسح بيانات التطبيق أو إلغاء تثبيته يزيل العناصر المحفوظة.</string>
 
     <string name="info_privacy_contact_heading">التواصل والملاحظات</string>
-    <string name="info_privacy_contact_p1">إذا اخترت التواصل مع الدعم، فسنستخدم المعلومات التي تقدمها فقط للرد على طلبك.</string>
+    <string name="info_privacy_contact_p1">تُرسل الملاحظات في رسالة بريد إلكتروني من تطبيق البريد الإلكتروني الخاص بك. تتضمن المسودة إصدار التطبيق وإصدار Android وطراز الجهاز، ويمكنك حذف هذه التفاصيل قبل الإرسال. نستخدم ما ترسله للرد على طلبك فقط.</string>
 
     <string name="info_terms_acceptance_heading">قبول الشروط</string>
     <string name="info_terms_acceptance_p1">باستخدام Color Picker، فإنك توافق على شروط الخدمة هذه. إذا لم توافق، يرجى التوقف عن استخدام التطبيق.</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">يتم تقديم Color Picker كما هو دون أي ضمانات من أي نوع. وإلى الحد الذي يسمح به القانون، لسنا مسؤولين عن الأضرار الناتجة عن استخدام التطبيق.</string>
 
     <string name="info_terms_contact_heading">التواصل</string>
-    <string name="info_terms_contact_p1">إذا كانت لديك أسئلة حول هذه الشروط، يرجى التواصل عبر نموذج الملاحظات داخل التطبيق.</string>
+    <string name="info_terms_contact_p1">إذا كانت لديك أسئلة حول هذه الشروط، فاستخدم “%1$s” في إعدادات التطبيق لمراسلتنا عبر البريد الإلكتروني.</string>
 
-    <string name="info_usage_quick_index_heading">فهرس سريع</string>
-    <string name="info_usage_quick_index_p1">انتقل إلى المهمة التي تحتاجها.</string>
-    <string name="info_usage_quick_index_b1">اختيار لون من Live Camera</string>
-    <string name="info_usage_quick_index_b2">اختيار لون عبر Photo Pick</string>
-    <string name="info_usage_quick_index_b3">حفظ عينة لون في لوحتك</string>
-    <string name="info_usage_quick_index_b4">مقارنة قيم الألوان ونسخها</string>
-    <string name="info_usage_quick_index_b5">تنظيم اللوحات</string>
-    <string name="info_usage_quick_index_b6">مشاركة قيم الألوان أو تصديرها</string>
-
-    <string name="info_usage_live_camera_heading">اختيار لون من Live Camera</string>
-    <string name="info_usage_live_camera_p1">افتح Live Camera من تبويب Explore أو Camera. وجّه مؤشر التصويب نحو الهدف، وقم بالتصغير/التكبير بالقرص للدقة، ثم اضغط معاينة العينة لتثبيتها.</string>
-    <string name="info_usage_live_camera_b1">اضبط حجم وشكل مؤشر التصويب في Explore &gt; Settings لتحسين الدقة.</string>
+    <string name="info_usage_live_camera_heading">اختيار لون من الكاميرا المباشرة</string>
+    <string name="info_usage_live_camera_p1">افتح تبويب “%1$s” واضغط على “%2$s”. وجّه مؤشر التصويب نحو الهدف واستخدم القرص للتكبير/التصغير للدقة. اضغط على “%3$s” لجمع اللون، ثم على “%4$s” للاحتفاظ بما اخترته كلوحة.</string>
+    <string name="info_usage_live_camera_b1">غيّر حجم مؤشر التصويب وشكله في “%1$s” &gt; “%2$s”.</string>
     <string name="info_usage_live_camera_b2">استخدم قبضة ثابتة أو حامل ثلاثي للمشاهد منخفضة الإضاءة.</string>
+    <string name="info_usage_live_camera_b3">الألوان للاستئناس فقط. تغيّر الكاميرا والإضاءة والشاشة مظهر اللون، لذلك قد تختلف النتائج عن الشيء الحقيقي.</string>
 
-    <string name="info_usage_photo_heading">اختيار لون عبر Photo Pick</string>
-    <string name="info_usage_photo_p1">اختر Photo Pick، وحدد صورة من المعرض، ثم اضغط في أي مكان على الصورة لأخذ عينة اللون من تلك النقطة.</string>
-    <string name="info_usage_photo_b1">قم بتكبير الصورة قبل الضغط لعزل التفاصيل الصغيرة.</string>
-    <string name="info_usage_photo_b2">استخدم Back للعودة دون حفظ إذا كنت تريد فقط فحص لون.</string>
+    <string name="info_usage_photo_heading">اختيار لون من صورة</string>
+    <string name="info_usage_photo_p1">في تبويب “%1$s”، اضغط على “%2$s” واختر صورة. ثم اضغط في أي مكان على الصورة لأخذ عينة اللون من تلك النقطة.</string>
+    <string name="info_usage_photo_b2">اضغط على زر الرجوع للعودة دون حفظ إذا كنت تريد فقط فحص لون.</string>
 
     <string name="info_usage_save_reuse_heading">حفظ العينات وإعادة استخدامها</string>
-    <string name="info_usage_save_reuse_p1">بعد التقاط لون، اضغط Save لتخزينه في لوحتك. كل عينة محفوظة تسجل قيم HEX وRGB وHSL للنسخ.</string>
-    <string name="info_usage_save_reuse_b1">اضغط أي عينة محفوظة لنسخ رمز HEX الخاص بها أو فتح التفاصيل لمزيد من التنسيقات.</string>
-    <string name="info_usage_save_reuse_b2">اضغط مطولاً أو استخدم إجراءات التحرير (عند توفرها) لإزالة الألوان التي لم تعد تحتاجها.</string>
+    <string name="info_usage_save_reuse_p1">أثناء الالتقاط، اضغط على “%1$s” لجمع الألوان، ثم على “%2$s” للاحتفاظ بها كلوحة. وللاحتفاظ بلون واحد، افتحه واضغط على القلب. تظهر العناصر المحفوظة في تبويب “%3$s”.</string>
+    <string name="info_usage_save_reuse_b1">اضغط على أي لون محفوظ لفتح تفاصيله ونسخ قيم HEX أو RGB أو HSV أو HSL الخاصة به.</string>
+    <string name="info_usage_save_reuse_b2">لإزالة لون محفوظ، افتحه واضغط على القلب مرة أخرى.</string>
 
-    <string name="info_usage_compare_share_heading">مقارنة القيم ومشاركتها</string>
-    <string name="info_usage_compare_share_p1">افتح عينة محفوظة لمقارنة التنسيقات جنباً إلى جنب. استخدم إجراءات النسخ أو المشاركة لإرسال القيم إلى أدوات التصميم أو التطوير.</string>
+    <string name="info_usage_compare_share_heading">قارن القيم وانسخها</string>
+    <string name="info_usage_compare_share_p1">افتح لونًا لترى صيغه جنبًا إلى جنب، وتباينه مع النص الأبيض والأسود، والتناسقات اللونية المطابقة. استخدم أزرار النسخ للصق القيم في أدوات التصميم أو التطوير لديك.</string>
 
     <string name="info_usage_organize_heading">تنظيم اللوحات</string>
-    <string name="info_usage_organize_p1">افتح تبويب Palette لتجميع العينات المرتبطة. أعد ترتيب العناصر أو أزلها للحفاظ على تركيز اللوحة على المشروع الحالي.</string>
+    <string name="info_usage_organize_p1">افتح لوحة في تبويب “%1$s” واضغط على زر التعديل. اسحب لإعادة ترتيب الألوان، وحرّك للإزالة، وأضف اسمًا أو وسومًا أو وصفًا.</string>
 </resources>
 

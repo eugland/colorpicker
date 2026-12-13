@@ -1,85 +1,76 @@
 ﻿<resources>
-    <string name="info_copyright_ownership_heading">Propriete</string>
-    <string name="info_copyright_ownership_p1">&#169; 2025 Primortex. Tous droits reserves. Color Picker, y compris son nom, son logo, son interface utilisateur et les ressources de l’application, appartient a Primortex et ne peut pas etre reutilise sans autorisation ecrite.</string>
+    <string name="info_copyright_ownership_heading">Propriété</string>
+    <string name="info_copyright_ownership_p1">© 2025 Primortex. Tous droits réservés. Color Picker, y compris son nom, son logo, son interface et les ressources de l’application, appartient à Primortex et ne peut être réutilisé sans autorisation écrite.</string>
 
     <string name="info_copyright_third_party_heading">Composants tiers</string>
-    <string name="info_copyright_third_party_p1">Color Picker est construit avec des technologies open source. Nous reconnaissons et respectons les licences de chaque bibliotheque utilisee.</string>
+    <string name="info_copyright_third_party_p1">Color Picker est conçu avec des technologies open source. Nous reconnaissons et respectons les licences de chaque bibliothèque que nous utilisons.</string>
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 pour les composants d’interface</string>
-    <string name="info_copyright_third_party_b2">CameraX pour l’integration camera</string>
-    <string name="info_copyright_third_party_b3">Coil pour le chargement d’images</string>
-    <string name="info_copyright_third_party_b4">Ktor pour un reseau leger</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose et Accompanist Navigation Animation pour la navigation dans l’application</string>
+    <string name="info_copyright_third_party_b2">CameraX pour l’intégration de la caméra</string>
+    <string name="info_copyright_third_party_b3">Coil pour le chargement des images</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics pour les statistiques d’utilisation</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose pour la navigation dans l’application</string>
+    <string name="info_copyright_third_party_b6">Polices Fredoka et Nunito, sous licence SIL Open Font License</string>
 
-    <string name="info_copyright_license_notes_heading">Notes de licence</string>
-    <string name="info_copyright_license_notes_p1">Toutes les bibliotheques tierces restent la propriete de leurs proprietaires respectifs. Leurs licences d’origine sont conservees et creditees pour examen detaille.</string>
+    <string name="info_copyright_license_notes_heading">Notes sur les licences</string>
+    <string name="info_copyright_license_notes_p1">Toutes les bibliothèques tierces restent la propriété de leurs détenteurs respectifs. Leurs licences d’origine sont conservées et mentionnées afin que vous puissiez les consulter en détail.</string>
 
     <string name="info_privacy_on_device_heading">Traitement sur l’appareil</string>
-    <string name="info_privacy_on_device_p1">L’echantillonnage des couleurs se fait localement. Les apercus camera et les photos choisies sont analyses uniquement pour extraire des valeurs de couleur et ne sont pas transmis a nos serveurs.</string>
+    <string name="info_privacy_on_device_p1">L’échantillonnage des couleurs se fait localement. Les aperçus de la caméra et les photos choisies sont uniquement analysés pour extraire des valeurs de couleur et ne sont pas transmis à nos serveurs.</string>
 
-    <string name="info_privacy_permissions_heading">Autorisations et donnees</string>
-    <string name="info_privacy_permissions_p1">L’application demande l’acces uniquement aux fonctions necessaires au choix de couleur, comme la camera et la phototheque. Vous pouvez retirer ces autorisations a tout moment dans les parametres de l’appareil.</string>
-    <string name="info_privacy_permissions_b1">L’acces camera est utilise pour l’echantillonnage en direct et n’est jamais enregistre ni stocke par nous.</string>
-    <string name="info_privacy_permissions_b2">L’acces aux photos est utilise uniquement lorsque vous choisissez une image a echantillonner.</string>
+    <string name="info_privacy_permissions_heading">Autorisations et données</string>
+    <string name="info_privacy_permissions_p1">L’application ne demande l’accès qu’aux fonctionnalités nécessaires à la sélection de couleurs, comme la caméra et la photothèque. Vous pouvez révoquer ces autorisations à tout moment dans les paramètres de votre appareil.</string>
+    <string name="info_privacy_permissions_b1">L’accès à la caméra sert à l’échantillonnage en direct et n’est jamais enregistré ni stocké par nos soins.</string>
+    <string name="info_privacy_permissions_b2">L’accès aux photos n’est utilisé que lorsque vous sélectionnez une image à échantillonner.</string>
 
-    <string name="info_privacy_network_heading">Utilisation du reseau</string>
-    <string name="info_privacy_network_p1">Les requetes reseau sont limitees a la recuperation de donnees facultatives telles que les noms de palettes ou des guides d’utilisation. Aucune image personnelle ni image camera n’est televersee.</string>
-    <string name="info_privacy_network_b1">Si vous preferez une experience entierement hors ligne, vous pouvez revoquer l’acces reseau au niveau systeme.</string>
+    <string name="info_privacy_network_heading">Utilisation du réseau</string>
+    <string name="info_privacy_network_p1">L’application utilise Google Analytics for Firebase pour savoir comment elle est utilisée. Elle envoie à Google des événements d’utilisation : les écrans que vous ouvrez, les valeurs et les noms des couleurs que vous choisissez ou enregistrez, ainsi que les noms et les tailles des palettes que vous créez. Google reçoit également des informations sur l’appareil, comme le modèle, la version du système, la langue et le pays, ainsi que des identifiants d’application et publicitaires. Les photos et les images de la caméra ne sont jamais envoyées.</string>
+    <string name="info_privacy_network_b1">Les actions de commentaires, de notation et de partage ouvrent votre application de messagerie, Google Play ou une application de votre choix. Ces services sont soumis à leurs propres politiques de confidentialité.</string>
 
-    <string name="info_privacy_retention_heading">Conservation des donnees</string>
-    <string name="info_privacy_retention_p1">Les couleurs et palettes enregistrees restent sur votre appareil jusqu’a suppression. Effacer les donnees de l’application ou la desinstaller supprime vos elements enregistres.</string>
+    <string name="info_privacy_retention_heading">Conservation des données</string>
+    <string name="info_privacy_retention_p1">Les couleurs et palettes enregistrées restent sur votre appareil jusqu’à ce que vous les supprimiez. Effacer les données de l’application ou la désinstaller supprime vos éléments enregistrés.</string>
 
-    <string name="info_privacy_contact_heading">Contact et retours</string>
-    <string name="info_privacy_contact_p1">Si vous contactez l’assistance, nous utiliserons uniquement les informations fournies pour repondre a votre demande.</string>
+    <string name="info_privacy_contact_heading">Contact et commentaires</string>
+    <string name="info_privacy_contact_p1">Les commentaires sont envoyés sous forme d’e-mail depuis votre propre application de messagerie. Le brouillon contient la version de l’application, la version d’Android et le modèle de l’appareil, et vous pouvez supprimer ces informations avant l’envoi. Nous n’utilisons ce que vous envoyez que pour répondre à votre demande.</string>
 
     <string name="info_terms_acceptance_heading">Acceptation des conditions</string>
-    <string name="info_terms_acceptance_p1">En utilisant Color Picker, vous acceptez ces conditions d’utilisation. Si vous n’etes pas d’accord, veuillez cesser d’utiliser l’application.</string>
+    <string name="info_terms_acceptance_p1">En utilisant Color Picker, vous acceptez les présentes conditions d’utilisation. Si vous ne les acceptez pas, veuillez cesser d’utiliser l’application.</string>
 
     <string name="info_terms_usage_heading">Utilisation de l’application</string>
-    <string name="info_terms_usage_p1">Color Picker est fourni pour la reference couleur personnelle et professionnelle. Vous etes responsable de votre utilisation de l’application et des resultats obtenus.</string>
-    <string name="info_terms_usage_b1">N’utilisez pas l’application d’une maniere contraire aux lois ou reglements applicables.</string>
-    <string name="info_terms_usage_b2">N’essayez pas de retroconcevoir, de modifier de facon frauduleuse ou de detourner les services de l’application.</string>
+    <string name="info_terms_usage_p1">Color Picker est fourni comme référence de couleurs à usage personnel et professionnel. Vous êtes responsable de l’usage que vous faites de l’application et de tout résultat issu de vos sélections de couleurs.</string>
+    <string name="info_terms_usage_b1">N’utilisez pas l’application d’une manière contraire aux lois ou réglementations applicables.</string>
+    <string name="info_terms_usage_b2">N’essayez pas de faire de la rétro-ingénierie, d’altérer ni de détourner les services de l’application.</string>
 
-    <string name="info_terms_ip_heading">Propriete intellectuelle</string>
-    <string name="info_terms_ip_p1">L’application et tout le contenu associe appartiennent a Primortex ou a ses concédants. Vous ne pouvez pas copier, modifier ou redistribuer une partie de l’application sauf autorisation legale.</string>
+    <string name="info_terms_ip_heading">Propriété intellectuelle</string>
+    <string name="info_terms_ip_p1">L’application et tout son contenu associé appartiennent à Primortex ou à ses concédants de licence. Vous ne pouvez copier, modifier ni redistribuer aucune partie de l’application, sauf dans les limites autorisées par la loi.</string>
 
-    <string name="info_terms_availability_heading">Contenu et disponibilite</string>
-    <string name="info_terms_availability_p1">Nous pouvons mettre a jour ou interrompre des fonctionnalites a tout moment. Le contenu en ligne facultatif est fourni tel quel et peut changer sans preavis.</string>
+    <string name="info_terms_availability_heading">Contenu et disponibilité</string>
+    <string name="info_terms_availability_p1">Nous pouvons mettre à jour ou supprimer des fonctionnalités à tout moment. Le contenu en ligne facultatif est fourni en l’état et peut changer sans préavis.</string>
 
-    <string name="info_terms_liability_heading">Limitation de responsabilite</string>
-    <string name="info_terms_liability_p1">Color Picker est fourni tel quel, sans garantie d’aucune sorte. Dans les limites autorisees par la loi, nous ne sommes pas responsables des dommages lies a l’utilisation de l’application.</string>
+    <string name="info_terms_liability_heading">Limitation de responsabilité</string>
+    <string name="info_terms_liability_p1">Color Picker est fourni en l’état, sans garantie d’aucune sorte. Dans la mesure permise par la loi, nous ne sommes pas responsables des dommages résultant de l’utilisation de l’application.</string>
 
     <string name="info_terms_contact_heading">Contact</string>
-    <string name="info_terms_contact_p1">Si vous avez des questions sur ces conditions, contactez-nous via le formulaire de retours dans l’application.</string>
+    <string name="info_terms_contact_p1">Pour toute question concernant ces conditions, utilisez « %1$s » dans les paramètres de l’application pour nous écrire par e-mail.</string>
 
-    <string name="info_usage_quick_index_heading">Index rapide</string>
-    <string name="info_usage_quick_index_p1">Accedez directement a la tache voulue.</string>
-    <string name="info_usage_quick_index_b1">Prelever une couleur depuis la camera en direct</string>
-    <string name="info_usage_quick_index_b2">Prelever une couleur depuis une photo</string>
-    <string name="info_usage_quick_index_b3">Enregistrer un echantillon dans votre palette</string>
-    <string name="info_usage_quick_index_b4">Comparer et copier les valeurs de couleur</string>
-    <string name="info_usage_quick_index_b5">Organiser les palettes</string>
-    <string name="info_usage_quick_index_b6">Partager ou exporter les valeurs de couleur</string>
+    <string name="info_usage_live_camera_heading">Choisir une couleur avec la caméra en direct</string>
+    <string name="info_usage_live_camera_p1">Ouvrez l’onglet « %1$s » et touchez « %2$s ». Visez la cible avec le réticule et pincez pour zoomer avec précision. Touchez « %3$s » pour recueillir la couleur, puis « %4$s » pour conserver vos sélections sous forme de palette.</string>
+    <string name="info_usage_live_camera_b1">Modifiez la taille et la forme du réticule dans « %1$s » &gt; « %2$s ».</string>
+    <string name="info_usage_live_camera_b2">Tenez fermement l’appareil ou utilisez un trépied pour les scènes peu éclairées.</string>
+    <string name="info_usage_live_camera_b3">Les couleurs sont données à titre indicatif. L\'appareil photo, la lumière et l\'écran modifient l\'apparence d\'une couleur, les résultats peuvent donc différer de l\'objet réel.</string>
 
-    <string name="info_usage_live_camera_heading">Prelever une couleur depuis la camera en direct</string>
-    <string name="info_usage_live_camera_p1">Ouvrez Camera en direct depuis l’onglet Explorer ou Camera. Visez la cible avec le reticule, pincez pour zoomer avec precision, puis touchez l’aperçu de l’echantillon pour le verrouiller.</string>
-    <string name="info_usage_live_camera_b1">Ajustez la taille et la forme du reticule dans Explorer &gt; Parametres pour une meilleure precision.</string>
-    <string name="info_usage_live_camera_b2">Utilisez une prise stable ou un trepied en faible luminosite.</string>
+    <string name="info_usage_photo_heading">Choisir une couleur à partir d’une photo</string>
+    <string name="info_usage_photo_p1">Dans l’onglet « %1$s », touchez « %2$s » et sélectionnez une image. Touchez ensuite n’importe quel point de la photo pour échantillonner la couleur à cet endroit.</string>
+    <string name="info_usage_photo_b2">Utilisez le bouton Retour pour revenir sans enregistrer si vous voulez simplement inspecter une couleur.</string>
 
-    <string name="info_usage_photo_heading">Prelever une couleur depuis une photo</string>
-    <string name="info_usage_photo_p1">Choisissez Selection photo, selectionnez une image de votre galerie, puis touchez n’importe quel point de la photo pour echantillonner la couleur a cet endroit.</string>
-    <string name="info_usage_photo_b1">Zoomez dans la photo avant de toucher pour isoler les petits details.</string>
-    <string name="info_usage_photo_b2">Utilisez retour pour sortir sans enregistrer si vous voulez seulement inspecter une couleur.</string>
+    <string name="info_usage_save_reuse_heading">Enregistrer et réutiliser des échantillons</string>
+    <string name="info_usage_save_reuse_p1">Pendant la sélection, touchez « %1$s » pour recueillir des couleurs, puis « %2$s » pour les conserver sous forme de palette. Pour conserver une seule couleur, ouvrez-la et touchez le cœur. Les éléments enregistrés apparaissent dans l’onglet « %3$s ».</string>
+    <string name="info_usage_save_reuse_b1">Touchez n’importe quelle couleur enregistrée pour ouvrir ses détails et copier ses valeurs HEX, RGB, HSV ou HSL.</string>
+    <string name="info_usage_save_reuse_b2">Pour supprimer une couleur enregistrée, ouvrez-la et touchez à nouveau le cœur.</string>
 
-    <string name="info_usage_save_reuse_heading">Enregistrer et reutiliser des echantillons</string>
-    <string name="info_usage_save_reuse_p1">Apres avoir capture une couleur, touchez Enregistrer pour la stocker dans votre palette. Chaque echantillon enregistre contient les valeurs HEX, RGB et HSL a copier.</string>
-    <string name="info_usage_save_reuse_b1">Touchez un echantillon enregistre pour copier son code HEX ou ouvrir les details pour plus de formats.</string>
-    <string name="info_usage_save_reuse_b2">Appuyez longuement ou utilisez les actions d’edition (si disponibles) pour supprimer les couleurs inutiles.</string>
-
-    <string name="info_usage_compare_share_heading">Comparer et partager les valeurs</string>
-    <string name="info_usage_compare_share_p1">Ouvrez un echantillon enregistre pour comparer les formats cote a cote. Utilisez copier ou partager pour envoyer les valeurs vers vos outils de conception ou de developpement.</string>
+    <string name="info_usage_compare_share_heading">Comparer et copier les valeurs</string>
+    <string name="info_usage_compare_share_p1">Ouvrez une couleur pour voir ses formats côte à côte, son contraste avec un texte blanc et noir, ainsi que les harmonies assorties. Utilisez les boutons de copie pour coller les valeurs dans vos outils de conception ou de développement.</string>
 
     <string name="info_usage_organize_heading">Organiser les palettes</string>
-    <string name="info_usage_organize_p1">Ouvrez l’onglet Palette pour regrouper les echantillons lies. Reorganisez ou supprimez des elements pour garder votre palette concentree sur le projet en cours.</string>
+    <string name="info_usage_organize_p1">Ouvrez une palette dans l’onglet « %1$s » et touchez le bouton de modification. Faites glisser pour réorganiser les couleurs, balayez pour les supprimer et ajoutez un nom, des étiquettes ou une description.</string>
 </resources>
-
 

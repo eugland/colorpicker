@@ -1,0 +1,7 @@
+A new, calmer look, and more ways to pick colors:
+• Share a photo from any app straight into the color picker
+• See how close each color name is to your color (match %)
+• Copy a palette as CSV, next to HEX and CSS
+• Home screen shortcuts: live picking, saved colors, color slider
+• Better color name matching
+• Fixes for Hebrew, Indonesian and Traditional Chinese

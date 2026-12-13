@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture is a color picker, color detector and palette maker for your phone. Point the camera at any object, or open a photo, and see the color name and its HEX, RGB, HSV and HSL codes at once. Save the colors you like and build palettes for your next project.
+
+No ads. No account. Simple, calm design.
+
+IDENTIFY COLORS WITH THE CAMERA
+• Live color picker: aim the crosshair and read the color name and code in real time
+• Pinch to zoom for small details
+• Change the crosshair size and shape
+• Each result shows how close the name is to the real color
+
+PICK COLORS FROM PHOTOS
+• Open any image from your gallery and tap to sample a color, like an eyedropper
+• Share a picture from another app straight into the color picker
+• Collect several colors from one photo and keep them as a palette
+
+COLOR NAMES AND CODES
+• More than 1,000 color names
+• HEX, RGB, HSV and HSL values, ready to copy
+• Search colors by name or HEX code
+• Contrast with white and black text
+• Similar colors, shades, tints and tones
+
+PALETTE GENERATOR
+• Color harmony ideas: complementary, analogous, triadic, split-complementary, tetradic and square
+• Palettes with names, tags and notes
+• Reorder, edit and remove colors
+• Copy all HEX values, or export a palette as CSS variables or CSV
+
+MORE TOOLS
+• Color slider: mix a color with RGB, HSL, HSV or CMYK sliders and see its name live
+• Color-blind enhancer: a live camera view that makes colors easier to tell apart (Android 13 and later)
+• Light and dark theme
+• 34 languages
+
+WHO IS IT FOR
+• Designers and artists: capture colors from the world and turn them into palettes
+• Web and app developers: get HEX and RGB codes and copy CSS in one tap
+• Home and DIY projects: find the name and code of a wall, fabric or object color and take it to the store as a reference
+• People with color blindness: read the name of a color you cannot tell apart
+• Anyone who asks "what color is this?"
+
+PRIVACY
+• Camera frames and photos are processed on your device and are never uploaded
+• Saved colors and palettes stay on your device
+• No account and no sign-in
+• The app collects anonymous usage statistics to help us improve it
+
+Note: colors are for reference only. The camera, the light and the screen change how a color looks, so results can differ from the real object.

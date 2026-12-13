@@ -12,10 +12,8 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.primortex.color.R
 import com.primortex.color.i18n.stringResource
@@ -26,7 +24,7 @@ fun ColorDetailsScreen(uiState: ColorDetailsUiState, onBack: () -> Unit, onActio
     Scaffold(
         topBar = {
             CenterAlignedTopAppBar(
-                title = { Text(uiState.displayName, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                title = {},
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.Filled.ArrowBackIosNew, contentDescription = stringResource(R.string.back))

@@ -1,0 +1,1 @@
+Farben per Kamera oder Foto erkennen. Farbname, HEX, RGB. Paletten speichern.

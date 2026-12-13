@@ -1,0 +1,1 @@
+Identify colors with camera or photos. Get color name, HEX, RGB. Save palettes.

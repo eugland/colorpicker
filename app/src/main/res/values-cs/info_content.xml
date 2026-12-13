@@ -1,84 +1,76 @@
 ﻿<resources>
-    <string name="info_copyright_ownership_heading">Vlastnictvi</string>
-    <string name="info_copyright_ownership_p1">&#169; 2025 Primortex. Vsechna prava vyhrazena. Color Picker, vcetne nazvu, loga, uzivatelskeho rozhrani a aktiv aplikace, je vlastnictvim Primortex a bez pisemneho souhlasu nelze znovu pouzit.</string>
+    <string name="info_copyright_ownership_heading">Vlastnictví</string>
+    <string name="info_copyright_ownership_p1">© 2025 Primortex. Všechna práva vyhrazena. Color Picker, včetně názvu, loga, uživatelského rozhraní a aplikačních prvků, vlastní společnost Primortex a nesmí být bez písemného souhlasu znovu použit.</string>
 
-    <string name="info_copyright_third_party_heading">Komponenty tretich stran</string>
-    <string name="info_copyright_third_party_p1">Color Picker je postaven na open-source technologiich. Uznavame a dodrzujeme licence kazde knihovny, kterou pouzivame.</string>
-    <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 pro komponenty UI</string>
-    <string name="info_copyright_third_party_b2">CameraX pro integraci kamery</string>
-    <string name="info_copyright_third_party_b3">Coil pro nacitani obrazku</string>
-    <string name="info_copyright_third_party_b4">Ktor pro lehkou sitovou komunikaci</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose a Accompanist Navigation Animation pro navigaci v aplikaci</string>
+    <string name="info_copyright_third_party_heading">Komponenty třetích stran</string>
+    <string name="info_copyright_third_party_p1">Color Picker je vytvořen s využitím open-source technologií. Licence každé knihovny, na kterou se spoléháme, uznáváme a dodržujeme.</string>
+    <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 pro prvky uživatelského rozhraní</string>
+    <string name="info_copyright_third_party_b2">CameraX pro integraci fotoaparátu</string>
+    <string name="info_copyright_third_party_b3">Coil pro načítání obrázků</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics pro statistiky používání</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose pro navigaci v aplikaci</string>
+    <string name="info_copyright_third_party_b6">Písma Fredoka a Nunito pod licencí SIL Open Font License</string>
 
-    <string name="info_copyright_license_notes_heading">Poznamky k licenci</string>
-    <string name="info_copyright_license_notes_p1">Vsechny knihovny tretich stran zustavaji majetkem svych vlastniku. Puvodni licence jsou zachovany a uvedeny pro podrobne prostudovani.</string>
+    <string name="info_copyright_license_notes_heading">Poznámky k licencím</string>
+    <string name="info_copyright_license_notes_p1">Všechny knihovny třetích stran zůstávají majetkem svých příslušných vlastníků. Jejich původní licence jsou zachovány a uvedeny, abyste si je mohli podrobně prostudovat.</string>
 
-    <string name="info_privacy_on_device_heading">Zpracovani v zarizeni</string>
-    <string name="info_privacy_on_device_p1">Vzorkovani barev probiha lokalne. Nahledy z kamery a vybrane fotografie se analyzuji pouze kvuli ziskani barevnych hodnot a neposilaji se na nase servery.</string>
+    <string name="info_privacy_on_device_heading">Zpracování v zařízení</string>
+    <string name="info_privacy_on_device_p1">Vzorkování barev probíhá lokálně. Náhledy fotoaparátu a vybrané fotografie se analyzují pouze za účelem získání hodnot barev a nejsou přenášeny na naše servery.</string>
 
-    <string name="info_privacy_permissions_heading">Opravneni a data</string>
-    <string name="info_privacy_permissions_p1">Aplikace vyzaduje pristup jen k funkcim potrebnym pro vyber barvy, jako je kamera a galerie. Tato opravneni muzete kdykoli odebrat v nastaveni zarizeni.</string>
-    <string name="info_privacy_permissions_b1">Pristup ke kamere se pouziva pro zive vzorkovani a nikdy jej nenahravame ani neukladame.</string>
-    <string name="info_privacy_permissions_b2">Pristup k fotkam se pouziva pouze pri vyberu obrazku pro vzorkovani.</string>
+    <string name="info_privacy_permissions_heading">Oprávnění a data</string>
+    <string name="info_privacy_permissions_p1">Aplikace žádá o přístup pouze k funkcím potřebným pro výběr barev, například k fotoaparátu a knihovně fotografií. Tato oprávnění můžete kdykoli odvolat v nastavení zařízení.</string>
+    <string name="info_privacy_permissions_b1">Přístup k fotoaparátu se používá pro živé vzorkování a my jej nikdy nenahráváme ani neukládáme.</string>
+    <string name="info_privacy_permissions_b2">Přístup k fotografiím se používá pouze tehdy, když sami vyberete obrázek ke vzorkování.</string>
 
-    <string name="info_privacy_network_heading">Pouziti site</string>
-    <string name="info_privacy_network_p1">Sitove pozadavky jsou omezeny na volitelna podpurna data, napriklad nazvy palet nebo navody. Osobni obrazky ani snimky z kamery se neodesilaji.</string>
-    <string name="info_privacy_network_b1">Pokud chcete plne offline provoz, muzete sitovy pristup odebrat na urovni systemu.</string>
+    <string name="info_privacy_network_heading">Využití sítě</string>
+    <string name="info_privacy_network_p1">Aplikace používá Google Analytics for Firebase, aby zjistila, jak se používá. Odesílá společnosti Google události o používání: obrazovky, které otevřete, hodnoty a názvy barev, které vyberete nebo uložíte, a názvy a velikosti palet, které vytvoříte. Google také získává údaje o zařízení, jako je model, verze systému, jazyk a země, a dále identifikátory aplikace a reklamní identifikátory. Fotografie a snímky z fotoaparátu se nikdy nenahrávají.</string>
+    <string name="info_privacy_network_b1">Akce zpětné vazby, hodnocení a sdílení otevřou vaši e-mailovou aplikaci, Google Play nebo aplikaci, kterou si vyberete. Tyto služby se řídí vlastními zásadami ochrany soukromí.</string>
 
-    <string name="info_privacy_retention_heading">Uchovavani dat</string>
-    <string name="info_privacy_retention_p1">Ulozene barvy a palety zustanou v zarizeni, dokud je nesmazete. Smazani dat aplikace nebo odinstalace odstrani ulozene polozky.</string>
+    <string name="info_privacy_retention_heading">Uchovávání dat</string>
+    <string name="info_privacy_retention_p1">Uložené barvy a palety zůstávají ve vašem zařízení, dokud je neodstraníte. Vymazáním dat aplikace nebo odinstalací se vaše uložené položky odstraní.</string>
 
-    <string name="info_privacy_contact_heading">Kontakt a zpetna vazba</string>
-    <string name="info_privacy_contact_p1">Pokud kontaktujete podporu, pouzijeme pouze informace, ktere poskytnete, abychom odpovedeli na vas pozadavek.</string>
+    <string name="info_privacy_contact_heading">Kontakt a zpětná vazba</string>
+    <string name="info_privacy_contact_p1">Zpětná vazba se odesílá jako e-mail z vaší vlastní e-mailové aplikace. Koncept obsahuje verzi aplikace, verzi systému Android a model zařízení a tyto údaje můžete před odesláním smazat. To, co odešlete, používáme pouze k vyřízení vašeho požadavku.</string>
 
-    <string name="info_terms_acceptance_heading">Prijeti podminek</string>
-    <string name="info_terms_acceptance_p1">Pouzivanim aplikace Color Picker souhlasite s temi to podminkami sluzby. Pokud nesouhlasite, ukoncete pouzivani aplikace.</string>
+    <string name="info_terms_acceptance_heading">Přijetí podmínek</string>
+    <string name="info_terms_acceptance_p1">Používáním aplikace Color Picker souhlasíte s těmito podmínkami služby. Pokud nesouhlasíte, přestaňte aplikaci používat.</string>
 
-    <string name="info_terms_usage_heading">Pouzivani aplikace</string>
-    <string name="info_terms_usage_p1">Color Picker je urcen pro osobni i profesionalni praci s barvami. Nesete odpovednost za zpusob pouziti i vysledky svych voleb.</string>
-    <string name="info_terms_usage_b1">Nepouzivejte aplikaci zpusobem, ktery porusuje platne zakony nebo predpisy.</string>
-    <string name="info_terms_usage_b2">Nepokousejte se o reverse engineering, zasahy ani zneuziti sluzeb aplikace.</string>
+    <string name="info_terms_usage_heading">Používání aplikace</string>
+    <string name="info_terms_usage_p1">Color Picker je poskytován pro osobní i profesní referenční práci s barvami. Za to, jak aplikaci používáte, a za jakékoli výsledky svého výběru barev odpovídáte vy.</string>
+    <string name="info_terms_usage_b1">Nepoužívejte aplikaci způsobem, který porušuje platné zákony nebo předpisy.</string>
+    <string name="info_terms_usage_b2">Nepokoušejte se zpětně analyzovat (reverse engineering), narušovat ani zneužívat služby aplikace.</string>
 
-    <string name="info_terms_ip_heading">Dusevni vlastnictvi</string>
-    <string name="info_terms_ip_p1">Aplikace a souvisejici obsah patri Primortex nebo jeho poskytovatelum licence. Neni dovoleno kopirovat, upravovat ani dale sirit casti aplikace, pokud to zakon nepovoluje.</string>
+    <string name="info_terms_ip_heading">Duševní vlastnictví</string>
+    <string name="info_terms_ip_p1">Aplikace a veškerý související obsah vlastní společnost Primortex nebo její poskytovatelé licencí. Žádnou část aplikace nesmíte kopírovat, upravovat ani dále šířit, pokud to nepovoluje zákon.</string>
 
     <string name="info_terms_availability_heading">Obsah a dostupnost</string>
-    <string name="info_terms_availability_p1">Funkce muzeme kdykoli aktualizovat nebo ukoncit. Volitelny online obsah je poskytovan tak, jak je, a muze se zmenit bez upozorneni.</string>
+    <string name="info_terms_availability_p1">Funkce můžeme kdykoli aktualizovat nebo ukončit. Volitelný online obsah je poskytován tak, jak je, a může se bez upozornění změnit.</string>
 
-    <string name="info_terms_liability_heading">Omezeni odpovednosti</string>
-    <string name="info_terms_liability_p1">Color Picker je poskytovan bez zaruk jakehokoli druhu. V rozsahu povolenem zakonem neneseme odpovednost za skody vznikle pouzivanim aplikace.</string>
+    <string name="info_terms_liability_heading">Omezení odpovědnosti</string>
+    <string name="info_terms_liability_p1">Color Picker je poskytován tak, jak je, bez jakýchkoli záruk. V rozsahu povoleném zákonem neneseme odpovědnost za škody vzniklé používáním aplikace.</string>
 
     <string name="info_terms_contact_heading">Kontakt</string>
-    <string name="info_terms_contact_p1">Mate-li dotazy k temto podminkam, kontaktujte nas pres formular zpetne vazby v aplikaci.</string>
+    <string name="info_terms_contact_p1">Pokud máte k těmto podmínkám dotazy, napište nám pomocí položky „%1$s“ v nastavení aplikace.</string>
 
-    <string name="info_usage_quick_index_heading">Rychly index</string>
-    <string name="info_usage_quick_index_p1">Prejdete rovnou na ukol, ktery potrebujete.</string>
-    <string name="info_usage_quick_index_b1">Vybrat barvu z Live Camera</string>
-    <string name="info_usage_quick_index_b2">Vybrat barvu z fotografie</string>
-    <string name="info_usage_quick_index_b3">Ulozit vzorek do palety</string>
-    <string name="info_usage_quick_index_b4">Porovnat a zkopirovat barevne hodnoty</string>
-    <string name="info_usage_quick_index_b5">Usporadat palety</string>
-    <string name="info_usage_quick_index_b6">Sdilet nebo exportovat barevne hodnoty</string>
+    <string name="info_usage_live_camera_heading">Výběr barvy z živého obrazu kamery</string>
+    <string name="info_usage_live_camera_p1">Otevřete kartu „%1$s“ a klepněte na „%2$s“. Zaměřte zaměřovač na cíl a gestem štípnutí přibližte pro větší přesnost. Klepnutím na „%3$s“ barvu přidáte do výběru a poté klepnutím na „%4$s“ uložíte své vybrané barvy jako paletu.</string>
+    <string name="info_usage_live_camera_b1">Velikost a tvar zaměřovače změníte v části „%1$s“ &gt; „%2$s“.</string>
+    <string name="info_usage_live_camera_b2">Při slabém osvětlení držte telefon pevně nebo použijte stativ.</string>
+    <string name="info_usage_live_camera_b3">Barvy jsou pouze orientační. Fotoaparát, světlo a displej mění vzhled barvy, takže se výsledky mohou lišit od skutečného předmětu.</string>
 
-    <string name="info_usage_live_camera_heading">Vybrat barvu z Live Camera</string>
-    <string name="info_usage_live_camera_p1">Otevrete Live Camera z karty Explore nebo Camera. Zamerte kriz na cil, priblizte gestem pro presnost a klepnutim na nahled vzorku barvu uzamknete.</string>
-    <string name="info_usage_live_camera_b1">Upravte velikost a tvar krize v Explore &gt; Settings pro lepsi presnost.</string>
-    <string name="info_usage_live_camera_b2">Pri slabem svetle pouzijte stabilni uchop nebo stativ.</string>
+    <string name="info_usage_photo_heading">Výběr barvy z fotografie</string>
+    <string name="info_usage_photo_p1">Na kartě „%1$s“ klepněte na „%2$s“ a vyberte obrázek. Poté klepněte kamkoli na fotografii a získáte barvu v tomto bodě.</string>
+    <string name="info_usage_photo_b2">Pokud chcete barvu jen prohlédnout, vraťte se tlačítkem Zpět bez uložení.</string>
 
-    <string name="info_usage_photo_heading">Vybrat barvu z fotografie</string>
-    <string name="info_usage_photo_p1">Zvolte Photo Pick, vyberte obrazek z galerie a klepnete kamkoli na fotografii pro odebrani vzorku barvy z daneho bodu.</string>
-    <string name="info_usage_photo_b1">Pred klepnutim fotografii priblizte, abyste oddelili male detaily.</string>
-    <string name="info_usage_photo_b2">Tlacitkem zpet se vratite bez ulozeni, pokud chcete jen zkontrolovat barvu.</string>
+    <string name="info_usage_save_reuse_heading">Ukládání a opakované použití vzorků</string>
+    <string name="info_usage_save_reuse_p1">Během výběru klepnutím na „%1$s“ barvy přidáváte a klepnutím na „%2$s“ je uložíte jako paletu. Chcete-li uložit jednu barvu, otevřete ji a klepněte na srdce. Uložené položky se zobrazí na kartě „%3$s“.</string>
+    <string name="info_usage_save_reuse_b1">Klepnutím na libovolnou uloženou barvu otevřete její podrobnosti a zkopírujete její hodnoty HEX, RGB, HSV nebo HSL.</string>
+    <string name="info_usage_save_reuse_b2">Chcete-li uloženou barvu odebrat, otevřete ji a znovu klepněte na srdce.</string>
 
-    <string name="info_usage_save_reuse_heading">Ulozeni a opakovane pouziti vzorku</string>
-    <string name="info_usage_save_reuse_p1">Po zachyceni barvy klepnete na Save pro ulozeni do palety. Kazdy ulozeny vzorek obsahuje hodnoty HEX, RGB a HSL pro kopirovani.</string>
-    <string name="info_usage_save_reuse_b1">Klepnete na ulozeny vzorek pro kopii HEX kodu nebo otevrite detaily pro dalsi formaty.</string>
-    <string name="info_usage_save_reuse_b2">Dlouhym stiskem nebo akcemi uprav (pokud jsou dostupne) odstranite barvy, ktere uz nepotrebujete.</string>
+    <string name="info_usage_compare_share_heading">Porovnání a kopírování hodnot</string>
+    <string name="info_usage_compare_share_p1">Otevřete barvu a uvidíte její formáty vedle sebe, její kontrast s bílým a černým textem a odpovídající harmonie. Pomocí tlačítek kopírování vložíte hodnoty do svých návrhových nebo vývojových nástrojů.</string>
 
-    <string name="info_usage_compare_share_heading">Porovnani a sdileni hodnot</string>
-    <string name="info_usage_compare_share_p1">Otevrete ulozeny vzorek a porovnejte formaty vedle sebe. Pomoci kopirovat nebo sdilet odeslete hodnoty do svych navrhovych nebo vyvojarskych nastroju.</string>
-
-    <string name="info_usage_organize_heading">Usporadat palety</string>
-    <string name="info_usage_organize_p1">Otevrete kartu Palette a seskupte souvisejici vzorky. Preskupte nebo odeberte polozky, aby paleta zustala zamerena na aktualni projekt.</string>
+    <string name="info_usage_organize_heading">Uspořádání palet</string>
+    <string name="info_usage_organize_p1">Otevřete paletu na kartě „%1$s“ a klepněte na tlačítko úprav. Přetažením změníte pořadí barev, přejetím je odstraníte a můžete přidat název, štítky nebo popis.</string>
 </resources>
 

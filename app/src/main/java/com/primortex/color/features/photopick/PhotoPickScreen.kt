@@ -8,25 +8,21 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBackIosNew
 import androidx.compose.material.icons.outlined.Colorize
 import androidx.compose.material.icons.outlined.PauseCircle
 import androidx.compose.material.icons.outlined.PlayCircle
-import androidx.compose.material3.BottomSheetDefaults
-import androidx.compose.material3.BottomSheetScaffold
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.SheetValue
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberBottomSheetScaffoldState
-import androidx.compose.material3.rememberStandardBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
@@ -49,9 +45,8 @@ import com.primortex.color.R
 import com.primortex.color.app.PickedColor
 import com.primortex.color.i18n.stringResource
 import com.primortex.color.service.ColorDetails
-import com.primortex.color.ui.components.ActiveColorSheet
 import com.primortex.color.ui.components.ColorDetailsBottomSheet
-import com.primortex.color.ui.components.PaletteBar
+import com.primortex.color.ui.components.PickDock
 import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -67,11 +62,6 @@ fun PhotoPickScreen(
     val ctx = LocalContext.current
     var containerWpx by remember { mutableFloatStateOf(0f) }
     var containerHpx by remember { mutableFloatStateOf(0f) }
-    val sheetState = rememberStandardBottomSheetState(
-        initialValue = SheetValue.PartiallyExpanded,
-        skipHiddenState = true
-    )
-    val scaffoldState = rememberBottomSheetScaffoldState(bottomSheetState = sheetState)
     val painter = rememberAsyncImagePainter(
         ImageRequest.Builder(ctx)
             .data(photoUri)
@@ -80,17 +70,20 @@ fun PhotoPickScreen(
     )
     var bitmap by remember { mutableStateOf<Bitmap?>(null) }
 
-    BottomSheetScaffold(
-        scaffoldState = scaffoldState,
-        sheetPeekHeight = 168.dp,
-        sheetContainerColor = MaterialTheme.colorScheme.surface,
-        sheetShape = RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp),
-        sheetDragHandle = { BottomSheetDefaults.DragHandle() },
-        sheetContent = {
-            ActiveColorSheet(
+    Scaffold(
+        containerColor = Color.Black,
+        // The dock sits below the photo, so every part of the photo stays tappable.
+        bottomBar = {
+            PickDock(
+                modifier = Modifier
+                    .navigationBarsPadding()
+                    .padding(horizontal = 14.dp, vertical = 12.dp)
+                    .fillMaxWidth(),
                 picked = uiState.pickedColor,
-                recents = uiState.recents,
-                onTapPick = { pick -> onAction(PhotoPickUiAction.ShowDetails(pick)) }
+                palette = uiState.palette,
+                onOpenDetail = { onOpenColorDetail(uiState.pickedColor) },
+                onAddColor = { onAction(PhotoPickUiAction.AddCurrentToPalette) },
+                onSavePalette = { onAction(PhotoPickUiAction.SavePalette) }
             )
         },
         topBar = {
@@ -179,17 +172,6 @@ fun PhotoPickScreen(
                     }
                 )
             }
-
-            PaletteBar(
-                modifier = Modifier
-                    .align(Alignment.BottomCenter)
-                    .padding(bottom = 20.dp)
-                    .fillMaxWidth()
-                    .padding(horizontal = 14.dp),
-                palette = uiState.palette,
-                onAddColor = { onAction(PhotoPickUiAction.AddCurrentToPalette) },
-                onAddPalette = { onAction(PhotoPickUiAction.SavePalette) }
-            )
         }
     }
 

@@ -1,121 +1,135 @@
 package com.primortex.color.ui.theme
 
+import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 
+// "Color Nook" palette: warm paper ground, cocoa ink. Chrome stays quiet so the
+// user's picked colors carry the screen. Swatches should sit on Paper/Cream mats.
+private val Oat = Color(0xFFF3EADB)
+private val Paper = Color(0xFFFFFDF8)
+private val Cocoa = Color(0xFF3B2A22)
+private val CocoaSoft = Color(0xFF6B5547)
+private val Sand = Color(0xFFE8DCC8)
+private val SandLine = Color(0xFFE0D2BC)
 
-val IOSLightColorScheme = lightColorScheme(
-    primary = Color(0xFF1C1C1E),            // iOS Label
-    onPrimary = Color(0xFFFFFFFF),
+// Dark mirrors the light ladder step for step: ground (Oat/Night), card (Paper/NightCard),
+// fill drawn on a card (Sand/NightFill), hairline (SandLine/NightLine). Each step must stay
+// visibly apart from the one before it, or chips and tags vanish into their card.
+private val Night = Color(0xFF241C19)
+private val NightCard = Color(0xFF3A2D27)
+private val NightFill = Color(0xFF4F3F36)
+private val Cream = Color(0xFFF6EBDD)
+private val CreamSoft = Color(0xFFCDB9A6)
+private val NightLine = Color(0xFF64524A)
 
-    primaryContainer = Color(0xFFE5E5EA),   // light fill
-    onPrimaryContainer = Color(0xFF1C1C1E),
+/** Mascot pastels, also the fills of icon badges. The same in light and dark. */
+val PastelSky = Color(0xFF8ECAE6)
+val PastelButter = Color(0xFFFFD166)
+val PastelSage = Color(0xFFB8D8B8)
+val PastelPink = Color(0xFFFFB3AB)
+val PastelLilac = Color(0xFFC3B1E1)
 
-    inversePrimary = Color(0xFFFFFFFF),
+/** Border drawn around every swatch so colors read true on the warm ground ("sticker" look). */
+val ColorScheme.swatchMat: Color
+    get() = if (background.luminance() < 0.5f) Cream else Paper
 
-    secondary = Color(0xFF3A3A3C),          // Secondary label
-    onSecondary = Color(0xFFFFFFFF),
+/** Cocoa or paper ink, whichever reads on [fill]. Same 0.179 luminance split as WCAG contrast. */
+fun readableInkOn(fill: Color): Color = if (fill.luminance() > 0.179f) Cocoa else Paper
 
-    secondaryContainer = Color(0xFFE9E9EE), // subtle container
-    onSecondaryContainer = Color(0xFF1C1C1E),
+val CozyLightColorScheme = lightColorScheme(
+    primary = Cocoa,
+    onPrimary = Paper,
+    primaryContainer = Color(0xFFEBDCC6),
+    onPrimaryContainer = Cocoa,
+    inversePrimary = Cream,
 
-    tertiary = Color(0xFF8E8E93),           // Tertiary label / separator-ish
-    onTertiary = Color(0xFFFFFFFF),
+    secondary = CocoaSoft,
+    onSecondary = Paper,
+    secondaryContainer = Sand,
+    onSecondaryContainer = Cocoa,
 
-    tertiaryContainer = Color(0xFFF0F0F5),
-    onTertiaryContainer = Color(0xFF1C1C1E),
+    tertiary = Color(0xFFB8482A),
+    onTertiary = Paper,
+    tertiaryContainer = Color(0xFFF7D9CC),
+    onTertiaryContainer = Color(0xFF5A2412),
 
-    background = Color(0xFFF2F2F7),         // iOS System Background (grouped)
-    onBackground = Color(0xFF1C1C1E),
+    background = Oat,
+    onBackground = Cocoa,
+    surface = Oat,
+    onSurface = Cocoa,
+    surfaceVariant = Sand,
+    onSurfaceVariant = CocoaSoft,
+    surfaceTint = Cocoa,
 
-    surface = Color(0xFFFFFFFF),            // cards/sheets
-    onSurface = Color(0xFF1C1C1E),
+    inverseSurface = Cocoa,
+    inverseOnSurface = Oat,
 
-    surfaceVariant = Color(0xFFF2F2F7),     // blend with background
-    onSurfaceVariant = Color(0xFF3A3A3C),
+    error = Color(0xFFB3261E),
+    onError = Paper,
+    errorContainer = Color(0xFFF9DEDC),
+    onErrorContainer = Color(0xFF410E0B),
 
-    surfaceTint = Color(0xFF0A84FF),        // iOS system blue accent
+    outline = Color(0xFF9C8773),
+    outlineVariant = SandLine,
+    scrim = Color(0x99241C19),
 
-    inverseSurface = Color(0xFF1C1C1E),
-    inverseOnSurface = Color(0xFFF2F2F7),
-
-    error = Color(0xFFFF3B30),              // iOS System Red (approx)
-    onError = Color(0xFFFFFFFF),
-
-    errorContainer = Color(0xFFFFE5E3),
-    onErrorContainer = Color(0xFF1C1C1E),
-
-    outline = Color(0xFFD1D1D6),            // iOS Separator
-    outlineVariant = Color(0xFFE5E5EA),     // subtle separator / outline
-
-    scrim = Color(0x66000000),
-
-    // Material3 surface tonal steps (approx, iOS-like)
-    surfaceBright = Color(0xFFFFFFFF),
-    surfaceDim = Color(0xFFEFEFF4),
-
-    surfaceContainer = Color(0xFFFFFFFF),
-    surfaceContainerHigh = Color(0xFFFAFAFC),
-    surfaceContainerHighest = Color(0xFFF6F6FA),
-    surfaceContainerLow = Color(0xFFFFFFFF),
-    surfaceContainerLowest = Color(0xFFFDFDFF),
+    surfaceBright = Paper,
+    surfaceDim = Color(0xFFE6DAC6),
+    surfaceContainerLowest = Paper,
+    surfaceContainerLow = Paper,
+    surfaceContainer = Color(0xFFFBF5EA),
+    surfaceContainerHigh = Color(0xFFF7EFE2),
+    surfaceContainerHighest = Paper,
 )
 
-val IOSDarkColorScheme = darkColorScheme(
-    primary = Color(0xFFE5E5EA),            // iOS Label (dark)
-    onPrimary = Color(0xFF000000),
+val CozyDarkColorScheme = darkColorScheme(
+    primary = Cream,
+    onPrimary = Night,
+    primaryContainer = NightFill,
+    onPrimaryContainer = Cream,
+    inversePrimary = Cocoa,
 
-    primaryContainer = Color(0xFF2C2C2E),   // iOS secondary surface
-    onPrimaryContainer = Color(0xFFE5E5EA),
+    secondary = CreamSoft,
+    onSecondary = Night,
+    secondaryContainer = NightFill,
+    onSecondaryContainer = Cream,
 
-    inversePrimary = Color(0xFF1C1C1E),
+    tertiary = Color(0xFFF08A66),
+    onTertiary = Color(0xFF3A1608),
+    // Dusty clay, the night version of the light theme's peach: tinted, not saturated.
+    tertiaryContainer = Color(0xFF5E3D32),
+    onTertiaryContainer = Color(0xFFFBD9CC),
 
-    secondary = Color(0xFFAEAEB2),          // secondary label
-    onSecondary = Color(0xFF000000),
+    background = Night,
+    onBackground = Cream,
+    surface = Night,
+    onSurface = Cream,
+    surfaceVariant = NightFill,
+    onSurfaceVariant = CreamSoft,
+    surfaceTint = Cream,
 
-    secondaryContainer = Color(0xFF1C1C1E), // primary surface layer
-    onSecondaryContainer = Color(0xFFE5E5EA),
+    inverseSurface = Cream,
+    inverseOnSurface = Night,
 
-    tertiary = Color(0xFF8E8E93),
-    onTertiary = Color(0xFF000000),
+    error = Color(0xFFF2B8B5),
+    onError = Color(0xFF601410),
+    errorContainer = Color(0xFF8C1D18),
+    onErrorContainer = Color(0xFFF9DEDC),
 
-    tertiaryContainer = Color(0xFF2C2C2E),
-    onTertiaryContainer = Color(0xFFE5E5EA),
+    outline = Color(0xFF9A8676),
+    outlineVariant = NightLine,
+    scrim = Color(0xB3000000),
 
-    background = Color(0xFF000000),         // iOS system background dark
-    onBackground = Color(0xFFE5E5EA),
-
-    surface = Color(0xFF1C1C1E),            // cards/sheets in dark
-    onSurface = Color(0xFFE5E5EA),
-
-    surfaceVariant = Color(0xFF2C2C2E),
-    onSurfaceVariant = Color(0xFFAEAEB2),
-
-    surfaceTint = Color(0xFF0A84FF),        // iOS system blue accent
-
-    inverseSurface = Color(0xFFF2F2F7),
-    inverseOnSurface = Color(0xFF1C1C1E),
-
-    error = Color(0xFFFF453A),              // iOS red (dark mode variant-ish)
-    onError = Color(0xFF000000),
-
-    errorContainer = Color(0xFF3A0D0B),
-    onErrorContainer = Color(0xFFFFB4AE),
-
-    outline = Color(0xFF3A3A3C),            // separator dark
-    outlineVariant = Color(0xFF2C2C2E),
-
-    scrim = Color(0x99000000),
-
-    // tonal surface steps (layering)
-    surfaceBright = Color(0xFF2C2C2E),
-    surfaceDim = Color(0xFF000000),
-
-    surfaceContainer = Color(0xFF1C1C1E),
-    surfaceContainerHigh = Color(0xFF2C2C2E),
-    surfaceContainerHighest = Color(0xFF3A3A3C),
-    surfaceContainerLow = Color(0xFF161618),
-    surfaceContainerLowest = Color(0xFF0B0B0C),
+    surfaceBright = NightFill,
+    surfaceDim = Color(0xFF1E1714),
+    // The app uses surfaceContainerLowest as its card color (Paper in light), so in dark
+    // it must be lighter than the ground, not darker as the Material default would be.
+    surfaceContainerLowest = NightCard,
+    surfaceContainerLow = Color(0xFF2E2420),
+    surfaceContainer = Color(0xFF332823),
+    surfaceContainerHigh = NightCard,
+    surfaceContainerHighest = NightCard,
 )
-

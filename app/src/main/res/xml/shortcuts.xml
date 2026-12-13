@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher shortcuts. The actions are read in LaunchRequest.kt. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="live_camera"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_camera"
+        android:shortcutShortLabel="@string/live_picking">
+        <intent
+            android:action="com.primortex.color.action.LIVE_CAMERA"
+            android:targetPackage="com.primortex.color"
+            android:targetClass="com.primortex.color.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="saved_colors"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_saved"
+        android:shortcutShortLabel="@string/saved_colors">
+        <intent
+            android:action="com.primortex.color.action.SAVED_COLORS"
+            android:targetPackage="com.primortex.color"
+            android:targetClass="com.primortex.color.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="color_slider"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_slider"
+        android:shortcutShortLabel="@string/color_slider">
+        <intent
+            android:action="com.primortex.color.action.COLOR_SLIDER"
+            android:targetPackage="com.primortex.color"
+            android:targetClass="com.primortex.color.MainActivity" />
+    </shortcut>
+</shortcuts>

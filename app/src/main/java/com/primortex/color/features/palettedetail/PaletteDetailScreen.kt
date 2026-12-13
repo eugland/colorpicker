@@ -3,7 +3,6 @@ package com.primortex.color.features.palettedetail
 import android.util.Log
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGesturesAfterLongPress
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -11,6 +10,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -23,14 +23,16 @@ import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.outlined.Check
+import androidx.compose.material.icons.outlined.ChevronRight
 import androidx.compose.material.icons.outlined.Close
 import androidx.compose.material.icons.outlined.Code
 import androidx.compose.material.icons.outlined.ContentCopy
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.DeleteForever
 import androidx.compose.material.icons.outlined.Edit
-import androidx.compose.material.icons.outlined.Favorite
 import androidx.compose.material.icons.outlined.FavoriteBorder
+import androidx.compose.material.icons.outlined.TableChart
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -39,6 +41,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedIconButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.SwipeToDismissBox
@@ -58,14 +61,12 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.AnnotatedString
-import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
@@ -79,9 +80,10 @@ import com.primortex.color.i18n.stringResource
 import com.primortex.color.service.PaletteSelectionStore
 import com.primortex.color.service.PaletteService
 import com.primortex.color.service.argbToHex
-import com.primortex.color.service.rgbDistSq
+import com.primortex.color.service.argbToRgb
 import com.primortex.color.ui.LocalSnackbarController
 import com.primortex.color.ui.TestTags
+import com.primortex.color.ui.components.ColorBuddy
 import com.primortex.color.ui.components.ScreenScaffold
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.SharingStarted
@@ -234,13 +236,10 @@ fun PaletteDetailScreen(
     }
 
     val listState = rememberLazyListState()
-    val colorItemStartIndex = 3
+    val colorItemStartIndex = 2
     val dragState = rememberDragReorderState(listState, colorItemStartIndex) { from, to ->
         editableColors.move(from, to)
     }
-
-    val gradientColors =
-        remember(editableColors.toList()) { smoothGradient(editableColors.toList()) }
 
     val resetEditingState = {
         paletteSnapshot?.let {
@@ -275,11 +274,8 @@ fun PaletteDetailScreen(
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             item {
-                PaletteGradientPreview(colors = gradientColors)
-            }
-
-            item {
                 PaletteHeader(
+                    colors = editableColors,
                     isEditing = editorState.isEditing,
                     name = editorState.name,
                     tagsInput = editorState.tagsInput,
@@ -330,6 +326,19 @@ fun PaletteDetailScreen(
                         }
                         clipboard.setText(AnnotatedString(css))
                         snackbarController.showMessage(R.string.exported_css)
+                    },
+                    onExportCsv = {
+                        val csv = buildString {
+                            append("name,hex,r,g,b")
+                            editableColors.forEach { color ->
+                                val rgb = argbToRgb(color.argb)
+                                val name = color.name.replace("\"", "\"\"")
+                                append('\n')
+                                append("\"$name\",${argbToHex(color.argb)},${rgb.r},${rgb.g},${rgb.b}")
+                            }
+                        }
+                        clipboard.setText(AnnotatedString(csv))
+                        snackbarController.showMessage(R.string.exported_csv)
                     },
                     onDelete = {
                         viewModel.delete(paletteSnapshot.id)
@@ -405,8 +414,7 @@ fun PaletteDetailScreen(
                         Box(
                             modifier = Modifier
                                 .fillMaxSize()
-                                .padding(8.dp)
-                                .clip(MaterialTheme.shapes.medium)
+                                .clip(MaterialTheme.shapes.large)
                                 .background(targetColor),
                             contentAlignment = Alignment.CenterEnd
                         ) {
@@ -468,61 +476,29 @@ private fun paletteDetailEditorUiStateSaver() = listSaver(
     }
 )
 
-private fun smoothGradient(colors: List<PickedColor>): List<Color> {
-    if (colors.isEmpty()) return emptyList()
-
-    val remaining = colors.toMutableList()
-    val ordered = mutableListOf<PickedColor>()
-
-    val start = remaining.minByOrNull { candidate ->
-        remaining.sumOf { rgbDistSq(candidate.argb, it.argb).toLong() }
-    } ?: return emptyList()
-
-    ordered.add(start)
-    remaining.remove(start)
-
-    var current = start
-    while (remaining.isNotEmpty()) {
-        val next = remaining.minByOrNull { rgbDistSq(current.argb, it.argb) } ?: break
-        ordered.add(next)
-        remaining.remove(next)
-        current = next
-    }
-
-    return ordered.map { color -> Color(color.argb) }
-}
-
-
+/** The palette as paint chips: one hard-edged block per color, in palette order. */
 @Composable
-private fun PaletteGradientPreview(colors: List<Color>) {
-    val resolvedColors = if (colors.isNotEmpty()) {
-        colors
-    } else {
-        listOf(
-            MaterialTheme.colorScheme.surfaceVariant,
-            MaterialTheme.colorScheme.surface
-        )
-    }
-
-    val brush = if (resolvedColors.size == 1) {
-        SolidColor(resolvedColors.first())
-    } else {
-        Brush.horizontalGradient(resolvedColors)
-    }
-
-    Surface(
-        modifier = Modifier
+private fun PaletteStrip(colors: List<PickedColor>) {
+    Row(
+        Modifier
             .fillMaxWidth()
-            .height(140.dp),
-        tonalElevation = 4.dp,
-        shape = MaterialTheme.shapes.large
+            .height(128.dp)
+            .background(MaterialTheme.colorScheme.surfaceVariant)
     ) {
-        Box(Modifier.background(brush))
+        colors.forEach { color ->
+            Box(
+                Modifier
+                    .weight(1f)
+                    .fillMaxHeight()
+                    .background(Color(color.argb))
+            )
+        }
     }
 }
 
 @Composable
 private fun PaletteHeader(
+    colors: List<PickedColor>,
     isEditing: Boolean,
     name: String,
     tagsInput: String,
@@ -536,10 +512,22 @@ private fun PaletteHeader(
     onToggleFavorite: () -> Unit,
     onCopyAll: () -> Unit,
     onExportCss: () -> Unit,
+    onExportCsv: () -> Unit,
     onDelete: () -> Unit,
     onCancelEdit: () -> Unit,
 ) {
-    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    Surface(
+        modifier = Modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.extraLarge,
+        color = MaterialTheme.colorScheme.surfaceContainerLowest,
+        shadowElevation = 1.dp
+    ) {
+        Column {
+        PaletteStrip(colors)
+        Column(
+            modifier = Modifier.padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
         if (isEditing) {
             OutlinedTextField(
                 value = name,
@@ -587,9 +575,12 @@ private fun PaletteHeader(
             onToggleFavorite = onToggleFavorite,
             onCopyAll = onCopyAll,
             onExportCss = onExportCss,
+            onExportCsv = onExportCsv,
             onDelete = onDelete,
             onCancelEdit = onCancelEdit
         )
+        }
+        }
     }
 }
 
@@ -601,12 +592,14 @@ private fun ActionRow(
     onToggleFavorite: () -> Unit,
     onCopyAll: () -> Unit,
     onExportCss: () -> Unit,
+    onExportCsv: () -> Unit,
     onDelete: () -> Unit,
     onCancelEdit: () -> Unit,
 ) {
     var copyMenuExpanded by remember { mutableStateOf(false) }
 
     Row(
+        modifier = Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
@@ -632,32 +625,33 @@ private fun ActionRow(
             }
         }
 
-        OutlinedButton(onClick = onToggleEdit) {
-            Icon(
-                imageVector = if (isEditing) Icons.Outlined.Favorite else Icons.Outlined.Edit,
-                contentDescription = null
-            )
-            Spacer(Modifier.width(8.dp))
-            Text(if (isEditing) stringResource(R.string.save_changes) else stringResource(R.string.edit_palette))
-        }
-
         if (isEditing) {
+            Button(onClick = onToggleEdit) {
+                Icon(Icons.Outlined.Check, contentDescription = null)
+                Spacer(Modifier.width(8.dp))
+                Text(stringResource(R.string.save_changes))
+            }
             OutlinedButton(onClick = onCancelEdit) {
-                Icon(
-                    imageVector = Icons.Outlined.Close,
-                    contentDescription = null
-                )
+                Icon(Icons.Outlined.Close, contentDescription = null)
                 Spacer(Modifier.width(8.dp))
                 Text(stringResource(R.string.cancel))
             }
         }
 
         if (!isEditing) {
+            Spacer(Modifier.weight(1f))
+            OutlinedIconButton(onClick = onToggleEdit) {
+                Icon(
+                    Icons.Outlined.Edit,
+                    contentDescription = stringResource(R.string.edit_palette)
+                )
+            }
             Box {
-                OutlinedButton(onClick = { copyMenuExpanded = true }) {
-                    Icon(Icons.Outlined.ContentCopy, contentDescription = null)
-                    Spacer(Modifier.width(8.dp))
-                    Text(stringResource(R.string.copy))
+                OutlinedIconButton(onClick = { copyMenuExpanded = true }) {
+                    Icon(
+                        Icons.Outlined.ContentCopy,
+                        contentDescription = stringResource(R.string.copy)
+                    )
                 }
 
                 DropdownMenu(
@@ -685,6 +679,14 @@ private fun ActionRow(
                             onExportCss()
                         }
                     )
+                    DropdownMenuItem(
+                        text = { Text(stringResource(R.string.export_csv)) },
+                        leadingIcon = { Icon(Icons.Outlined.TableChart, contentDescription = null) },
+                        onClick = {
+                            copyMenuExpanded = false
+                            onExportCsv()
+                        }
+                    )
                 }
             }
         }
@@ -705,48 +707,43 @@ private fun PaletteColorCard(
     onDragEnd: () -> Unit,
 ) {
     Surface(
-        modifier = modifier
-            .fillMaxWidth()
-            .clickable(enabled = !isEditing) { onClick() },
-        tonalElevation = if (isDragging) 8.dp else 2.dp,
-        shape = MaterialTheme.shapes.medium
+        onClick = onClick,
+        enabled = !isEditing,
+        modifier = modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.large,
+        color = MaterialTheme.colorScheme.surfaceContainerLowest,
+        shadowElevation = if (isDragging) 8.dp else 1.dp
     ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(12.dp),
+                .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
+            horizontalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            Box(
-                modifier = Modifier
-                    .size(64.dp)
-                    .background(Color(color.argb), shape = MaterialTheme.shapes.small)
-            )
+            ColorBuddy(argb = color.argb, size = 52.dp)
 
             Column(Modifier.weight(1f)) {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Column(Modifier.weight(1f)) {
-                        Text(
-                            color.name,
-                            style = MaterialTheme.typography.titleMedium,
-                            fontWeight = FontWeight.Bold
-                        )
-                        Text(argbToHex(color.argb), style = MaterialTheme.typography.bodyMedium)
-                    }
-                    if (!isEditing) {
-                        Spacer(Modifier.width(12.dp))
-                        Text(
-                            text = stringResource(R.string.view_more_indicator),
-                            style = MaterialTheme.typography.labelLarge,
-                            color = MaterialTheme.colorScheme.primary
-                        )
-                    }
-                }
+                Text(
+                    color.name,
+                    style = MaterialTheme.typography.titleMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+                Text(
+                    argbToHex(color.argb),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+
+            if (!isEditing) {
+                Icon(
+                    imageVector = Icons.Outlined.ChevronRight,
+                    contentDescription = stringResource(R.string.more_details),
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.size(20.dp)
+                )
             }
 
             if (isEditing) {

@@ -1,0 +1,1 @@
+Rozpoznaj kolory aparatem lub ze zdjęć. Nazwa koloru, HEX, RGB. Zapis palet.

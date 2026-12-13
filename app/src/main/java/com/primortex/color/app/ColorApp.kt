@@ -1,5 +1,8 @@
 package com.primortex.color.app
 
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.graphics.luminance
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
@@ -9,14 +12,8 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Colorize
-import androidx.compose.material.icons.filled.Explore
 import androidx.compose.material.icons.filled.Palette
-import androidx.compose.material3.Icon
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SnackbarHost
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -24,7 +21,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.IntOffset
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -56,6 +52,9 @@ import com.primortex.color.info.InfoContent
 import com.primortex.color.service.SettingsService
 import com.primortex.color.ui.LocalSnackbarController
 import com.primortex.color.ui.TestTags
+import com.primortex.color.ui.components.CozyTab
+import com.primortex.color.ui.components.CozyTabBar
+import com.primortex.color.ui.components.CozyToastHost
 import com.primortex.color.ui.rememberSnackbarController
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
@@ -64,7 +63,10 @@ import kotlinx.coroutines.flow.map
 @Composable
 fun ColorApp(
     settingsService: SettingsService,
+    launchRequest: LaunchRequest? = null,
+    onLaunchRequestHandled: () -> Unit = {},
     onLanguageChanged: () -> Unit = {},
+    onBarIconStyle: (dark: Boolean) -> Unit = {},
     onScreenViewed: (String, String) -> Unit
 ) {
     val nav = rememberNavController()
@@ -74,18 +76,32 @@ fun ColorApp(
     val anim = tween<IntOffset>(220)
     val snackbarController = rememberSnackbarController()
 
-    val selectedRoot = when {
-        route.startsWith(Routes.Tab.PALETTE) -> Routes.Tab.PALETTE
-        route.startsWith(Routes.Tab.CAMERA) -> Routes.Tab.CAMERA
-        route.startsWith(Routes.Tab.EXPLORE) -> Routes.Tab.EXPLORE
-        route.startsWith(Routes.Tool.SLIDER) -> Routes.Tab.CAMERA
-        else -> route
-    }
+    val showBottomBar = route.startsWith("tab/")
 
-    val showBottomBar = route.startsWith("tab/") || route.startsWith(Routes.Tool.SLIDER)
+    // Status bar icons: dark on the light theme, light on the dark theme and over the
+    // full-screen camera views, which are always black behind the status bar.
+    val overCamera = route.startsWith("cam/") || route.startsWith(Routes.Tool.COLOR_BLIND)
+    val darkBarIcons = !overCamera && MaterialTheme.colorScheme.background.luminance() > 0.5f
+    SideEffect { onBarIconStyle(darkBarIcons) }
+    // Labels reuse existing translated strings until dedicated tab names are localized.
+    val tabs = listOf(
+        CozyTab(Routes.Tab.PALETTE, stringResource(R.string.my_colors), Icons.Filled.Palette, TestTags.TAB_PALETTE),
+        CozyTab(Routes.Tab.CAMERA, stringResource(R.string.camera), Icons.Filled.Colorize, TestTags.TAB_CAMERA)
+    )
     val context = LocalContext.current
     val activityName = remember(context) {
         context.findActivity()?.javaClass?.simpleName ?: "MainActivity"
+    }
+
+    LaunchedEffect(launchRequest) {
+        when (launchRequest) {
+            is LaunchRequest.Photo -> navigator.openPhotoPick(launchRequest.uri)
+            LaunchRequest.LiveCamera -> navigator.openLiveCamera()
+            LaunchRequest.SavedColors -> navigator.openSavedColors()
+            LaunchRequest.ColorSlider -> navigator.openColorSlider()
+            null -> return@LaunchedEffect
+        }
+        onLaunchRequestHandled()
     }
 
     LaunchedEffect(nav, activityName) {
@@ -102,48 +118,18 @@ fun ColorApp(
 
     CompositionLocalProvider(LocalSnackbarController provides snackbarController) {
         Scaffold(
-            snackbarHost = { SnackbarHost(snackbarController.hostState) },
             bottomBar = {
                 if (showBottomBar) {
-                    NavigationBar {
-                        NavigationBarItem(
-                            selected = selectedRoot == Routes.Tab.PALETTE,
-                            onClick = { navigator.openPaletteTab() },
-                            modifier = Modifier.testTag(TestTags.TAB_PALETTE),
-                            icon = {
-                                Icon(
-                                    Icons.Filled.Palette,
-                                    contentDescription = stringResource(R.string.palette)
-                                )
-                            },
-
-                            label = { Text(stringResource(R.string.palette)) }
-                        )
-                        NavigationBarItem(
-                            selected = selectedRoot == Routes.Tab.CAMERA,
-                            onClick = { navigator.openCameraTab() },
-                            modifier = Modifier.testTag(TestTags.TAB_CAMERA),
-                            icon = {
-                                Icon(
-                                    Icons.Filled.Colorize,
-                                    contentDescription = stringResource(R.string.camera)
-                                )
-                            },
-                            label = { Text(stringResource(R.string.camera)) }
-                        )
-                        NavigationBarItem(
-                            selected = selectedRoot == Routes.Tab.EXPLORE,
-                            onClick = { navigator.openExploreTab() },
-                            modifier = Modifier.testTag(TestTags.TAB_EXPLORE),
-                            icon = {
-                                Icon(
-                                    Icons.Filled.Explore,
-                                    contentDescription = stringResource(R.string.explore)
-                                )
-                            },
-                            label = { Text(stringResource(R.string.explore)) }
-                        )
-                    }
+                    CozyTabBar(
+                        tabs = tabs,
+                        selectedRoute = route,
+                        onSelect = { tab ->
+                            when (tab.route) {
+                                Routes.Tab.CAMERA -> navigator.openCameraTab()
+                                else -> navigator.openPaletteTab()
+                            }
+                        }
+                    )
                 }
             }
         ) { inner ->
@@ -183,13 +169,32 @@ fun ColorApp(
                         innerPadding = inner,
                         onOpenLiveCameraPicker = { navigator.openLiveCamera() },
                         onOpenColorSlider = { navigator.openColorSlider() },
-                        onOpenColorBlindEnhancer = { navigator.openColorBlindEnhancer("enhance") },
+                        onOpenColorBlindEnhancer = { navigator.openColorBlindEnhancer() },
                         onPickFromAlbum = { uriString -> navigator.openPhotoPick(uriString) }
+                    )
+                }
+                composable(Routes.Camera.LIVE) {
+                    LiveCameraRoute(
+                        onBack = { navigator.back() },
+                        onOpenPalette = { id, edit -> navigator.openPaletteDetail(id, edit) },
+                        onOpenColorDetail = { pick ->
+                            navigator.openColorDetail(pick.argb, pick.name)
+                        }
+                    )
+                }
+                composable(Routes.Tool.SLIDER) {
+                    ColorSliderRoute(
+                        innerPadding = inner,
+                        onBack = { navigator.back() },
+                        onOpenColorDetail = { pick ->
+                            navigator.openColorDetail(pick.argb, pick.name)
+                        }
                     )
                 }
                 composable(Routes.Tab.PALETTE) {
                     PaletteRoute(
                         innerPadding = inner,
+                        onOpenSettings = { navigator.openSettings() },
                         onOpenPalette = { paletteId -> navigator.openPaletteDetail(paletteId) },
                         onOpenLiveCameraPicker = { navigator.openLiveCamera() },
                         onOpenRecentColors = { navigator.openRecentColors() },
@@ -203,9 +208,10 @@ fun ColorApp(
                         }
                     )
                 }
-                composable(Routes.Tab.EXPLORE) {
+                composable(Routes.Settings.HOME) {
                     ExploreRoute(
                         innerPadding = inner,
+                        onBack = { navigator.back() },
                         onNavigate = { destination ->
                             when (destination) {
                                 ExploreDestination.LanguageSettings -> navigator.openLanguageSettings()
@@ -219,28 +225,15 @@ fun ColorApp(
                         }
                     )
                 }
-                composable(Routes.Camera.LIVE) {
-                    LiveCameraRoute(
-                        onBack = { navigator.back() },
-                        onOpenPalette = { id, edit -> navigator.openPaletteDetail(id, edit) },
-                        onOpenColorDetail = { pick ->
-                            navigator.openColorDetail(
-                                pick.argb,
-                                pick.name
-                            )
-                        }
-                    )
-                }
                 composable(
                     route = Routes.Camera.PHOTO_PICK_ROUTE,
                     arguments = listOf(navArgument("uri") {
                         type = NavType.StringType; defaultValue = ""
                     })
                 ) { backStackEntry ->
-                    val uri = java.net.URLDecoder.decode(
-                        backStackEntry.arguments?.getString("uri") ?: "",
-                        "UTF-8"
-                    )
+                    // Navigation already decodes the argument. A second decode breaks a URI
+                    // that has percent-escapes of its own, such as one shared from Google Photos.
+                    val uri = backStackEntry.arguments?.getString("uri") ?: ""
                     PhotoPickRoute(
                         photoUri = uri,
                         onBack = { navigator.back() },
@@ -294,18 +287,6 @@ fun ColorApp(
                     )
                 }
 
-                composable(Routes.Tool.SLIDER) {
-                    ColorSliderRoute(
-                        innerPadding = inner,
-                        onBack = { navigator.back() },
-                        onOpenColorDetail = { pick ->
-                            navigator.openColorDetail(
-                                pick.argb,
-                                pick.name
-                            )
-                        }
-                    )
-                }
                 composable(
                     route = Routes.Tool.COLOR_BLIND_ROUTE,
                     arguments = listOf(
@@ -353,7 +334,7 @@ fun ColorApp(
 
                 composable(Routes.Info.COPYRIGHT) {
                     InfoDetailScreen(
-                        title = stringResource(R.string.copyright_notice),
+                        titleRes = R.string.copyright_notice,
                         innerPadding = inner,
                         onBack = { navigator.back() },
                         sections = InfoContent.copyrightSections()
@@ -362,7 +343,7 @@ fun ColorApp(
 
                 composable(Routes.Info.PRIVACY) {
                     InfoDetailScreen(
-                        title = stringResource(R.string.privacy_statement),
+                        titleRes = R.string.privacy_statement,
                         innerPadding = inner,
                         onBack = { navigator.back() },
                         sections = InfoContent.privacySections()
@@ -371,7 +352,7 @@ fun ColorApp(
 
                 composable(Routes.Info.TERMS) {
                     InfoDetailScreen(
-                        title = stringResource(R.string.terms_of_service),
+                        titleRes = R.string.terms_of_service,
                         innerPadding = inner,
                         onBack = { navigator.back() },
                         sections = InfoContent.termsSections()
@@ -380,7 +361,7 @@ fun ColorApp(
 
                 composable(Routes.Info.USAGE) {
                     InfoDetailScreen(
-                        title = stringResource(R.string.usage_guide),
+                        titleRes = R.string.usage_guide,
                         innerPadding = inner,
                         onBack = { navigator.back() },
                         sections = InfoContent.usageSections()
@@ -412,6 +393,7 @@ fun ColorApp(
                 }
             }
         }
+        CozyToastHost(snackbarController.hostState)
     }
 }
 
@@ -420,12 +402,12 @@ private fun screenNameForRoute(route: String): String? {
     return when (baseRoute) {
         Routes.Tab.PALETTE -> "PaletteScreen"
         Routes.Tab.CAMERA -> "CameraScreen"
-        Routes.Tab.EXPLORE -> "ExploreScreen"
         Routes.Camera.LIVE -> "LiveCameraScreen"
+        Routes.Tool.SLIDER -> "ColorSliderScreen"
+        Routes.Settings.HOME -> "ExploreScreen"
         Routes.Camera.PHOTO_PICK_ROUTE.substringBefore("?") -> "PhotoPickScreen"
         Routes.Detail.COLOR -> "ColorDetailsScreen"
         Routes.Detail.PALETTE -> "PaletteDetailScreen"
-        Routes.Tool.SLIDER -> "ColorSliderScreen"
         Routes.Tool.COLOR_BLIND -> "ColorBlindEnhancerScreen"
         Routes.List.SWATCH -> "SwatchListScreen"
         Routes.List.PALETTE -> "PaletteListScreen"

@@ -1,84 +1,76 @@
 ﻿<resources>
-    <string name="info_copyright_ownership_heading">Agande</string>
-    <string name="info_copyright_ownership_p1">&#169; 2025 Primortex. Alla rattigheter forbehallna. Color Picker, inklusive namn, logotyp, UI och appresurser, ags av Primortex och far inte ateranvandas utan skriftligt tillstand.</string>
+    <string name="info_copyright_ownership_heading">Äganderätt</string>
+    <string name="info_copyright_ownership_p1">© 2025 Primortex. Alla rättigheter förbehållna. Color Picker, inklusive namn, logotyp, användargränssnitt och appens resurser, ägs av Primortex och får inte återanvändas utan skriftligt tillstånd.</string>
 
-    <string name="info_copyright_third_party_heading">Tredjepartskomponenter</string>
-    <string name="info_copyright_third_party_p1">Color Picker ar byggd med open-source-teknik. Vi erkanner och foljer licenserna for varje bibliotek vi anvander.</string>
-    <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 for UI-komponenter</string>
-    <string name="info_copyright_third_party_b2">CameraX for kameraintegration</string>
-    <string name="info_copyright_third_party_b3">Coil for bildinlasning</string>
-    <string name="info_copyright_third_party_b4">Ktor for lattviktsnatverk</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose och Accompanist Navigation Animation for navigering i appen</string>
+    <string name="info_copyright_third_party_heading">Komponenter från tredje part</string>
+    <string name="info_copyright_third_party_p1">Color Picker är byggd med öppen källkod-teknik. Vi erkänner och följer licenserna för varje bibliotek vi använder.</string>
+    <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 för UI-komponenter</string>
+    <string name="info_copyright_third_party_b2">CameraX för kameraintegration</string>
+    <string name="info_copyright_third_party_b3">Coil för bildinläsning</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics för användningsstatistik</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose för navigering i appen</string>
+    <string name="info_copyright_third_party_b6">Typsnitten Fredoka och Nunito, under SIL Open Font License</string>
 
-    <string name="info_copyright_license_notes_heading">Licensinformation</string>
-    <string name="info_copyright_license_notes_p1">Alla tredjepartsbibliotek tillhor respektive agare. Originallicenserna bevaras och anges for detaljerad granskning.</string>
+    <string name="info_copyright_license_notes_heading">Licensanmärkningar</string>
+    <string name="info_copyright_license_notes_p1">Alla bibliotek från tredje part förblir deras respektive ägares egendom. Deras ursprungliga licenser bevaras och anges, så att du kan granska dem i detalj.</string>
 
-    <string name="info_privacy_on_device_heading">Bearbetning pa enheten</string>
-    <string name="info_privacy_on_device_p1">Fargsampling sker lokalt. Kameraforhandsvisning och valda bilder analyseras endast for att hamta fargvarden och skickas inte till vara servrar.</string>
+    <string name="info_privacy_on_device_heading">Behandling på enheten</string>
+    <string name="info_privacy_on_device_p1">Färgsamplingen sker lokalt. Kameraförhandsvisningar och valda foton analyseras bara för att utvinna färgvärden och skickas inte till våra servrar.</string>
 
-    <string name="info_privacy_permissions_heading">Behorigheter och data</string>
-    <string name="info_privacy_permissions_p1">Appen begar bara tillgang till funktioner som behovs for fargval, som kamera och fotobibliotek. Du kan nar som helst aterkalla dessa behorigheter i enhetens installningar.</string>
-    <string name="info_privacy_permissions_b1">Kameratillgang anvands for live-sampling och spelas aldrig in eller lagras av oss.</string>
-    <string name="info_privacy_permissions_b2">Fototillgang anvands endast nar du valjer en bild att sampla.</string>
+    <string name="info_privacy_permissions_heading">Behörigheter och data</string>
+    <string name="info_privacy_permissions_p1">Appen begär bara åtkomst till funktioner som behövs för färgval, till exempel kameran och fotobiblioteket. Du kan när som helst återkalla dessa behörigheter i enhetens inställningar.</string>
+    <string name="info_privacy_permissions_b1">Kameraåtkomst används för live-sampling och spelas aldrig in eller lagras av oss.</string>
+    <string name="info_privacy_permissions_b2">Fotoåtkomst används bara när du väljer en bild att sampla.</string>
 
-    <string name="info_privacy_network_heading">Natverksanvandning</string>
-    <string name="info_privacy_network_p1">Natverksanrop ar begransade till valfria stoddata som palettnamn eller anvandningsguider. Inga personliga bilder eller kamerabilder laddas upp.</string>
-    <string name="info_privacy_network_b1">Om du foredrar en helt offline-upplevelse kan du stanga av natverkstillgang pa systemniva.</string>
+    <string name="info_privacy_network_heading">Nätverksanvändning</string>
+    <string name="info_privacy_network_p1">Appen använder Google Analytics for Firebase för att ta reda på hur den används. Den skickar användningshändelser till Google: skärmar du öppnar, värdena och namnen på färger du väljer eller sparar samt namnen och storlekarna på paletter du skapar. Google tar också emot enhetsuppgifter som modell, systemversion, språk och land, samt app- och annonsidentifierare. Foton och kamerabilder laddas aldrig upp.</string>
+    <string name="info_privacy_network_b1">Åtgärderna för feedback, betyg och delning öppnar din e-postapp, Google Play eller en app som du väljer. Dessa tjänster följer sina egna integritetspolicyer.</string>
 
-    <string name="info_privacy_retention_heading">Datalagring</string>
-    <string name="info_privacy_retention_p1">Sparade farger och paletter stannar pa din enhet tills du tar bort dem. Att rensa appdata eller avinstallera appen tar bort sparade objekt.</string>
+    <string name="info_privacy_retention_heading">Lagring av data</string>
+    <string name="info_privacy_retention_p1">Sparade färger och paletter finns kvar på din enhet tills du tar bort dem. Om du rensar appdata eller avinstallerar appen tas dina sparade objekt bort.</string>
 
     <string name="info_privacy_contact_heading">Kontakt och feedback</string>
-    <string name="info_privacy_contact_p1">Om du kontaktar support anvander vi endast informationen du lamnar for att svara pa din forfragan.</string>
+    <string name="info_privacy_contact_p1">Feedback skickas som ett e-postmeddelande från din egen e-postapp. Utkastet innehåller din appversion, Android-version och enhetsmodell, och du kan ta bort dessa uppgifter innan du skickar. Vi använder det du skickar endast för att svara på din förfrågan.</string>
 
-    <string name="info_terms_acceptance_heading">Godkannande av villkor</string>
-    <string name="info_terms_acceptance_p1">Genom att anvanda Color Picker godkanner du dessa anvandarvillkor. Om du inte godkanner dem ska du sluta anvanda appen.</string>
+    <string name="info_terms_acceptance_heading">Godkännande av villkor</string>
+    <string name="info_terms_acceptance_p1">Genom att använda Color Picker godkänner du dessa användarvillkor. Om du inte godkänner dem, sluta använda appen.</string>
 
-    <string name="info_terms_usage_heading">Anvandning av appen</string>
-    <string name="info_terms_usage_p1">Color Picker tillhandahalls for personlig och professionell fargreferens. Du ansvarar for hur du anvander appen och resultaten av dina fargval.</string>
-    <string name="info_terms_usage_b1">Anvand inte appen pa satt som bryter mot gallande lagar eller regler.</string>
-    <string name="info_terms_usage_b2">Forsok inte reverse-engineera, manipulera eller missbruka appens tjanster.</string>
+    <string name="info_terms_usage_heading">Användning av appen</string>
+    <string name="info_terms_usage_p1">Color Picker tillhandahålls för personlig och professionell färgreferens. Du ansvarar för hur du använder appen och för eventuella resultat av dina färgval.</string>
+    <string name="info_terms_usage_b1">Använd inte appen på sätt som strider mot tillämpliga lagar eller föreskrifter.</string>
+    <string name="info_terms_usage_b2">Försök inte baklängeskonstruera, manipulera eller missbruka appens tjänster.</string>
 
-    <string name="info_terms_ip_heading">Immateriella rattigheter</string>
-    <string name="info_terms_ip_p1">Appen och allt relaterat innehall ags av Primortex eller dess licensgivare. Du far inte kopiera, andra eller distribuera nagon del av appen annat an dar lagen tillater det.</string>
+    <string name="info_terms_ip_heading">Immateriella rättigheter</string>
+    <string name="info_terms_ip_p1">Appen och allt relaterat innehåll ägs av Primortex eller dess licensgivare. Du får inte kopiera, ändra eller vidaredistribuera någon del av appen, förutom i den mån lagen tillåter det.</string>
 
-    <string name="info_terms_availability_heading">Innehall och tillganglighet</string>
-    <string name="info_terms_availability_p1">Vi kan uppdatera eller avveckla funktioner nar som helst. Valfritt onlineinnehall tillhandahalls i befintligt skick och kan andras utan forvarning.</string>
+    <string name="info_terms_availability_heading">Innehåll och tillgänglighet</string>
+    <string name="info_terms_availability_p1">Vi kan när som helst uppdatera eller avveckla funktioner. Valfritt onlineinnehåll tillhandahålls i befintligt skick och kan ändras utan förvarning.</string>
 
-    <string name="info_terms_liability_heading">Ansvarsbegransning</string>
-    <string name="info_terms_liability_p1">Color Picker tillhandahalls i befintligt skick utan garantier av nagot slag. I den utstrackning lagen tillater ansvarar vi inte for skador som uppstar vid anvandning av appen.</string>
+    <string name="info_terms_liability_heading">Ansvarsbegränsning</string>
+    <string name="info_terms_liability_p1">Color Picker tillhandahålls i befintligt skick utan några som helst garantier. I den utsträckning lagen tillåter är vi inte ansvariga för skador som uppstår genom användning av appen.</string>
 
     <string name="info_terms_contact_heading">Kontakt</string>
-    <string name="info_terms_contact_p1">Om du har fragor om dessa villkor, kontakta oss via feedbackformularet i appen.</string>
+    <string name="info_terms_contact_p1">Om du har frågor om dessa villkor, använd ”%1$s” i appens inställningar för att mejla oss.</string>
 
-    <string name="info_usage_quick_index_heading">Snabbindex</string>
-    <string name="info_usage_quick_index_p1">Ga direkt till uppgiften du behover.</string>
-    <string name="info_usage_quick_index_b1">Valj en farg fran Live Camera</string>
-    <string name="info_usage_quick_index_b2">Valj en farg fran ett foto</string>
-    <string name="info_usage_quick_index_b3">Spara en swatch i din palett</string>
-    <string name="info_usage_quick_index_b4">Jamfor och kopiera fargvarden</string>
-    <string name="info_usage_quick_index_b5">Organisera paletter</string>
-    <string name="info_usage_quick_index_b6">Dela eller exportera fargvarden</string>
+    <string name="info_usage_live_camera_heading">Välj en färg med live-kameran</string>
+    <string name="info_usage_live_camera_p1">Öppna fliken ”%1$s” och tryck på ”%2$s”. Rikta hårkorset mot målet och zooma med två fingrar för precision. Tryck på ”%3$s” för att samla in färgen och sedan på ”%4$s” för att behålla dina val som en palett.</string>
+    <string name="info_usage_live_camera_b1">Ändra hårkorsets storlek och form under ”%1$s” &gt; ”%2$s”.</string>
+    <string name="info_usage_live_camera_b2">Håll enheten stadigt eller använd stativ i svagt ljus.</string>
+    <string name="info_usage_live_camera_b3">Färgerna är endast till referens. Kameran, ljuset och skärmen påverkar hur en färg ser ut, så resultaten kan skilja sig från det verkliga föremålet.</string>
 
-    <string name="info_usage_live_camera_heading">Valj en farg fran Live Camera</string>
-    <string name="info_usage_live_camera_p1">Oppna Live Camera fran fliken Explore eller Camera. Rikta siktet mot malet, nyp for att zooma for precision och tryck sedan pa swatch-forhandsvisningen for att lasa.</string>
-    <string name="info_usage_live_camera_b1">Justera siktesstorlek och form i Explore &gt; Settings for battre noggrannhet.</string>
-    <string name="info_usage_live_camera_b2">Anvand stadigt grepp eller stativ i svagt ljus.</string>
+    <string name="info_usage_photo_heading">Välj en färg från ett foto</string>
+    <string name="info_usage_photo_p1">Tryck på ”%2$s” på fliken ”%1$s” och välj en bild. Tryck sedan var som helst på fotot för att sampla färgen på den punkten.</string>
+    <string name="info_usage_photo_b2">Använd tillbaka för att gå tillbaka utan att spara om du bara vill undersöka en färg.</string>
 
-    <string name="info_usage_photo_heading">Valj en farg fran ett foto</string>
-    <string name="info_usage_photo_p1">Valj Photo Pick, valj en bild fran galleriet och tryck var som helst pa fotot for att sampla fargen pa den punkten.</string>
-    <string name="info_usage_photo_b1">Zooma in pa fotot innan du trycker for att isolera sma detaljer.</string>
-    <string name="info_usage_photo_b2">Ga tillbaka utan att spara om du bara vill kontrollera en farg.</string>
+    <string name="info_usage_save_reuse_heading">Spara och återanvänd färgprover</string>
+    <string name="info_usage_save_reuse_p1">När du väljer färger trycker du på ”%1$s” för att samla dem och sedan på ”%2$s” för att behålla dem som en palett. Om du vill behålla en enskild färg öppnar du den och trycker på hjärtat. Sparade objekt visas på fliken ”%3$s”.</string>
+    <string name="info_usage_save_reuse_b1">Tryck på en sparad färg för att öppna dess detaljer och kopiera dess HEX-, RGB-, HSV- eller HSL-värden.</string>
+    <string name="info_usage_save_reuse_b2">Om du vill ta bort en sparad färg öppnar du den och trycker på hjärtat igen.</string>
 
-    <string name="info_usage_save_reuse_heading">Spara och ateranvand swatches</string>
-    <string name="info_usage_save_reuse_p1">Efter att du har fangat en farg, tryck pa Save for att lagra den i din palett. Varje sparad swatch lagrar HEX-, RGB- och HSL-varden for kopiering.</string>
-    <string name="info_usage_save_reuse_b1">Tryck pa en sparad swatch for att kopiera HEX-koden eller oppna detaljer for fler format.</string>
-    <string name="info_usage_save_reuse_b2">Langtryck eller anvand redigeringsatgarder (nar tillgangliga) for att ta bort farger du inte langre behover.</string>
-
-    <string name="info_usage_compare_share_heading">Jamfor och dela varden</string>
-    <string name="info_usage_compare_share_p1">Oppna en sparad swatch for att jamfora format sida vid sida. Anvand kopiera eller dela for att skicka varden till dina design- eller utvecklingsverktyg.</string>
+    <string name="info_usage_compare_share_heading">Jämför och kopiera värden</string>
+    <string name="info_usage_compare_share_p1">Öppna en färg för att se dess format sida vid sida, dess kontrast mot vit och svart text samt matchande harmonier. Använd kopieringsknapparna för att klistra in värden i dina design- eller utvecklingsverktyg.</string>
 
     <string name="info_usage_organize_heading">Organisera paletter</string>
-    <string name="info_usage_organize_p1">Oppna fliken Palette for att gruppera relaterade swatches. Ordna om eller ta bort objekt for att halla paletten fokuserad pa aktuellt projekt.</string>
+    <string name="info_usage_organize_p1">Öppna en palett på fliken ”%1$s” och tryck på redigeringsknappen. Dra för att ändra ordning på färgerna, svep för att ta bort dem och lägg till ett namn, taggar eller en beskrivning.</string>
 </resources>
 

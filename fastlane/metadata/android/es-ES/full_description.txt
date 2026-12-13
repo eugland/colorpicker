@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture es un selector de color, detector de color y creador de paletas para tu móvil. Apunta la cámara a cualquier objeto o abre una foto y ve al instante el nombre del color y sus códigos HEX, RGB, HSV y HSL. Guarda los colores que te gusten y crea paletas para tu próximo proyecto.
+
+Sin anuncios. Sin cuenta. Diseño sencillo y tranquilo.
+
+IDENTIFICA COLORES CON LA CÁMARA
+• Selector de color en vivo: apunta la mira y lee el nombre y el código del color en tiempo real
+• Pellizca para ampliar los detalles pequeños
+• Cambia el tamaño y la forma de la mira
+• Cada resultado indica lo cerca que está el nombre del color real
+
+ELIGE COLORES DE TUS FOTOS
+• Abre cualquier imagen de tu galería y toca para tomar una muestra de color, como un cuentagotas
+• Comparte una imagen desde otra aplicación directamente al selector de color
+• Reúne varios colores de una misma foto y guárdalos como paleta
+
+NOMBRES Y CÓDIGOS DE COLOR
+• Más de 1.000 nombres de colores
+• Valores HEX, RGB, HSV y HSL, listos para copiar
+• Busca colores por nombre o por código HEX
+• Contraste con texto blanco y negro
+• Colores similares, sombras, tintes y tonos
+
+GENERADOR DE PALETAS
+• Ideas de armonía de color: complementaria, análoga, triádica, complementaria dividida, tetrádica y cuadrada
+• Paletas con nombres, etiquetas y notas
+• Reordena, edita y elimina colores
+• Copia todos los valores HEX o exporta una paleta como variables CSS o CSV
+
+MÁS HERRAMIENTAS
+• Deslizador de color: mezcla un color con deslizadores RGB, HSL, HSV o CMYK y ve su nombre en vivo
+• Mejora para daltonismo: una vista de cámara en vivo que facilita distinguir los colores (Android 13 y posterior)
+• Tema claro y oscuro
+• 34 idiomas
+
+PARA QUIÉN ES
+• Diseñadores y artistas: captura colores del mundo y conviértelos en paletas
+• Desarrolladores web y de apps: obtén códigos HEX y RGB y copia CSS con un toque
+• Hogar y bricolaje: encuentra el nombre y el código del color de una pared, una tela o un objeto y llévalo a la tienda como referencia
+• Personas con daltonismo: lee el nombre de un color que no distingues
+• Cualquiera que se pregunte "¿de qué color es esto?"
+
+PRIVACIDAD
+• Las imágenes de la cámara y las fotos se procesan en tu dispositivo y nunca se suben
+• Los colores y las paletas guardados permanecen en tu dispositivo
+• Sin cuenta y sin inicio de sesión
+• La aplicación recopila estadísticas de uso anónimas para ayudarnos a mejorarla
+
+Nota: los colores son solo de referencia. La cámara, la luz y la pantalla cambian el aspecto de un color, por lo que los resultados pueden diferir del objeto real.

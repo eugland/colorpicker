@@ -12,22 +12,28 @@ import androidx.camera.core.ImageCapture
 import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.windowInsetsTopHeight
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBackIosNew
 import androidx.compose.material.icons.outlined.Cameraswitch
@@ -35,16 +41,13 @@ import androidx.compose.material.icons.outlined.FlashOff
 import androidx.compose.material.icons.outlined.FlashOn
 import androidx.compose.material.icons.outlined.PauseCircle
 import androidx.compose.material.icons.outlined.PlayCircle
-import androidx.compose.material3.BottomSheetScaffold
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberBottomSheetScaffoldState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -73,7 +76,6 @@ import androidx.lifecycle.ViewModel
 import com.primortex.color.R
 import com.primortex.color.app.PickedColor
 import com.primortex.color.data.enums.PickerSensitivity
-import com.primortex.color.service.ColorDetailsService
 import com.primortex.color.service.ColorService
 import com.primortex.color.service.PaletteSelectionStore
 import com.primortex.color.service.PaletteService
@@ -81,10 +83,8 @@ import com.primortex.color.service.RecentPicksService
 import com.primortex.color.service.SettingsService
 import com.primortex.color.service.rgbDistSq
 import com.primortex.color.ui.LocalSnackbarController
-import com.primortex.color.ui.components.ActiveColorSheet
-import com.primortex.color.ui.components.ColorDetailsBottomSheet
 import com.primortex.color.ui.components.CrosshairIndicator
-import com.primortex.color.ui.components.PaletteBar
+import com.primortex.color.ui.components.PickDock
 import com.primortex.color.ui.util.sampleCenterArgb
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
@@ -110,11 +110,8 @@ class LiveCameraViewModel @Inject constructor(
     val recentPicksService: RecentPicksService,
     val paletteService: PaletteService,
     val paletteSelectionStore: PaletteSelectionStore,
-    val colorService: ColorService,
-    val colorDetailsService: ColorDetailsService
-) : ViewModel() {
-    fun detailsFor(argb: Int) = colorDetailsService.details(argb, similarLimit = 10)
-}
+    val colorService: ColorService
+) : ViewModel()
 
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -133,7 +130,6 @@ fun LiveCameraScreen(
     val ctx = LocalContext.current
 
     val lifecycleOwner = LocalLifecycleOwner.current
-    var detailPick by remember { mutableStateOf<PickedColor?>(null) }
 
     var hasCameraPerm by remember {
         mutableStateOf(
@@ -206,7 +202,6 @@ fun LiveCameraScreen(
         zoomRatio = info.zoomState.value?.zoomRatio ?: 1f
     }
 
-    val recents by recentPicksService.history.collectAsState()
     val palette = remember { mutableStateListOf<PickedColor>() }
 
 
@@ -215,10 +210,10 @@ fun LiveCameraScreen(
     }
 
 
-    CameraScreenLayout(
-        pickedColor = pickedColor,
-        recents = recents,
-        onTapPick = { pick -> detailPick = pick }
+    Box(
+        Modifier
+            .fillMaxSize()
+            .background(Color.Black)
     ) {
         if (hasCameraPerm) {
             AndroidView(
@@ -356,15 +351,23 @@ fun LiveCameraScreen(
                 shape = crosshairShape,
                 modifier = Modifier.align(Alignment.Center)
             )
+            PickedNameBubble(
+                name = pickedColor.name,
+                modifier = Modifier
+                    .align(Alignment.Center)
+                    .offset(y = (-52).dp)
+            )
         }
 
-        PaletteBar(
+        PickDock(
             modifier = Modifier
                 .align(Alignment.BottomCenter)
-                .padding(bottom = 20.dp) // sits above peek sheet
-                .fillMaxWidth()
-                .padding(horizontal = 14.dp),
+                .navigationBarsPadding()
+                .padding(horizontal = 14.dp, vertical = 12.dp)
+                .fillMaxWidth(),
+            picked = pickedColor,
             palette = palette,
+            onOpenDetail = { onOpenColorDetail(pickedColor) },
             onAddColor = {
                 recentPicksService.addPick(pickedColor, source = "live_camera")
                 when (val result = paletteService.addColorToDraftPalette(palette, pickedColor)) {
@@ -385,10 +388,10 @@ fun LiveCameraScreen(
                     }
                 }
             },
-            onAddPalette = {
+            onSavePalette = {
                 if (palette.isEmpty()) {
                     snackbarController.showMessage(AppStrings.get(R.string.palette_empty_start_adding))
-                    return@PaletteBar
+                    return@PickDock
                 }
                 val saved = paletteService.create(
                     name = AppStrings.get(
@@ -410,49 +413,28 @@ fun LiveCameraScreen(
             onClearPalette = { palette.clear() }
         )
     }
-
-    detailPick?.let { picked ->
-        ColorDetailsBottomSheet(
-            detailsFor = viewModel::detailsFor,
-            picked = picked,
-            onDismiss = { detailPick = null },
-            onOpenColorDetail = onOpenColorDetail
-        )
-    }
 }
 
-@ExperimentalMaterial3Api
+/** Floating label that names the color under the picker. */
 @Composable
-fun CameraScreenLayout(
-    pickedColor: PickedColor,
-    recents: List<PickedColor>,
-    onTapPick: (PickedColor) -> Unit,
-    content: @Composable BoxScope.(PaddingValues) -> Unit
-) {
-    val bottomSheetState = rememberBottomSheetScaffoldState()
-
-    Scaffold { padding ->
-        BottomSheetScaffold(
-            scaffoldState = bottomSheetState,
-            sheetPeekHeight = 168.dp,
-            sheetContainerColor = MaterialTheme.colorScheme.surface,
-            sheetShadowElevation = 12.dp,
-            sheetContent = {
-                ActiveColorSheet(
-                    picked = pickedColor,
-                    recents = recents,
-                    onTapPick = onTapPick
-                )
-            }
-        ) { inner ->
-            Box(
-                Modifier
-                    .fillMaxSize()
-                    .padding(inner)
-                    .background(Color.Black)
-            ) {
-                content(inner) // (or combine padding like Option A)
-            }
+private fun PickedNameBubble(name: String, modifier: Modifier = Modifier) {
+    Surface(
+        modifier = modifier,
+        shape = CircleShape,
+        color = MaterialTheme.colorScheme.surfaceContainerLowest,
+        shadowElevation = 4.dp
+    ) {
+        AnimatedContent(
+            targetState = name,
+            transitionSpec = { fadeIn(tween(120)) togetherWith fadeOut(tween(120)) },
+            label = "pickedName"
+        ) { label ->
+            Text(
+                label,
+                style = MaterialTheme.typography.labelLarge,
+                maxLines = 1,
+                modifier = Modifier.padding(horizontal = 14.dp, vertical = 7.dp)
+            )
         }
     }
 }

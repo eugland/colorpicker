@@ -10,11 +10,13 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.primortex.color.data.enums.CrosshairShape
 import com.primortex.color.data.enums.CrosshairSize
+import com.primortex.color.ui.theme.swatchMat
 
 @Composable
 fun CrosshairIndicator(
@@ -26,21 +28,23 @@ fun CrosshairIndicator(
 ) {
     val indicatorColor = Color(argb)
     val indicatorSize = displaySize ?: size.toDp()
-    val borderColor = MaterialTheme.colorScheme.surface
+    val borderColor = MaterialTheme.colorScheme.swatchMat
 
     when (shape) {
         CrosshairShape.Circle -> Box(
             modifier
                 .size(indicatorSize)
+                .shadow(6.dp, CircleShape)
                 .background(indicatorColor, CircleShape)
-                .border(2.dp, borderColor, CircleShape)
+                .border(3.dp, borderColor, CircleShape)
         )
 
         CrosshairShape.Square -> Box(
             modifier
                 .size(indicatorSize)
+                .shadow(6.dp, RoundedCornerShape(8.dp))
                 .background(indicatorColor, RoundedCornerShape(8.dp))
-                .border(2.dp, borderColor, RoundedCornerShape(8.dp))
+                .border(3.dp, borderColor, RoundedCornerShape(8.dp))
         )
 
         CrosshairShape.Cross -> Canvas(modifier.size(indicatorSize)) {

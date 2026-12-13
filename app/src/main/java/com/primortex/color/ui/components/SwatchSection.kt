@@ -32,6 +32,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.toArgb
+import com.primortex.color.ui.theme.swatchMat
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import com.primortex.color.i18n.stringResource
@@ -49,6 +52,7 @@ fun SwatchSection(
     title: String,
     picks: List<PickedColor>,
     emptyMessage: String,
+    onEmptyClick: (() -> Unit)? = null,
     onSwatchClick: (PickedColor) -> Unit,
     modifier: Modifier = Modifier,
     threshold: Int = 10,
@@ -86,10 +90,26 @@ fun SwatchSection(
         Spacer(Modifier.height(12.dp))
 
         if (picks.isEmpty()) {
-            Text(
-                emptyMessage,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(MaterialTheme.shapes.large)
+                    .background(MaterialTheme.colorScheme.surfaceContainerLowest)
+                    .then(if (onEmptyClick != null) Modifier.clickable(onClick = onEmptyClick) else Modifier)
+                    .padding(16.dp)
+            ) {
+                ColorBuddy(
+                    argb = MaterialTheme.colorScheme.surfaceVariant.toArgb(),
+                    size = 48.dp,
+                    mood = BuddyMood.Sleepy
+                )
+                Spacer(Modifier.width(14.dp))
+                Text(
+                    emptyMessage,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
         } else {
             LazyRow(
                 modifier = Modifier.fillMaxWidth(),
@@ -166,9 +186,11 @@ fun Swatch(
         Box(
             modifier = Modifier
                 .size(size)
+                .shadow(2.dp, shape)
+                .background(MaterialTheme.colorScheme.swatchMat, shape)
+                .padding(3.dp)
                 .clip(shape)
-                .background(Color(argb))
-                .border(1.dp, MaterialTheme.colorScheme.outlineVariant, shape),
+                .background(Color(argb)),
             contentAlignment = Alignment.Center
         ) {
             if (!labelBelow) {

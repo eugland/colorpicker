@@ -1,35 +1,25 @@
 # Usage Guide
 
-## Quick index
-Jump to the task you need.
+## Pick a color from the live camera
+Open the “Picker” tab and tap “Live picking”. Aim the crosshair at the target and pinch to zoom for precision. Tap “Add color” to collect the color, then “Save” to keep your picks as a palette.
 
-- Pick a color from Live Camera
-- Pick a color from a photo
-- Save a swatch to your palette
-- Compare and copy color values
-- Organize palettes
-- Share or export color values
-
-## Pick a color from Live Camera
-Open Live Camera from the Explore or Camera tab. Aim the crosshair at the target, pinch to zoom for precision, then tap the swatch preview to lock it in.
-
-- Adjust crosshair size and shape in Explore > Settings for better accuracy.
+- Change the crosshair size and shape under “Settings” > “Picker crosshair”.
 - Use a steady grip or tripod for low-light scenes.
+- Colors are for reference only. The camera, the light, and the screen change how a color looks, so results can differ from the real object.
 
 ## Pick a color from a photo
-Choose Photo Pick, select an image from your gallery, then tap anywhere on the photo to sample the color at that point.
+On the “Picker” tab, tap “From Gallery” and select an image. Then tap anywhere on the photo to sample the color at that point.
 
-- Zoom into the photo before tapping to isolate small details.
 - Use back to return without saving if you just want to inspect a color.
 
 ## Save and reuse swatches
-After capturing a color, tap Save to store it in your palette. Each saved swatch records HEX, RGB, and HSL values for copying.
+While picking, tap “Add color” to collect colors, then “Save” to keep them as a palette. To keep a single color, open it and tap the heart. Saved items appear on the “My colors” tab.
 
-- Tap any saved swatch to copy its HEX code or open details for more formats.
-- Long-press or use edit actions (where available) to remove colors you no longer need.
+- Tap any saved color to open its details and copy its HEX, RGB, HSV, or HSL values.
+- To remove a saved color, open it and tap the heart again.
 
-## Compare and share values
-Open a saved swatch to compare formats side by side. Use the copy or share actions to send values to your design or development tools.
+## Compare and copy values
+Open a color to see its formats side by side, its contrast with white and black text, and matching harmonies. Use the copy buttons to paste values into your design or development tools.
 
 ## Organize palettes
-Open the Palette tab to group related swatches. Rearrange or remove items to keep your palette focused on the project at hand.
+Open a palette on the “My colors” tab and tap the edit button. Drag to reorder colors, swipe to remove them, and add a name, tags, or a description.

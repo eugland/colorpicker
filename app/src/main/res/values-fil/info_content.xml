@@ -7,8 +7,9 @@
     <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 para sa mga UI component</string>
     <string name="info_copyright_third_party_b2">CameraX para sa camera integration</string>
     <string name="info_copyright_third_party_b3">Coil para sa image loading</string>
-    <string name="info_copyright_third_party_b4">Ktor para sa magaan na networking</string>
-    <string name="info_copyright_third_party_b5">Navigation Compose at Accompanist Navigation Animation para sa in-app navigation</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics para sa mga istatistika ng paggamit</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose para sa nabigasyon sa loob ng app</string>
+    <string name="info_copyright_third_party_b6">Mga font na Fredoka at Nunito, sa ilalim ng SIL Open Font License</string>
 
     <string name="info_copyright_license_notes_heading">Mga tala sa lisensya</string>
     <string name="info_copyright_license_notes_p1">Lahat ng third-party na library ay nananatiling pag-aari ng kani-kanilang may-ari. Pinananatili at ina-attribute ang mga orihinal na lisensya para sa detalyadong pagsusuri.</string>
@@ -22,14 +23,14 @@
     <string name="info_privacy_permissions_b2">Ginagamit lang ang photo access kapag pumipili ka ng image para sa sampling.</string>
 
     <string name="info_privacy_network_heading">Paggamit ng network</string>
-    <string name="info_privacy_network_p1">Limitado ang network requests sa optional na support data tulad ng names ng palette o usage guides. Walang personal na images o camera frames na inu-upload.</string>
-    <string name="info_privacy_network_b1">Kung gusto mo ng full offline na karanasan, maaari mong bawiin ang network access sa system level.</string>
+    <string name="info_privacy_network_p1">Gumagamit ang app ng Google Analytics for Firebase para malaman kung paano ito ginagamit. Nagpapadala ito ng mga usage event sa Google: ang mga screen na binubuksan mo, ang mga value at pangalan ng mga kulay na kinukuha o sine-save mo, at ang mga pangalan at laki ng mga palette na ginagawa mo. Tumatanggap din ang Google ng mga detalye ng device gaya ng model, bersyon ng system, wika, at bansa, pati na ang mga identifier ng app at advertising. Hindi kailanman ina-upload ang mga larawan at camera frame.</string>
+    <string name="info_privacy_network_b1">Ang mga aksyon para sa feedback, rating, at pag-share ay nagbubukas ng iyong email app, Google Play, o isang app na pipiliin mo. Sumusunod ang mga serbisyong iyon sa sarili nilang patakaran sa privacy.</string>
 
     <string name="info_privacy_retention_heading">Data retention</string>
     <string name="info_privacy_retention_p1">Mananatili sa iyong device ang saved colors at palettes hanggang burahin mo. Ang pag-clear ng app data o pag-uninstall ay mag-aalis ng saved items.</string>
 
     <string name="info_privacy_contact_heading">Contact at feedback</string>
-    <string name="info_privacy_contact_p1">Kung pipiliin mong makipag-ugnayan sa support, ang impormasyong ibibigay mo lang ang gagamitin namin para tumugon sa iyong request.</string>
+    <string name="info_privacy_contact_p1">Ipinapadala ang feedback bilang email mula sa sarili mong email app. Kasama sa draft ang bersyon ng app mo, bersyon ng Android, at modelo ng device, at maaari mong burahin ang mga detalyeng ito bago ipadala. Ginagamit lang namin ang ipinapadala mo para tugunan ang iyong kahilingan.</string>
 
     <string name="info_terms_acceptance_heading">Pagtanggap sa mga tuntunin</string>
     <string name="info_terms_acceptance_p1">Sa paggamit ng Color Picker, sumasang-ayon ka sa terms of service na ito. Kung hindi ka sumasang-ayon, itigil ang paggamit ng app.</string>
@@ -49,36 +50,27 @@
     <string name="info_terms_liability_p1">Ang Color Picker ay ibinibigay as-is, walang anumang uri ng garantiya. Hanggang sa pinapayagan ng batas, hindi kami mananagot sa pinsalang dulot ng paggamit ng app.</string>
 
     <string name="info_terms_contact_heading">Contact</string>
-    <string name="info_terms_contact_p1">Kung may tanong ka tungkol sa mga terms na ito, makipag-ugnayan sa amin sa feedback form sa app.</string>
+    <string name="info_terms_contact_p1">Kung may tanong ka tungkol sa mga terms na ito, gamitin ang “%1$s” sa mga setting ng app para mag-email sa amin.</string>
 
-    <string name="info_usage_quick_index_heading">Quick index</string>
-    <string name="info_usage_quick_index_p1">Pumunta agad sa task na kailangan mo.</string>
-    <string name="info_usage_quick_index_b1">Pumili ng kulay mula sa Live Camera</string>
-    <string name="info_usage_quick_index_b2">Pumili ng kulay mula sa larawan</string>
-    <string name="info_usage_quick_index_b3">I-save ang swatch sa palette mo</string>
-    <string name="info_usage_quick_index_b4">I-compare at kopyahin ang values ng kulay</string>
-    <string name="info_usage_quick_index_b5">Ayusin ang palettes</string>
-    <string name="info_usage_quick_index_b6">I-share o i-export ang values ng kulay</string>
-
-    <string name="info_usage_live_camera_heading">Pumili ng kulay mula sa Live Camera</string>
-    <string name="info_usage_live_camera_p1">Buksan ang Live Camera mula sa Explore o Camera tab. Itapat ang crosshair sa target, i-pinch para mag-zoom nang mas eksakto, tapos i-tap ang swatch preview para i-lock.</string>
-    <string name="info_usage_live_camera_b1">I-adjust ang laki at hugis ng crosshair sa Explore &gt; Settings para sa mas mahusay na accuracy.</string>
+    <string name="info_usage_live_camera_heading">Pumili ng kulay mula sa live na camera</string>
+    <string name="info_usage_live_camera_p1">Buksan ang tab na “%1$s” at i-tap ang “%2$s”. Itapat ang crosshair sa target at mag-pinch para mag-zoom nang mas eksakto. I-tap ang “%3$s” para mangolekta ng kulay, tapos ang “%4$s” para i-save ang mga napili mo bilang palette.</string>
+    <string name="info_usage_live_camera_b1">Baguhin ang laki at hugis ng crosshair sa “%1$s” &gt; “%2$s”.</string>
     <string name="info_usage_live_camera_b2">Gumamit ng steady na hawak o tripod sa mababang ilaw.</string>
+    <string name="info_usage_live_camera_b3">Reference lang ang mga kulay. Binabago ng camera, ng ilaw at ng screen ang itsura ng kulay, kaya maaaring iba ang resulta sa totoong bagay.</string>
 
     <string name="info_usage_photo_heading">Pumili ng kulay mula sa larawan</string>
-    <string name="info_usage_photo_p1">Piliin ang Photo Pick, pumili ng image mula sa gallery, at i-tap ang kahit anong bahagi ng larawan para kunin ang kulay sa puntong iyon.</string>
-    <string name="info_usage_photo_b1">Mag-zoom in sa larawan bago mag-tap para ma-isolate ang maliliit na detalye.</string>
+    <string name="info_usage_photo_p1">Sa tab na “%1$s”, i-tap ang “%2$s” at pumili ng larawan. Pagkatapos, i-tap ang kahit anong bahagi ng larawan para kunin ang kulay sa puntong iyon.</string>
     <string name="info_usage_photo_b2">Gamitin ang back para bumalik nang hindi nagsa-save kung gusto mo lang suriin ang kulay.</string>
 
     <string name="info_usage_save_reuse_heading">I-save at muling gamitin ang swatches</string>
-    <string name="info_usage_save_reuse_p1">Pagkatapos makuha ang kulay, i-tap ang Save para mai-store sa palette mo. Bawat saved swatch ay may HEX, RGB, at HSL values para sa pagkopya.</string>
-    <string name="info_usage_save_reuse_b1">I-tap ang saved swatch para kopyahin ang HEX code o buksan ang details para sa mas maraming format.</string>
-    <string name="info_usage_save_reuse_b2">Long-press o gumamit ng edit actions (kung available) para alisin ang mga kulay na hindi na kailangan.</string>
+    <string name="info_usage_save_reuse_p1">Habang namimili ng kulay, i-tap ang “%1$s” para mangolekta ng mga kulay, tapos ang “%2$s” para i-save ang mga ito bilang palette. Para mag-save ng isang kulay lang, buksan ito at i-tap ang puso. Lalabas ang mga naka-save na item sa tab na “%3$s”.</string>
+    <string name="info_usage_save_reuse_b1">I-tap ang anumang naka-save na kulay para buksan ang mga detalye nito at kopyahin ang mga HEX, RGB, HSV, o HSL value nito.</string>
+    <string name="info_usage_save_reuse_b2">Para alisin ang naka-save na kulay, buksan ito at i-tap muli ang puso.</string>
 
-    <string name="info_usage_compare_share_heading">I-compare at i-share ang values</string>
-    <string name="info_usage_compare_share_p1">Buksan ang saved swatch para i-compare ang formats nang magkatabi. Gamitin ang copy o share para ipadala ang values sa design o development tools mo.</string>
+    <string name="info_usage_compare_share_heading">Ihambing at kopyahin ang mga value</string>
+    <string name="info_usage_compare_share_p1">Magbukas ng kulay para makita nang magkatabi ang mga format nito, ang contrast nito sa puti at itim na teksto, at ang mga katugmang harmony. Gamitin ang mga copy button para i-paste ang mga value sa design o development tools mo.</string>
 
     <string name="info_usage_organize_heading">Ayusin ang palettes</string>
-    <string name="info_usage_organize_p1">Buksan ang Palette tab para i-group ang magkakaugnay na swatches. I-rearrange o alisin ang items para manatiling naka-focus ang palette sa kasalukuyang project.</string>
+    <string name="info_usage_organize_p1">Buksan ang isang palette sa tab na “%1$s” at i-tap ang edit button. I-drag para i-reorder ang mga kulay, i-swipe para alisin ang mga ito, at magdagdag ng pangalan, tag, o paglalarawan.</string>
 </resources>
 

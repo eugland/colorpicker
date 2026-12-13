@@ -1,0 +1,76 @@
+﻿<resources>
+    <string name="info_copyright_ownership_heading">בעלות</string>
+    <string name="info_copyright_ownership_p1">&#169; 2025 Primortex. כל הזכויות שמורות. Color Picker, כולל השם, הלוגו, ממשק המשתמש ונכסי האפליקציה, שייך ל-Primortex ואסור לשימוש חוזר ללא אישור בכתב.</string>
+
+    <string name="info_copyright_third_party_heading">רכיבי צד שלישי</string>
+    <string name="info_copyright_third_party_p1">Color Picker בנוי בטכנולוגיות קוד פתוח. אנו מכבדים ופועלים בהתאם לרישיונות של כל ספרייה שעליה אנו מסתמכים.</string>
+    <string name="info_copyright_third_party_b1">Jetpack Compose Material 3 עבור רכיבי ממשק</string>
+    <string name="info_copyright_third_party_b2">CameraX עבור שילוב מצלמה</string>
+    <string name="info_copyright_third_party_b3">Coil עבור טעינת תמונות</string>
+    <string name="info_copyright_third_party_b4">Firebase Analytics עבור סטטיסטיקות שימוש</string>
+    <string name="info_copyright_third_party_b5">Navigation Compose עבור ניווט בתוך האפליקציה</string>
+    <string name="info_copyright_third_party_b6">גופני Fredoka ו-Nunito, בכפוף ל-SIL Open Font License</string>
+
+    <string name="info_copyright_license_notes_heading">הערות רישוי</string>
+    <string name="info_copyright_license_notes_p1">כל ספריות הצד השלישי נשארות בבעלות הבעלים שלהן. הרישיונות המקוריים נשמרים ומצוינים כדי שתוכל לעיין בהם בפירוט.</string>
+
+    <string name="info_privacy_on_device_heading">עיבוד במכשיר</string>
+    <string name="info_privacy_on_device_p1">דגימת צבע מתבצעת באופן מקומי. תצוגות מקדימות מהמצלמה ותמונות שנבחרו מנותחות רק כדי לחלץ ערכי צבע ואינן מועברות לשרתים שלנו.</string>
+
+    <string name="info_privacy_permissions_heading">הרשאות ונתונים</string>
+    <string name="info_privacy_permissions_p1">האפליקציה מבקשת גישה רק ליכולות הנדרשות לבחירת צבעים, כמו מצלמה וספריית תמונות. ניתן לבטל הרשאות אלה בכל זמן בהגדרות המכשיר.</string>
+    <string name="info_privacy_permissions_b1">גישה למצלמה משמשת לדגימה חיה בלבד ולעולם אינה מוקלטת או נשמרת אצלנו.</string>
+    <string name="info_privacy_permissions_b2">גישה לתמונות משמשת רק כאשר אתה בוחר תמונה לדגימה.</string>
+
+    <string name="info_privacy_network_heading">שימוש ברשת</string>
+    <string name="info_privacy_network_p1">האפליקציה משתמשת ב-Google Analytics for Firebase כדי ללמוד כיצד נעשה בה שימוש. היא שולחת ל-Google אירועי שימוש: המסכים שאתה פותח, הערכים והשמות של צבעים שאתה בוחר או שומר, והשמות והגדלים של פלטות שאתה יוצר. Google מקבלת גם פרטי מכשיר כגון הדגם, גרסת המערכת, השפה והמדינה, וכן מזהי אפליקציה ומזהי פרסום. תמונות ופריימים מהמצלמה אינם מועלים לעולם.</string>
+    <string name="info_privacy_network_b1">פעולות המשוב, הדירוג והשיתוף פותחות את אפליקציית האימייל שלך, את Google Play או אפליקציה שתבחר. השירותים האלה פועלים לפי מדיניות הפרטיות שלהם.</string>
+
+    <string name="info_privacy_retention_heading">שמירת נתונים</string>
+    <string name="info_privacy_retention_p1">צבעים ופלטות שנשמרו נשארים במכשיר עד שתמחק אותם. ניקוי נתוני האפליקציה או הסרה שלה מוחקים את הפריטים השמורים.</string>
+
+    <string name="info_privacy_contact_heading">יצירת קשר ומשוב</string>
+    <string name="info_privacy_contact_p1">המשוב נשלח כאימייל מאפליקציית האימייל שלך. הטיוטה כוללת את גרסת האפליקציה, את גרסת Android ואת דגם המכשיר, ותוכל למחוק פרטים אלה לפני השליחה. אנו משתמשים במה שתשלח רק כדי להשיב לפנייתך.</string>
+
+    <string name="info_terms_acceptance_heading">קבלת התנאים</string>
+    <string name="info_terms_acceptance_p1">בשימוש ב-Color Picker אתה מסכים לתנאי השירות האלה. אם אינך מסכים, הפסק להשתמש באפליקציה.</string>
+
+    <string name="info_terms_usage_heading">שימוש באפליקציה</string>
+    <string name="info_terms_usage_p1">Color Picker מסופק לעיון בצבעים לשימוש אישי ומקצועי. אתה אחראי לאופן השימוש שלך באפליקציה ולכל תוצאה מבחירות הצבע שלך.</string>
+    <string name="info_terms_usage_b1">אל תשתמש באפליקציה בדרכים שמפרות חוקים או תקנות רלוונטיים.</string>
+    <string name="info_terms_usage_b2">אל תנסה לבצע הנדסה לאחור, לשבש או לעשות שימוש לרעה בשירותי האפליקציה.</string>
+
+    <string name="info_terms_ip_heading">קניין רוחני</string>
+    <string name="info_terms_ip_p1">האפליקציה וכל התוכן הקשור אליה שייכים ל-Primortex או למעניקי הרישיון שלה. אינך רשאי להעתיק, לשנות או להפיץ מחדש כל חלק מהאפליקציה אלא אם החוק מתיר זאת.</string>
+
+    <string name="info_terms_availability_heading">תוכן וזמינות</string>
+    <string name="info_terms_availability_p1">אנו עשויים לעדכן או להפסיק תכונות בכל עת. תוכן מקוון אופציונלי מסופק כפי שהוא ועשוי להשתנות ללא הודעה מוקדמת.</string>
+
+    <string name="info_terms_liability_heading">הגבלת אחריות</string>
+    <string name="info_terms_liability_p1">Color Picker מסופק כפי שהוא ללא אחריות מכל סוג. במידה המרבית המותרת בחוק, איננו אחראים לנזקים הנובעים משימוש באפליקציה.</string>
+
+    <string name="info_terms_contact_heading">יצירת קשר</string>
+    <string name="info_terms_contact_p1">אם יש לך שאלות לגבי תנאים אלה, השתמש ב“%1$s” בהגדרות האפליקציה כדי לשלוח לנו אימייל.</string>
+
+    <string name="info_usage_live_camera_heading">בחירת צבע מהמצלמה החיה</string>
+    <string name="info_usage_live_camera_p1">פתח את הלשונית “%1$s” והקש על “%2$s”. כוון את הכוונת למטרה וצבוט לזום לדיוק. הקש על “%3$s” כדי לאסוף את הצבע, ואז על “%4$s” כדי לשמור את הבחירות שלך כפלטה.</string>
+    <string name="info_usage_live_camera_b1">שנה את גודל הכוונת וצורתה תחת “%1$s” &gt; “%2$s”.</string>
+    <string name="info_usage_live_camera_b2">השתמש באחיזה יציבה או בחצובה בסצנות תאורה נמוכה.</string>
+    <string name="info_usage_live_camera_b3">הצבעים לצורך התייחסות בלבד. המצלמה, התאורה והמסך משנים את מראה הצבע, ולכן התוצאות עשויות להיות שונות מהחפץ האמיתי.</string>
+
+    <string name="info_usage_photo_heading">בחירת צבע מתמונה</string>
+    <string name="info_usage_photo_p1">בלשונית “%1$s”, הקש על “%2$s” ובחר תמונה. לאחר מכן הקש בכל מקום בתמונה כדי לדגום את הצבע בנקודה זו.</string>
+    <string name="info_usage_photo_b2">השתמש בחזרה כדי לצאת בלי לשמור אם ברצונך רק לבדוק צבע.</string>
+
+    <string name="info_usage_save_reuse_heading">שמירה ושימוש חוזר בדוגמיות</string>
+    <string name="info_usage_save_reuse_p1">בזמן הבחירה, הקש על “%1$s” כדי לאסוף צבעים, ואז על “%2$s” כדי לשמור אותם כפלטה. כדי לשמור צבע בודד, פתח אותו והקש על הלב. פריטים שמורים מופיעים בלשונית “%3$s”.</string>
+    <string name="info_usage_save_reuse_b1">הקש על כל צבע שמור כדי לפתוח את הפרטים שלו ולהעתיק את ערכי ה-HEX, RGB, HSV או HSL שלו.</string>
+    <string name="info_usage_save_reuse_b2">כדי להסיר צבע שמור, פתח אותו והקש שוב על הלב.</string>
+
+    <string name="info_usage_compare_share_heading">השוואה והעתקה של ערכים</string>
+    <string name="info_usage_compare_share_p1">פתח צבע כדי לראות את הפורמטים שלו זה לצד זה, את הניגודיות שלו מול טקסט לבן ושחור, ואת ההרמוניות המתאימות. השתמש בכפתורי ההעתקה כדי להדביק ערכים בכלי העיצוב או הפיתוח שלך.</string>
+
+    <string name="info_usage_organize_heading">ארגון פלטות</string>
+    <string name="info_usage_organize_p1">פתח פלטה בלשונית “%1$s” והקש על כפתור העריכה. גרור כדי לשנות את סדר הצבעים, החלק כדי להסיר אותם, והוסף שם, תגיות או תיאור.</string>
+</resources>
+

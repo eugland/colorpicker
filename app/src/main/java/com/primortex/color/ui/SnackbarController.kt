@@ -1,6 +1,7 @@
 package com.primortex.color.ui
 
 import androidx.annotation.StringRes
+import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -9,6 +10,10 @@ import androidx.compose.runtime.staticCompositionLocalOf
 import com.primortex.color.i18n.AppStrings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
+
+// Long enough to read one short line; Material's shortest preset (4 s) lingers.
+private const val TOAST_MILLIS = 2200L
 
 class SnackbarController(private val scope: CoroutineScope) {
     val hostState = SnackbarHostState()
@@ -16,7 +21,9 @@ class SnackbarController(private val scope: CoroutineScope) {
     fun showMessage(message: String) {
         scope.launch {
             hostState.currentSnackbarData?.dismiss()
-            hostState.showSnackbar(message)
+            withTimeoutOrNull(TOAST_MILLIS) {
+                hostState.showSnackbar(message, duration = SnackbarDuration.Indefinite)
+            }
         }
     }
 

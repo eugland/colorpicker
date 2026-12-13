@@ -1,0 +1,332 @@
+{
+ "en-US": [
+  "Identify any color with your camera",
+  "Pick colors from your photos",
+  "Color name, HEX, RGB, HSV, HSL",
+  "Matching colors and harmonies",
+  "Save colors and build palettes",
+  "Edit and export your palettes",
+  "Mix any color with sliders",
+  "A camera view for color blindness"
+ ],
+ "ar": [
+  "تعرّف على أي لون بالكاميرا",
+  "اختر الألوان من صورك",
+  "اسم اللون وHEX وRGB وHSV وHSL",
+  "ألوان متناسقة وتناغمات",
+  "احفظ الألوان وكوّن لوحاتك",
+  "عدّل لوحاتك وصدّرها",
+  "امزج أي لون بالأشرطة",
+  "عرض كاميرا لعمى الألوان"
+ ],
+ "bn-BD": [
+  "ক্যামেরায় যেকোনো রং চিনুন",
+  "নিজের ছবি থেকে রং বেছে নিন",
+  "রঙের নাম, HEX, RGB, HSV, HSL",
+  "মানানসই রং ও সমন্বয়",
+  "রং সংরক্ষণ করুন, প্যালেট বানান",
+  "প্যালেট সম্পাদনা ও এক্সপোর্ট করুন",
+  "স্লাইডার দিয়ে যেকোনো রং মেশান",
+  "বর্ণান্ধদের জন্য ক্যামেরা ভিউ"
+ ],
+ "cs-CZ": [
+  "Poznejte jakoukoli barvu fotoaparátem",
+  "Vybírejte barvy ze svých fotek",
+  "Název barvy, HEX, RGB, HSV, HSL",
+  "Ladící barvy a harmonie",
+  "Ukládejte barvy a tvořte palety",
+  "Upravujte a exportujte palety",
+  "Namíchejte barvu posuvníky",
+  "Pohled fotoaparátu pro barvoslepé"
+ ],
+ "da-DK": [
+  "Find enhver farve med kameraet",
+  "Vælg farver fra dine fotos",
+  "Farvenavn, HEX, RGB, HSV, HSL",
+  "Matchende farver og harmonier",
+  "Gem farver og lav paletter",
+  "Rediger og eksportér dine paletter",
+  "Bland enhver farve med skydere",
+  "Kameravisning til farveblindhed"
+ ],
+ "de-DE": [
+  "Jede Farbe mit der Kamera erkennen",
+  "Farben aus deinen Fotos wählen",
+  "Farbname, HEX, RGB, HSV, HSL",
+  "Passende Farben und Harmonien",
+  "Farben speichern, Paletten bauen",
+  "Paletten bearbeiten und exportieren",
+  "Farben mit Reglern mischen",
+  "Kameraansicht bei Farbenblindheit"
+ ],
+ "el-GR": [
+  "Αναγνωρίστε κάθε χρώμα με την κάμερα",
+  "Επιλέξτε χρώματα από τις φωτογραφίες",
+  "Όνομα χρώματος, HEX, RGB, HSV, HSL",
+  "Συνδυασμοί χρωμάτων και αρμονίες",
+  "Αποθηκεύστε χρώματα, φτιάξτε παλέτες",
+  "Επεξεργαστείτε και εξάγετε παλέτες",
+  "Αναμείξτε χρώματα με ρυθμιστικά",
+  "Προβολή κάμερας για αχρωματοψία"
+ ],
+ "es-ES": [
+  "Identifica cualquier color con la cámara",
+  "Elige colores de tus fotos",
+  "Nombre del color, HEX, RGB, HSV, HSL",
+  "Colores a juego y armonías",
+  "Guarda colores y crea paletas",
+  "Edita y exporta tus paletas",
+  "Mezcla cualquier color con deslizadores",
+  "Vista de cámara para el daltonismo"
+ ],
+ "fi-FI": [
+  "Tunnista mikä tahansa väri kameralla",
+  "Poimi värejä omista kuvistasi",
+  "Värin nimi, HEX, RGB, HSV, HSL",
+  "Sopivat värit ja harmoniat",
+  "Tallenna värit ja luo paletteja",
+  "Muokkaa ja vie paletteja",
+  "Sekoita mikä tahansa väri säätimillä",
+  "Kameranäkymä värisokeille"
+ ],
+ "fil": [
+  "Kilalanin ang kulay gamit ang camera",
+  "Kumuha ng kulay mula sa mga litrato",
+  "Pangalan ng kulay, HEX, RGB, HSV, HSL",
+  "Mga katugmang kulay at harmony",
+  "I-save ang mga kulay, bumuo ng palette",
+  "I-edit at i-export ang iyong mga palette",
+  "Maghalo ng kulay gamit ang mga slider",
+  "Camera view para sa color blindness"
+ ],
+ "fr-FR": [
+  "Identifiez toute couleur avec la caméra",
+  "Prélevez des couleurs dans vos photos",
+  "Nom, HEX, RGB, HSV et HSL de la couleur",
+  "Couleurs assorties et harmonies",
+  "Enregistrez vos couleurs en palettes",
+  "Modifiez et exportez vos palettes",
+  "Mélangez les couleurs avec des curseurs",
+  "Une vue caméra pour le daltonisme"
+ ],
+ "iw-IL": [
+  "זהו כל צבע עם המצלמה",
+  "בחרו צבעים מהתמונות שלכם",
+  "שם הצבע, HEX, RGB, HSV, HSL",
+  "צבעים תואמים והרמוניות",
+  "שמרו צבעים ובנו פלטות",
+  "ערכו וייצאו את הפלטות שלכם",
+  "ערבבו כל צבע עם מחוונים",
+  "תצוגת מצלמה לעיוורון צבעים"
+ ],
+ "hi-IN": [
+  "कैमरे से कोई भी रंग पहचानें",
+  "अपनी फ़ोटो से रंग चुनें",
+  "रंग का नाम, HEX, RGB, HSV, HSL",
+  "मिलते-जुलते रंग और हार्मनी",
+  "रंग सेव करें, पैलेट बनाएं",
+  "पैलेट एडिट करें और एक्सपोर्ट करें",
+  "स्लाइडर से कोई भी रंग मिलाएं",
+  "कलर ब्लाइंडनेस के लिए कैमरा व्यू"
+ ],
+ "hu-HU": [
+  "Ismerj fel bármilyen színt kamerával",
+  "Válassz színeket a fotóidról",
+  "Színnév, HEX, RGB, HSV, HSL",
+  "Illő színek és harmóniák",
+  "Mentsd a színeket, készíts palettát",
+  "Szerkeszd és exportáld a palettáid",
+  "Keverj színt csúszkákkal",
+  "Kameranézet színtévesztőknek"
+ ],
+ "id": [
+  "Kenali warna apa pun dengan kamera",
+  "Pilih warna dari foto Anda",
+  "Nama warna, HEX, RGB, HSV, HSL",
+  "Warna senada dan harmoni warna",
+  "Simpan warna dan buat palet",
+  "Edit dan ekspor palet Anda",
+  "Campur warna apa pun dengan penggeser",
+  "Tampilan kamera untuk buta warna"
+ ],
+ "it-IT": [
+  "Riconosci ogni colore con la fotocamera",
+  "Scegli i colori dalle tue foto",
+  "Nome colore, HEX, RGB, HSV, HSL",
+  "Colori abbinati e armonie",
+  "Salva i colori e crea palette",
+  "Modifica ed esporta le tue palette",
+  "Mescola ogni colore con gli slider",
+  "Vista fotocamera per il daltonismo"
+ ],
+ "ja-JP": [
+  "カメラでどんな色もすぐ判別",
+  "写真から色を選べる",
+  "色名、HEX、RGB、HSV、HSL",
+  "相性のよい色と配色",
+  "色を保存してパレットを作成",
+  "パレットを編集してエクスポート",
+  "スライダーで自由に色を作る",
+  "色覚サポートのカメラビュー"
+ ],
+ "ko-KR": [
+  "카메라로 모든 색상을 식별",
+  "사진에서 색상 추출",
+  "색상 이름, HEX, RGB, HSV, HSL",
+  "어울리는 색상과 색상 조화",
+  "색상을 저장하고 팔레트 만들기",
+  "팔레트 편집 및 내보내기",
+  "슬라이더로 원하는 색 만들기",
+  "색각 이상을 위한 카메라 화면"
+ ],
+ "ms": [
+  "Kenali sebarang warna dengan kamera",
+  "Pilih warna daripada foto anda",
+  "Nama warna, HEX, RGB, HSV, HSL",
+  "Warna sepadan dan harmoni warna",
+  "Simpan warna dan bina palet",
+  "Edit dan eksport palet anda",
+  "Campur sebarang warna dengan gelangsar",
+  "Paparan kamera untuk buta warna"
+ ],
+ "no-NO": [
+  "Finn enhver farge med kameraet",
+  "Velg farger fra bildene dine",
+  "Fargenavn, HEX, RGB, HSV, HSL",
+  "Matchende farger og harmonier",
+  "Lagre farger og lag paletter",
+  "Rediger og eksporter paletter",
+  "Bland enhver farge med glidere",
+  "Kameravisning for fargeblindhet"
+ ],
+ "nl-NL": [
+  "Herken elke kleur met je camera",
+  "Kies kleuren uit je foto's",
+  "Kleurnaam, HEX, RGB, HSV, HSL",
+  "Passende kleuren en harmonieën",
+  "Bewaar kleuren, maak paletten",
+  "Bewerk en exporteer je paletten",
+  "Meng elke kleur met schuifbalken",
+  "Camerabeeld bij kleurenblindheid"
+ ],
+ "pl-PL": [
+  "Rozpoznaj każdy kolor aparatem",
+  "Pobieraj kolory ze zdjęć",
+  "Nazwa koloru, HEX, RGB, HSV, HSL",
+  "Pasujące kolory i harmonie",
+  "Zapisuj kolory i twórz palety",
+  "Edytuj i eksportuj swoje palety",
+  "Mieszaj dowolny kolor suwakami",
+  "Podgląd z aparatu dla daltonistów"
+ ],
+ "pt-BR": [
+  "Identifique qualquer cor com a câmera",
+  "Escolha cores das suas fotos",
+  "Nome da cor, HEX, RGB, HSV, HSL",
+  "Cores combinando e harmonias",
+  "Salve cores e crie paletas",
+  "Edite e exporte suas paletas",
+  "Misture qualquer cor com controles",
+  "Visão de câmera para daltonismo"
+ ],
+ "ro": [
+  "Identifică orice culoare cu camera",
+  "Alege culori din fotografiile tale",
+  "Nume culoare, HEX, RGB, HSV, HSL",
+  "Culori potrivite și armonii",
+  "Salvează culori și creează palete",
+  "Editează și exportă paletele tale",
+  "Amestecă orice culoare cu glisoare",
+  "Vizualizare cameră pentru daltonism"
+ ],
+ "ru-RU": [
+  "Определяйте любой цвет камерой",
+  "Выбирайте цвета из своих фото",
+  "Название цвета, HEX, RGB, HSV, HSL",
+  "Подходящие цвета и гармонии",
+  "Сохраняйте цвета, создавайте палитры",
+  "Редактируйте и экспортируйте палитры",
+  "Смешивайте любой цвет ползунками",
+  "Камера для людей с дальтонизмом"
+ ],
+ "sv-SE": [
+  "Identifiera färger med kameran",
+  "Välj färger från dina foton",
+  "Färgnamn, HEX, RGB, HSV, HSL",
+  "Matchande färger och harmonier",
+  "Spara färger och skapa paletter",
+  "Redigera och exportera paletter",
+  "Blanda färger med reglage",
+  "Kameravy för färgblindhet"
+ ],
+ "th": [
+  "ระบุสีทุกอย่างด้วยกล้อง",
+  "เลือกสีจากรูปภาพของคุณ",
+  "ชื่อสี HEX, RGB, HSV, HSL",
+  "สีที่เข้ากันและความกลมกลืน",
+  "บันทึกสีและสร้างจานสี",
+  "แก้ไขและส่งออกจานสี",
+  "ผสมสีได้ด้วยแถบเลื่อน",
+  "มุมมองกล้องสำหรับคนตาบอดสี"
+ ],
+ "tr-TR": [
+  "Kameranızla her rengi tanıyın",
+  "Fotoğraflarınızdan renk seçin",
+  "Renk adı, HEX, RGB, HSV, HSL",
+  "Uyumlu renkler ve harmoniler",
+  "Renkleri kaydedin, palet oluşturun",
+  "Paletlerinizi düzenleyin, dışa aktarın",
+  "Kaydırıcılarla her rengi karıştırın",
+  "Renk körlüğü için kamera görünümü"
+ ],
+ "uk": [
+  "Визначайте будь-який колір камерою",
+  "Обирайте кольори з ваших фото",
+  "Назва кольору, HEX, RGB, HSV, HSL",
+  "Підібрані кольори й гармонії",
+  "Зберігайте кольори, створюйте палітри",
+  "Редагуйте й експортуйте палітри",
+  "Змішуйте колір повзунками",
+  "Режим камери для дальтоніків"
+ ],
+ "ur": [
+  "کیمرے سے کوئی بھی رنگ پہچانیں",
+  "اپنی تصویروں سے رنگ چنیں",
+  "رنگ کا نام، HEX، RGB، HSV، HSL",
+  "ملتے جلتے رنگ اور امتزاج",
+  "رنگ محفوظ کریں، پیلیٹ بنائیں",
+  "پیلیٹ ایڈٹ اور ایکسپورٹ کریں",
+  "سلائیڈرز سے کوئی بھی رنگ ملائیں",
+  "رنگ اندھے پن کے لیے کیمرا ویو"
+ ],
+ "vi": [
+  "Nhận diện mọi màu bằng camera",
+  "Chọn màu từ ảnh của bạn",
+  "Tên màu, HEX, RGB, HSV, HSL",
+  "Màu phối hợp và hài hòa",
+  "Lưu màu và tạo bảng màu",
+  "Chỉnh sửa và xuất bảng màu",
+  "Pha mọi màu bằng thanh trượt",
+  "Chế độ camera cho người mù màu"
+ ],
+ "zh-CN": [
+  "用相机识别任何颜色",
+  "从照片中取色",
+  "颜色名称、HEX、RGB、HSV、HSL",
+  "匹配颜色与配色方案",
+  "保存颜色，创建调色板",
+  "编辑并导出你的调色板",
+  "用滑块调出任意颜色",
+  "为色盲提供的相机画面"
+ ],
+ "zh-TW": [
+  "用相機辨識任何顏色",
+  "從相片中取色",
+  "顏色名稱、HEX、RGB、HSV、HSL",
+  "配對顏色與配色方案",
+  "儲存顏色，建立調色盤",
+  "編輯並匯出你的調色盤",
+  "用滑桿調出任意顏色",
+  "為色盲提供的相機畫面"
+ ]
+}

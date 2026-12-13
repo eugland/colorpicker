@@ -1,0 +1,48 @@
+Color Picker: Peek & Capture ay color picker, color detector at palette maker para sa iyong telepono. Itutok ang camera sa kahit anong bagay, o magbukas ng litrato, at makikita agad ang pangalan ng kulay at ang mga code nitong HEX, RGB, HSV at HSL. I-save ang mga kulay na gusto mo at bumuo ng mga palette para sa susunod mong proyekto.
+
+Walang ads. Walang account. Simple at kalmadong disenyo.
+
+KILALANIN ANG MGA KULAY GAMIT ANG CAMERA
+• Live na color picker: itutok ang crosshair at basahin ang pangalan at code ng kulay nang real time
+• Mag-pinch para mag-zoom sa maliliit na detalye
+• Baguhin ang laki at hugis ng crosshair
+• Ipinapakita ng bawat resulta kung gaano kalapit ang pangalan sa totoong kulay
+
+KUMUHA NG KULAY MULA SA MGA LITRATO
+• Magbukas ng kahit anong larawan mula sa gallery at mag-tap para kumuha ng kulay, parang eyedropper
+• Direktang i-share ang larawan mula sa ibang app papunta sa color picker
+• Mag-ipon ng ilang kulay mula sa isang litrato at itago ang mga ito bilang palette
+
+MGA PANGALAN AT CODE NG KULAY
+• Mahigit 1,000 pangalan ng kulay
+• Mga halaga ng HEX, RGB, HSV at HSL, handa nang kopyahin
+• Maghanap ng kulay ayon sa pangalan o HEX code
+• Contrast sa puti at itim na teksto
+• Mga katulad na kulay, shade, tint at tone
+
+PALETTE GENERATOR
+• Mga ideya sa color harmony: complementary, analogous, triadic, split-complementary, tetradic at square
+• Mga palette na may pangalan, tag at tala
+• Ayusin ang pagkakasunod-sunod, i-edit at alisin ang mga kulay
+• Kopyahin ang lahat ng HEX value, o i-export ang palette bilang CSS variables o CSV
+
+IBA PANG TOOL
+• Slider ng kulay: maghalo ng kulay gamit ang mga slider ng RGB, HSL, HSV o CMYK at makita ang pangalan nito nang live
+• Color-blind enhancer: live na camera view na nagpapadali sa pagkilala ng pagkakaiba ng mga kulay (Android 13 pataas)
+• Light at dark na tema
+• 34 na wika
+
+PARA KANINO ITO
+• Mga designer at artist: kumuha ng mga kulay mula sa paligid at gawing palette
+• Mga web at app developer: kunin ang HEX at RGB code at kopyahin ang CSS sa isang tap
+• Mga proyekto sa bahay at DIY: alamin ang pangalan at code ng kulay ng pader, tela o gamit at dalhin sa tindahan bilang reference
+• Mga taong color blind: basahin ang pangalan ng kulay na hindi mo matukoy
+• Sinumang nagtatanong ng “anong kulay ito?”
+
+PRIVACY
+• Pino-proseso sa iyong device ang mga frame ng camera at mga litrato at hindi kailanman ina-upload
+• Nananatili sa iyong device ang mga na-save na kulay at palette
+• Walang account at walang sign-in
+• Nangongolekta ang app ng anonymous na usage statistics para matulungan kaming mapabuti ito
+
+Tandaan: reference lang ang mga kulay. Binabago ng camera, ng ilaw at ng screen ang itsura ng kulay, kaya maaaring iba ang resulta sa totoong bagay.

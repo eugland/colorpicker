@@ -1,0 +1,1 @@
+Nhận diện màu bằng camera hoặc ảnh. Xem tên màu, HEX, RGB. Lưu bảng màu.
