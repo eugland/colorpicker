@@ -1,3 +1,4 @@
 # Path to the Google Play service account key. Keep the key out of the repository.
+UI.user_error!("Set the environment variable PLAY_JSON_KEY to the path of the Google Play key file.") if ENV["PLAY_JSON_KEY"].to_s.empty?
 json_key_file(ENV["PLAY_JSON_KEY"])
 package_name("com.primortex.color")

@@ -15,6 +15,22 @@ For _fastlane_ installation instructions, see [Installing _fastlane_](https://do
 
 ## Android
 
+### android internal
+
+```sh
+[bundle exec] fastlane android internal
+```
+
+Build a signed release bundle and upload it to the internal testing track.
+
+### android promote
+
+```sh
+[bundle exec] fastlane android promote
+```
+
+Move the newest internal testing release to production, for 20% of users first.
+
 ### android check_listing
 
 ```sh

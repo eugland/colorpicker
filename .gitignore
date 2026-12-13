@@ -21,3 +21,6 @@ local.properties
 
 # Python cache of the scripts
 __pycache__/
+
+# fastlane run report
+fastlane/report.xml

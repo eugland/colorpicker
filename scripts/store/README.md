@@ -56,11 +56,12 @@ Both need a Google Play service account key. Keep the key file outside the repos
 the environment variable `PLAY_JSON_KEY` to its path. In Play Console the service account needs
 the app permission "Manage store presence". On Windows, run fastlane from PowerShell.
 
-`fastlane internal` builds a signed release bundle with the next version code and uploads it to
-the internal testing track. It needs the signing variables that `app/build.gradle.kts` reads
+`fastlane internal` builds a signed release bundle with the version code of
+`app/build.gradle.kts` and uploads it to the internal testing track. It needs the signing variables that `app/build.gradle.kts` reads
 (`KEYSTORE_PATH`, `KEYSTORE_PASSWORD`, `KEY_PASSWORD`) and the app permission "Release apps to
 testing tracks". `fastlane promote` moves that release to production for 20% of users; it needs
-the app permission "Release to production".
+the app permission "Release to production". Without that permission, promote the release in
+Play Console (see `.claude/skills/publish-release/SKILL.md`).
 
 Google Play takes the
 promo video as a YouTube link: upload `build/store/promo.mp4` to YouTube and put the link in

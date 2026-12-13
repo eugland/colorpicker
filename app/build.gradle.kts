@@ -19,8 +19,9 @@ android {
         applicationId = "com.primortex.color"
         minSdk = 26
         targetSdk = 36
-        // A release script can give a higher code: ./gradlew bundleRelease -PversionCode=8
-        versionCode = (findProperty("versionCode") as String?)?.toInt() ?: 7
+        // Google Play already has the codes 1 to 5 and 7.
+        // A release script can give a higher code: ./gradlew bundleRelease -PversionCode=9
+        versionCode = (findProperty("versionCode") as String?)?.toInt() ?: 8
         versionName = "1.1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

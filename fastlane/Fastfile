@@ -1,25 +1,18 @@
 default_platform(:android)
 
-# The highest version code that Google Play has in a track, or 0 when the track is empty.
-def highest_version_code(track)
-  google_play_track_version_codes(track: track).max || 0
-rescue StandardError
-  0
-end
-
 platform :android do
-  desc "Build a signed release bundle with the next version code and upload it to the internal testing track."
+  desc "Build a signed release bundle and upload it to the internal testing track."
   lane :internal do
-    version_code = [highest_version_code("internal"), highest_version_code("production")].max + 1
+    # The version code is the one in app/build.gradle.kts. Google Play refuses a code it has seen.
     gradle(
       gradle_path: FastlaneCore::Helper.windows? ? "gradlew.bat" : "./gradlew",
       task: "bundle",
-      build_type: "Release",
-      properties: { "versionCode" => version_code }
+      build_type: "Release"
     )
     # Release notes come from metadata/android/<language>/changelogs/<version code>.txt
     upload_to_play_store(
       track: "internal",
+      skip_upload_apk: true,
       skip_upload_metadata: true,
       skip_upload_images: true,
       skip_upload_screenshots: true
