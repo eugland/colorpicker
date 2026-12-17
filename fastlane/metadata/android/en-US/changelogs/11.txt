@@ -1,0 +1,5 @@
+Made for tablets and Chromebooks:
+• Wide screens show two columns
+• Saved colors and palettes open next to their details
+• Ctrl+C copies a color's HEX code
+• Arabic, Hebrew and Urdu: HEX codes and the color slider now display correctly

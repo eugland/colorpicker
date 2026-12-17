@@ -4,10 +4,14 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -43,8 +47,10 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.platform.LocalLayoutDirection
 import com.primortex.color.i18n.stringResource
 import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.core.graphics.ColorUtils
 import androidx.hilt.navigation.compose.hiltViewModel
@@ -59,9 +65,14 @@ import com.primortex.color.ui.components.ColorBuddy
 import com.primortex.color.ui.components.ColorDetailsBottomSheet
 import com.primortex.color.ui.components.ScreenScaffold
 import com.primortex.color.ui.theme.swatchMat
+import com.primortex.color.ui.util.ContentMaxWidth
+import com.primortex.color.ui.util.WideContentMaxWidth
+import com.primortex.color.ui.util.WidthClass
+import com.primortex.color.ui.util.windowWidthClass
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import android.graphics.Color as AndroidColor
+import com.primortex.color.ui.util.ltr
 
 private enum class SliderMode { RGB, HSL, HSV, CMYK }
 
@@ -117,254 +128,270 @@ fun ColorSliderScreen(
     }
     val cmyk = remember(argb) { rgbToCmyk(rgb.first, rgb.second, rgb.third) }
 
+    // Wide windows: the color on the left, the sliders on the right.
+    val twoColumns = windowWidthClass() == WidthClass.Expanded
+    val previewPart: @Composable ColumnScope.() -> Unit = {
+        ColorPreviewCard(
+            name = nearestName,
+            hex = hex,
+            argb = argb,
+            onClick = { showColorDetails = true }
+        )
+
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            val rgbText = "RGB ${rgb.first}, ${rgb.second}, ${rgb.third}"
+            val hslText =
+                "HSL ${hsl[0].toInt()}°, ${(hsl[1] * 100).toInt()}%, ${(hsl[2] * 100).toInt()}%"
+            val hsvText =
+                "HSV ${hsv[0].toInt()}°, ${(hsv[1] * 100).toInt()}%, ${(hsv[2] * 100).toInt()}%"
+            val cmykText = "CMYK ${cmyk.c}%, ${cmyk.m}%, ${cmyk.y}%, ${cmyk.k}%"
+
+            AssistChip(
+                onClick = {
+                    clipboard.setText(AnnotatedString(rgbText))
+                    recentPicksService.addPick(picked, source = "color_slider_copy")
+                },
+                label = { Text(rgbText) }
+            )
+            AssistChip(
+                onClick = {
+                    clipboard.setText(AnnotatedString(cmykText))
+                    recentPicksService.addPick(picked, source = "color_slider_copy")
+                },
+                label = { Text(cmykText) }
+            )
+            AssistChip(
+                onClick = {
+                    clipboard.setText(AnnotatedString(hslText))
+                    recentPicksService.addPick(picked, source = "color_slider_copy")
+                },
+                label = { Text(hslText) }
+            )
+            AssistChip(
+                onClick = {
+                    clipboard.setText(AnnotatedString(hsvText))
+                    recentPicksService.addPick(picked, source = "color_slider_copy")
+                },
+                label = { Text(hsvText) }
+            )
+
+        }
+    }
+    val sliderPart: @Composable ColumnScope.() -> Unit = {
+        Text(
+            stringResource(R.string.sliders_label),
+            style = MaterialTheme.typography.titleMedium
+        )
+
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            SliderMode.entries.forEach { mode ->
+                FilterChip(
+                    selected = sliderMode == mode,
+                    onClick = { sliderMode = mode },
+                    label = { Text(mode.name) }
+                )
+            }
+        }
+
+        when (sliderMode) {
+            SliderMode.RGB -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(
+                    stringResource(R.string.rgb_label),
+                    style = MaterialTheme.typography.titleMedium
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.red_label),
+                    value = rgb.first.toFloat(),
+                    valueRange = 0f..255f,
+                    track = listOf(toArgb(0, rgb.second, rgb.third), toArgb(255, rgb.second, rgb.third)),
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = toArgb(value.toInt(), rgb.second, rgb.third)
+                    }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.green_label),
+                    value = rgb.second.toFloat(),
+                    valueRange = 0f..255f,
+                    track = listOf(toArgb(rgb.first, 0, rgb.third), toArgb(rgb.first, 255, rgb.third)),
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = toArgb(rgb.first, value.toInt(), rgb.third)
+                    }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.blue_label),
+                    value = rgb.third.toFloat(),
+                    valueRange = 0f..255f,
+                    track = listOf(toArgb(rgb.first, rgb.second, 0), toArgb(rgb.first, rgb.second, 255)),
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = toArgb(rgb.first, rgb.second, value.toInt())
+                    }
+                )
+            }
+
+            SliderMode.HSL -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(
+                    stringResource(R.string.hsl_label),
+                    style = MaterialTheme.typography.titleMedium
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.hue_label),
+                    value = hsl[0],
+                    valueRange = 0f..360f,
+                    steps = 0,
+                    track = hueStops { h -> ColorUtils.HSLToColor(floatArrayOf(h, hsl[1], hsl[2])) },
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = ColorUtils.HSLToColor(floatArrayOf(value, hsl[1], hsl[2]))
+                    }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.saturation_label),
+                    value = hsl[1] * 100f,
+                    valueRange = 0f..100f,
+                    track = listOf(0f, 1f).map { ColorUtils.HSLToColor(floatArrayOf(hsl[0], it, hsl[2])) },
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = ColorUtils.HSLToColor(floatArrayOf(hsl[0], value / 100f, hsl[2]))
+                    },
+                    valueFormatter = { v -> "${v.toInt()}%" }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.lightness_label),
+                    value = hsl[2] * 100f,
+                    valueRange = 0f..100f,
+                    track = listOf(0f, 0.5f, 1f).map { ColorUtils.HSLToColor(floatArrayOf(hsl[0], hsl[1], it)) },
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = ColorUtils.HSLToColor(floatArrayOf(hsl[0], hsl[1], value / 100f))
+                    },
+                    valueFormatter = { v -> "${v.toInt()}%" }
+                )
+            }
+
+            SliderMode.HSV -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(
+                    stringResource(R.string.hsv_label),
+                    style = MaterialTheme.typography.titleMedium
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.hue_label),
+                    value = hsv[0],
+                    valueRange = 0f..360f,
+                    steps = 0,
+                    track = hueStops { h -> AndroidColor.HSVToColor(floatArrayOf(h, hsv[1], hsv[2])) },
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = AndroidColor.HSVToColor(floatArrayOf(value, hsv[1], hsv[2]))
+                    }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.saturation_label),
+                    value = hsv[1] * 100f,
+                    valueRange = 0f..100f,
+                    track = listOf(0f, 1f).map { AndroidColor.HSVToColor(floatArrayOf(hsv[0], it, hsv[2])) },
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb =
+                            AndroidColor.HSVToColor(floatArrayOf(hsv[0], value / 100f, hsv[2]))
+                    },
+                    valueFormatter = { v -> "${v.toInt()}%" }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.value_label),
+                    value = hsv[2] * 100f,
+                    valueRange = 0f..100f,
+                    track = listOf(0f, 1f).map { AndroidColor.HSVToColor(floatArrayOf(hsv[0], hsv[1], it)) },
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb =
+                            AndroidColor.HSVToColor(floatArrayOf(hsv[0], hsv[1], value / 100f))
+                    },
+                    valueFormatter = { v -> "${v.toInt()}%" }
+                )
+            }
+
+            SliderMode.CMYK -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(
+                    stringResource(R.string.cmyk_label),
+                    style = MaterialTheme.typography.titleMedium
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.cyan_label),
+                    value = cmyk.c.toFloat(),
+                    valueRange = 0f..100f,
+                    track = listOf(cmykToArgb(0, cmyk.m, cmyk.y, cmyk.k), cmykToArgb(100, cmyk.m, cmyk.y, cmyk.k)),
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = cmykToArgb(value.toInt(), cmyk.m, cmyk.y, cmyk.k)
+                    },
+                    valueFormatter = { v -> "${v.toInt()}%" }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.magenta_label),
+                    value = cmyk.m.toFloat(),
+                    valueRange = 0f..100f,
+                    track = listOf(cmykToArgb(cmyk.c, 0, cmyk.y, cmyk.k), cmykToArgb(cmyk.c, 100, cmyk.y, cmyk.k)),
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = cmykToArgb(cmyk.c, value.toInt(), cmyk.y, cmyk.k)
+                    },
+                    valueFormatter = { v -> "${v.toInt()}%" }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.yellow_label),
+                    value = cmyk.y.toFloat(),
+                    valueRange = 0f..100f,
+                    track = listOf(cmykToArgb(cmyk.c, cmyk.m, 0, cmyk.k), cmykToArgb(cmyk.c, cmyk.m, 100, cmyk.k)),
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = cmykToArgb(cmyk.c, cmyk.m, value.toInt(), cmyk.k)
+                    },
+                    valueFormatter = { v -> "${v.toInt()}%" }
+                )
+                LabeledSlider(
+                    label = stringResource(R.string.black_label),
+                    value = cmyk.k.toFloat(),
+                    valueRange = 0f..100f,
+                    track = listOf(cmykToArgb(cmyk.c, cmyk.m, cmyk.y, 0), cmykToArgb(cmyk.c, cmyk.m, cmyk.y, 100)),
+                    thumbArgb = argb,
+                    onValueChange = { value ->
+                        argb = cmykToArgb(cmyk.c, cmyk.m, cmyk.y, value.toInt())
+                    },
+                    valueFormatter = { v -> "${v.toInt()}%" }
+                )
+            }
+        }
+    }
+
     ScreenScaffold(
         titleRes = R.string.color_slider,
         innerPadding = innerPadding,
-        onBack = onBack
+        onBack = onBack,
+        contentMaxWidth = if (twoColumns) WideContentMaxWidth else ContentMaxWidth
     ) {
-        Column(
-            modifier = Modifier.fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(18.dp)
-        ) {
-            ColorPreviewCard(
-                name = nearestName,
-                hex = hex,
-                argb = argb,
-                onClick = { showColorDetails = true }
-            )
-
-            FlowRow(
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                val rgbText = "RGB ${rgb.first}, ${rgb.second}, ${rgb.third}"
-                val hslText =
-                    "HSL ${hsl[0].toInt()}°, ${(hsl[1] * 100).toInt()}%, ${(hsl[2] * 100).toInt()}%"
-                val hsvText =
-                    "HSV ${hsv[0].toInt()}°, ${(hsv[1] * 100).toInt()}%, ${(hsv[2] * 100).toInt()}%"
-                val cmykText = "CMYK ${cmyk.c}%, ${cmyk.m}%, ${cmyk.y}%, ${cmyk.k}%"
-
-                AssistChip(
-                    onClick = {
-                        clipboard.setText(AnnotatedString(rgbText))
-                        recentPicksService.addPick(picked, source = "color_slider_copy")
-                    },
-                    label = { Text(rgbText) }
-                )
-                AssistChip(
-                    onClick = {
-                        clipboard.setText(AnnotatedString(cmykText))
-                        recentPicksService.addPick(picked, source = "color_slider_copy")
-                    },
-                    label = { Text(cmykText) }
-                )
-                AssistChip(
-                    onClick = {
-                        clipboard.setText(AnnotatedString(hslText))
-                        recentPicksService.addPick(picked, source = "color_slider_copy")
-                    },
-                    label = { Text(hslText) }
-                )
-                AssistChip(
-                    onClick = {
-                        clipboard.setText(AnnotatedString(hsvText))
-                        recentPicksService.addPick(picked, source = "color_slider_copy")
-                    },
-                    label = { Text(hsvText) }
-                )
-
+        // Scrolls when the window is short: a phone or tablet in landscape.
+        val column = Modifier.verticalScroll(rememberScrollState())
+        val spacing = Arrangement.spacedBy(18.dp)
+        if (twoColumns) {
+            Row(Modifier.fillMaxSize(), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+                Column(column.weight(1f), verticalArrangement = spacing) { previewPart() }
+                Column(column.weight(1f), verticalArrangement = spacing) { sliderPart() }
             }
-
-            Text(
-                stringResource(R.string.sliders_label),
-                style = MaterialTheme.typography.titleMedium
-            )
-
-            FlowRow(
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                SliderMode.entries.forEach { mode ->
-                    FilterChip(
-                        selected = sliderMode == mode,
-                        onClick = { sliderMode = mode },
-                        label = { Text(mode.name) }
-                    )
-                }
-            }
-
-            when (sliderMode) {
-                SliderMode.RGB -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Text(
-                        stringResource(R.string.rgb_label),
-                        style = MaterialTheme.typography.titleMedium
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.red_label),
-                        value = rgb.first.toFloat(),
-                        valueRange = 0f..255f,
-                        track = listOf(toArgb(0, rgb.second, rgb.third), toArgb(255, rgb.second, rgb.third)),
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = toArgb(value.toInt(), rgb.second, rgb.third)
-                        }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.green_label),
-                        value = rgb.second.toFloat(),
-                        valueRange = 0f..255f,
-                        track = listOf(toArgb(rgb.first, 0, rgb.third), toArgb(rgb.first, 255, rgb.third)),
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = toArgb(rgb.first, value.toInt(), rgb.third)
-                        }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.blue_label),
-                        value = rgb.third.toFloat(),
-                        valueRange = 0f..255f,
-                        track = listOf(toArgb(rgb.first, rgb.second, 0), toArgb(rgb.first, rgb.second, 255)),
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = toArgb(rgb.first, rgb.second, value.toInt())
-                        }
-                    )
-                }
-
-                SliderMode.HSL -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Text(
-                        stringResource(R.string.hsl_label),
-                        style = MaterialTheme.typography.titleMedium
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.hue_label),
-                        value = hsl[0],
-                        valueRange = 0f..360f,
-                        steps = 0,
-                        track = hueStops { h -> ColorUtils.HSLToColor(floatArrayOf(h, hsl[1], hsl[2])) },
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = ColorUtils.HSLToColor(floatArrayOf(value, hsl[1], hsl[2]))
-                        }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.saturation_label),
-                        value = hsl[1] * 100f,
-                        valueRange = 0f..100f,
-                        track = listOf(0f, 1f).map { ColorUtils.HSLToColor(floatArrayOf(hsl[0], it, hsl[2])) },
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = ColorUtils.HSLToColor(floatArrayOf(hsl[0], value / 100f, hsl[2]))
-                        },
-                        valueFormatter = { v -> "${v.toInt()}%" }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.lightness_label),
-                        value = hsl[2] * 100f,
-                        valueRange = 0f..100f,
-                        track = listOf(0f, 0.5f, 1f).map { ColorUtils.HSLToColor(floatArrayOf(hsl[0], hsl[1], it)) },
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = ColorUtils.HSLToColor(floatArrayOf(hsl[0], hsl[1], value / 100f))
-                        },
-                        valueFormatter = { v -> "${v.toInt()}%" }
-                    )
-                }
-
-                SliderMode.HSV -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Text(
-                        stringResource(R.string.hsv_label),
-                        style = MaterialTheme.typography.titleMedium
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.hue_label),
-                        value = hsv[0],
-                        valueRange = 0f..360f,
-                        steps = 0,
-                        track = hueStops { h -> AndroidColor.HSVToColor(floatArrayOf(h, hsv[1], hsv[2])) },
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = AndroidColor.HSVToColor(floatArrayOf(value, hsv[1], hsv[2]))
-                        }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.saturation_label),
-                        value = hsv[1] * 100f,
-                        valueRange = 0f..100f,
-                        track = listOf(0f, 1f).map { AndroidColor.HSVToColor(floatArrayOf(hsv[0], it, hsv[2])) },
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb =
-                                AndroidColor.HSVToColor(floatArrayOf(hsv[0], value / 100f, hsv[2]))
-                        },
-                        valueFormatter = { v -> "${v.toInt()}%" }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.value_label),
-                        value = hsv[2] * 100f,
-                        valueRange = 0f..100f,
-                        track = listOf(0f, 1f).map { AndroidColor.HSVToColor(floatArrayOf(hsv[0], hsv[1], it)) },
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb =
-                                AndroidColor.HSVToColor(floatArrayOf(hsv[0], hsv[1], value / 100f))
-                        },
-                        valueFormatter = { v -> "${v.toInt()}%" }
-                    )
-                }
-
-                SliderMode.CMYK -> Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    Text(
-                        stringResource(R.string.cmyk_label),
-                        style = MaterialTheme.typography.titleMedium
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.cyan_label),
-                        value = cmyk.c.toFloat(),
-                        valueRange = 0f..100f,
-                        track = listOf(cmykToArgb(0, cmyk.m, cmyk.y, cmyk.k), cmykToArgb(100, cmyk.m, cmyk.y, cmyk.k)),
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = cmykToArgb(value.toInt(), cmyk.m, cmyk.y, cmyk.k)
-                        },
-                        valueFormatter = { v -> "${v.toInt()}%" }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.magenta_label),
-                        value = cmyk.m.toFloat(),
-                        valueRange = 0f..100f,
-                        track = listOf(cmykToArgb(cmyk.c, 0, cmyk.y, cmyk.k), cmykToArgb(cmyk.c, 100, cmyk.y, cmyk.k)),
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = cmykToArgb(cmyk.c, value.toInt(), cmyk.y, cmyk.k)
-                        },
-                        valueFormatter = { v -> "${v.toInt()}%" }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.yellow_label),
-                        value = cmyk.y.toFloat(),
-                        valueRange = 0f..100f,
-                        track = listOf(cmykToArgb(cmyk.c, cmyk.m, 0, cmyk.k), cmykToArgb(cmyk.c, cmyk.m, 100, cmyk.k)),
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = cmykToArgb(cmyk.c, cmyk.m, value.toInt(), cmyk.k)
-                        },
-                        valueFormatter = { v -> "${v.toInt()}%" }
-                    )
-                    LabeledSlider(
-                        label = stringResource(R.string.black_label),
-                        value = cmyk.k.toFloat(),
-                        valueRange = 0f..100f,
-                        track = listOf(cmykToArgb(cmyk.c, cmyk.m, cmyk.y, 0), cmykToArgb(cmyk.c, cmyk.m, cmyk.y, 100)),
-                        thumbArgb = argb,
-                        onValueChange = { value ->
-                            argb = cmykToArgb(cmyk.c, cmyk.m, cmyk.y, value.toInt())
-                        },
-                        valueFormatter = { v -> "${v.toInt()}%" }
-                    )
-                }
+        } else {
+            Column(column.fillMaxWidth(), verticalArrangement = spacing) {
+                previewPart()
+                sliderPart()
             }
         }
     }
@@ -413,7 +440,7 @@ private fun ColorPreviewCard(
 
                     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         Text(name, style = MaterialTheme.typography.titleLarge)
-                        Text(hex, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(ltr(hex), color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
 
@@ -469,7 +496,9 @@ private fun LabeledSlider(
                 )
             },
             track = {
-                val stops = remember(track) { track.map { Color(it) } }
+                // The slider runs right to left in Arabic, Hebrew and Urdu; the colors must too.
+                val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+                val stops = remember(track, rtl) { track.map { Color(it) }.let { if (rtl) it.reversed() else it } }
                 // Drawn as two-stop segments. One gradient with all 7 hue stops crashes the
                 // Android emulator GL renderer (emulator 36.3.10 segfaults on first frame).
                 Canvas(

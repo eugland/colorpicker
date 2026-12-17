@@ -1,0 +1,5 @@
+Creat pentru tablete și Chromebookuri:
+• Ecranele late afișează două coloane
+• Culorile și paletele salvate se deschid lângă detaliile lor
+• Ctrl+C copiază codul HEX al unei culori
+• Arabă, ebraică și urdu: codurile HEX și glisorul de culoare se afișează acum corect

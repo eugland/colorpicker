@@ -1,0 +1,5 @@
+Tabletler ve Chromebook'lar için:
+• Geniş ekranlarda iki sütun
+• Kaydedilen renkler ve paletler ayrıntılarının yanında açılır
+• Ctrl+C bir rengin HEX kodunu kopyalar
+• Arapça, İbranice ve Urduca: HEX kodları ve renk kaydırıcısı artık doğru görünüyor

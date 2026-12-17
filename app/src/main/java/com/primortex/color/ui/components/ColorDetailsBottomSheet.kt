@@ -52,6 +52,7 @@ import com.primortex.color.app.PickedColor
 import com.primortex.color.service.ColorDetails
 import com.primortex.color.ui.TestTags
 import kotlinx.coroutines.launch
+import com.primortex.color.ui.util.ltr
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -108,7 +109,7 @@ fun ColorDetailsBottomSheet(
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
-                        details.hex,
+                        ltr(details.hex),
                         style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         fontFamily = FontFamily.Monospace

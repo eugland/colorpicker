@@ -1,0 +1,5 @@
+Pro tablety a Chromebooky:
+• Široké obrazovky zobrazují dva sloupce
+• Uložené barvy a palety se otevírají vedle svých podrobností
+• Ctrl+C zkopíruje HEX kód barvy
+• Arabština, hebrejština a urdština: HEX kódy a barevný posuvník se nyní zobrazují správně

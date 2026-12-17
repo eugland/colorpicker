@@ -1,0 +1,5 @@
+Gemacht für Tablets und Chromebooks:
+• Breite Bildschirme zeigen zwei Spalten
+• Gespeicherte Farben und Paletten öffnen sich neben ihren Details
+• Strg+C kopiert den HEX-Code einer Farbe
+• Arabisch, Hebräisch und Urdu: HEX-Codes und Farbregler werden jetzt richtig angezeigt

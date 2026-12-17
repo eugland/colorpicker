@@ -1,0 +1,5 @@
+Gjord för surfplattor och Chromebooks:
+• Breda skärmar visar två kolumner
+• Sparade färger och paletter öppnas bredvid sina detaljer
+• Ctrl+C kopierar en färgs HEX-kod
+• Arabiska, hebreiska och urdu: HEX-koder och färgskjutreglaget visas nu rätt

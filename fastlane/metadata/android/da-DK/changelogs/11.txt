@@ -1,0 +1,5 @@
+Lavet til tablets og Chromebooks:
+• Brede skærme viser to kolonner
+• Gemte farver og paletter åbner ved siden af deres detaljer
+• Ctrl+C kopierer en farves HEX-kode
+• Arabisk, hebraisk og urdu: HEX-koder og farveskyderen vises nu korrekt

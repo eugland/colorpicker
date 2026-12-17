@@ -1,0 +1,5 @@
+Pensata per tablet e Chromebook:
+• Gli schermi larghi mostrano due colonne
+• Colori e palette salvati si aprono accanto ai loro dettagli
+• Ctrl+C copia il codice HEX di un colore
+• Arabo, ebraico e urdu: i codici HEX e lo slider colore ora si vedono correttamente

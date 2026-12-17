@@ -8,7 +8,9 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBackIosNew
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -19,12 +21,15 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.text.style.TextOverflow
 import com.primortex.color.i18n.stringResource
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.primortex.color.R
+import com.primortex.color.ui.util.ContentMaxWidth
 
 /**
  * Frame shared by the plain screens: a title bar, then [content].
@@ -39,6 +44,8 @@ import com.primortex.color.R
  * @param contentBehindBottomBar true lets [content] run to the bottom edge of the screen,
  *   behind the floating tab bar. The screen must then add the bottom of [innerPadding] to
  *   the end of its own scrolling content, so the last item can scroll clear of the bar.
+ * @param contentMaxWidth on a wide window [content] gets no wider than this and is centered.
+ *   [Dp.Infinity] for a screen that lays itself out for the full width.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -48,6 +55,7 @@ fun ScreenScaffold(
     onBack: (() -> Unit)? = null,
     collapsingHeader: Boolean = true,
     contentBehindBottomBar: Boolean = false,
+    contentMaxWidth: Dp = ContentMaxWidth,
     actions: @Composable RowScope.() -> Unit = {},
     content: @Composable ColumnScope.() -> Unit
 ) {
@@ -94,6 +102,9 @@ fun ScreenScaffold(
         Column(
             Modifier
                 .weight(1f)
+                .align(Alignment.CenterHorizontally)
+                .widthIn(max = contentMaxWidth)
+                .fillMaxWidth()
                 .padding(horizontal = 16.dp)
                 .padding(bottom = if (contentBehindBottomBar) 0.dp else 16.dp)
         ) {

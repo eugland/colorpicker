@@ -1,0 +1,5 @@
+Tehty tableteille ja Chromebookeille:
+• Leveillä näytöillä näkyy kaksi saraketta
+• Tallennetut värit ja paletit avautuvat tietojensa viereen
+• Ctrl+C kopioi värin HEX-koodin
+• Arabia, heprea ja urdu: HEX-koodit ja väriliukusäädin näkyvät nyt oikein

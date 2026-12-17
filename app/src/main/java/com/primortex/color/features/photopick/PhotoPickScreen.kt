@@ -8,6 +8,8 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -42,6 +44,7 @@ import coil.compose.AsyncImage
 import coil.compose.rememberAsyncImagePainter
 import coil.request.ImageRequest
 import com.primortex.color.R
+import com.primortex.color.ui.util.ContentMaxWidth
 import com.primortex.color.app.PickedColor
 import com.primortex.color.i18n.stringResource
 import com.primortex.color.service.ColorDetails
@@ -78,6 +81,10 @@ fun PhotoPickScreen(
                 modifier = Modifier
                     .navigationBarsPadding()
                     .padding(horizontal = 14.dp, vertical = 12.dp)
+                    // Wide windows: a dock of phone width, centered, keeps the controls together.
+                    .fillMaxWidth()
+                    .wrapContentWidth()
+                    .widthIn(max = ContentMaxWidth)
                     .fillMaxWidth(),
                 picked = uiState.pickedColor,
                 palette = uiState.palette,

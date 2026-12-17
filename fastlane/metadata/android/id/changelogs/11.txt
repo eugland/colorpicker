@@ -1,0 +1,5 @@
+Dibuat untuk tablet dan Chromebook:
+• Layar lebar menampilkan dua kolom
+• Warna dan palet tersimpan terbuka di samping detailnya
+• Ctrl+C menyalin kode HEX warna
+• Bahasa Arab, Ibrani, dan Urdu: kode HEX dan penggeser warna kini tampil dengan benar

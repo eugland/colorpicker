@@ -1,0 +1,5 @@
+Stworzona z myślą o tabletach i Chromebookach:
+• Na szerokich ekranach dwie kolumny
+• Zapisane kolory i palety otwierają się obok swoich szczegółów
+• Ctrl+C kopiuje kod HEX koloru
+• Arabski, hebrajski i urdu: kody HEX i suwak kolorów wyświetlają się teraz poprawnie

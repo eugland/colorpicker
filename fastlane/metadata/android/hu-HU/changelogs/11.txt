@@ -1,0 +1,5 @@
+Táblagépekre és Chromebookokra:
+• A széles képernyők két oszlopot mutatnak
+• A mentett színek és paletták a részleteik mellett nyílnak meg
+• A Ctrl+C kimásolja a szín HEX-kódját
+• Arab, héber és urdu: a HEX-kódok és a színcsúszka most helyesen jelennek meg

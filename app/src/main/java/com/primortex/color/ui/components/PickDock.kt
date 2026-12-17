@@ -54,6 +54,7 @@ import com.primortex.color.i18n.stringResource
 import com.primortex.color.service.argbToHex
 import com.primortex.color.ui.theme.swatchMat
 import kotlinx.coroutines.launch
+import com.primortex.color.ui.util.ltr
 
 private val BouncySpring = spring<Float>(
     dampingRatio = Spring.DampingRatioMediumBouncy,
@@ -104,7 +105,7 @@ fun PickDock(
                             overflow = TextOverflow.Ellipsis
                         )
                         Text(
-                            argbToHex(picked.argb),
+                            ltr(argbToHex(picked.argb)),
                             style = MaterialTheme.typography.labelLarge,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )

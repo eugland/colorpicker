@@ -69,12 +69,23 @@ import com.primortex.color.service.argbToHex
 import com.primortex.color.ui.theme.readableInkOn
 import com.primortex.color.ui.theme.swatchMat
 import java.util.Locale
+import com.primortex.color.ui.util.ltr
 
 /** WCAG AA contrast ratio for normal-size text. */
 private const val READABLE_CONTRAST = 4.5
 
 @Composable
 internal fun ColorDetailsContent(
+    uiState: ColorDetailsUiState,
+    onAction: (ColorDetailsUiAction) -> Unit
+) {
+    ColorDetailsSummary(uiState, onAction)
+    ColorDetailsRelated(uiState, onAction)
+}
+
+/** The color and its values: the hero card, HEX/RGB/HSV/HSL and contrast. */
+@Composable
+internal fun ColorDetailsSummary(
     uiState: ColorDetailsUiState,
     onAction: (ColorDetailsUiAction) -> Unit
 ) {
@@ -103,6 +114,16 @@ internal fun ColorDetailsContent(
     }
     Spacer(Modifier.height(14.dp))
     ContrastCard(details = d)
+}
+
+/** Colors that go with it: harmonies, tints, shades, tones and similar colors. */
+@Composable
+internal fun ColorDetailsRelated(
+    uiState: ColorDetailsUiState,
+    onAction: (ColorDetailsUiAction) -> Unit
+) {
+    val d = uiState.details
+    val copy: (String) -> Unit = { onAction(ColorDetailsUiAction.CopyValueClicked(it)) }
 
     SectionTitle(stringResource(R.string.harmonies))
     SectionCard {
@@ -221,7 +242,7 @@ private fun ColorHeroCard(
             Spacer(Modifier.height(2.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    hex,
+                    ltr(hex),
                     style = MaterialTheme.typography.titleMedium,
                     color = ink.copy(alpha = 0.85f)
                 )
@@ -280,7 +301,7 @@ private fun CopyRow(label: String, value: String, onClick: () -> Unit) {
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.width(56.dp)
         )
-        Text(value, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        Text(ltr(value), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
         Icon(
             Icons.Outlined.ContentCopy,
             contentDescription = null,
@@ -403,7 +424,7 @@ private fun SwatchStrip(label: String, argbs: List<Int>, onCopy: (String) -> Uni
                     StickerSwatch(a, 44.dp)
                     Spacer(Modifier.height(6.dp))
                     Text(
-                        hex,
+                        ltr(hex),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -444,7 +465,7 @@ private fun SimilarColorsSection(similarColors: List<PickedColor>, onCopy: (Stri
                     modifier = Modifier.fillMaxWidth()
                 )
                 Text(
-                    text = hex,
+                    text = ltr(hex),
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     textAlign = TextAlign.Center,

@@ -1,0 +1,5 @@
+Gemaakt voor tablets en Chromebooks:
+• Brede schermen tonen twee kolommen
+• Opgeslagen kleuren en paletten openen naast hun details
+• Ctrl+C kopieert de HEX-code van een kleur
+• Arabisch, Hebreeuws en Urdu: HEX-codes en de kleurenbalk worden nu goed weergegeven

@@ -1,5 +1,6 @@
 package com.primortex.color.features.swatchlist
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -13,9 +14,11 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.wrapContentSize
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.MoreVert
@@ -45,13 +48,19 @@ import com.primortex.color.data.enums.SwatchListType
 import com.primortex.color.i18n.stringResource
 import com.primortex.color.service.argbToHex
 import com.primortex.color.ui.components.ScreenScaffold
+import com.primortex.color.ui.util.ContentMaxWidth
+import com.primortex.color.ui.util.ListCellMinWidth
+import com.primortex.color.ui.util.WideContentMaxWidth
+import com.primortex.color.ui.util.ltr
 
 @Composable
 fun SwatchListScreen(
     uiState: SwatchListUiState,
     innerPadding: PaddingValues,
     onBack: () -> Unit,
-    onAction: (SwatchListUiAction) -> Unit
+    onAction: (SwatchListUiAction) -> Unit,
+    /** The color whose details show beside the list, on wide windows; it gets a highlight. */
+    selectedArgb: Int? = null
 ) {
     val titleRes = when (uiState.type) {
         SwatchListType.RECENT -> R.string.recent_colors
@@ -63,6 +72,7 @@ fun SwatchListScreen(
         titleRes = titleRes,
         innerPadding = innerPadding,
         onBack = onBack,
+        contentMaxWidth = WideContentMaxWidth,
         actions = {
             Box(Modifier.wrapContentSize(Alignment.TopEnd)) {
                 IconButton(
@@ -106,7 +116,7 @@ fun SwatchListScreen(
             placeholder = { Text(stringResource(R.string.search_placeholder)) },
             singleLine = true,
             shape = MaterialTheme.shapes.large,
-            modifier = Modifier.fillMaxWidth()
+            modifier = Modifier.widthIn(max = ContentMaxWidth).fillMaxWidth()
         )
 
         Spacer(Modifier.height(12.dp))
@@ -125,20 +135,23 @@ fun SwatchListScreen(
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         } else {
-            LazyColumn(
+            LazyVerticalGrid(
+                columns = GridCells.Adaptive(ListCellMinWidth),
                 modifier = Modifier.fillMaxWidth(),
                 contentPadding = PaddingValues(bottom = 16.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 items(uiState.filtered) { pick ->
                     val hex = argbToHex(pick.argb)
                     val displayName = when (uiState.type) {
-                        SwatchListType.RECENT -> hex
-                        SwatchListType.SAVED -> pick.name.ifBlank { hex }
+                        SwatchListType.RECENT -> ltr(hex)
+                        SwatchListType.SAVED -> pick.name.ifBlank { ltr(hex) }
                     }
                     Surface(
                         modifier = Modifier.fillMaxWidth(),
                         color = MaterialTheme.colorScheme.surfaceVariant,
+                        border = if (pick.argb == selectedArgb) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null,
                         shape = MaterialTheme.shapes.large,
                         tonalElevation = 2.dp,
                         onClick = { onAction(SwatchListUiAction.OpenColorDetail(pick)) }

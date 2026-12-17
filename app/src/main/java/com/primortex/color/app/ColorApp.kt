@@ -328,7 +328,8 @@ fun ColorApp(
                     PaletteListRoute(
                         innerPadding = inner,
                         onBack = { navigator.back() },
-                        onOpenPalette = { paletteId -> navigator.openPaletteDetail(paletteId) }
+                        onOpenPalette = { paletteId -> navigator.openPaletteDetail(paletteId) },
+                        onOpenColorDetail = { pick -> navigator.openColorDetail(pick.argb, pick.name) }
                     )
                 }
 

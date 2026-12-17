@@ -1,0 +1,5 @@
+Conçu pour les tablettes et les Chromebooks :
+• Les grands écrans affichent deux colonnes
+• Les couleurs et palettes enregistrées s'ouvrent à côté de leurs détails
+• Ctrl+C copie le code HEX d'une couleur
+• Arabe, hébreu et ourdou : les codes HEX et le curseur de couleur s'affichent désormais correctement

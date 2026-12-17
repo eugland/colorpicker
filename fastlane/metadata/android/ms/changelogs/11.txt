@@ -1,0 +1,5 @@
+Direka untuk tablet dan Chromebook:
+• Skrin lebar memaparkan dua lajur
+• Warna dan palet disimpan dibuka di sebelah butirannya
+• Ctrl+C menyalin kod HEX warna
+• Bahasa Arab, Ibrani dan Urdu: kod HEX dan gelangsar warna kini dipaparkan dengan betul

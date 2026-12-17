@@ -21,8 +21,8 @@ android {
         targetSdk = 36
         // Google Play already has the codes 1 to 5 and 7 to 9.
         // A release script can give a higher code: ./gradlew bundleRelease -PversionCode=11
-        versionCode = (findProperty("versionCode") as String?)?.toInt() ?: 10
-        versionName = "1.1.2"
+        versionCode = (findProperty("versionCode") as String?)?.toInt() ?: 11
+        versionName = "1.2.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

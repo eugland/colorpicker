@@ -9,6 +9,7 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -25,8 +26,13 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.CircleShape
@@ -60,6 +66,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -78,13 +85,20 @@ import com.primortex.color.app.PickedColor
 import com.primortex.color.service.PaletteService
 import com.primortex.color.service.argbToHex
 import com.primortex.color.ui.components.ColorDetailsBottomSheet
+import com.primortex.color.features.palettedetail.PaletteDetailScreen
 import com.primortex.color.ui.components.ScreenScaffold
+import com.primortex.color.ui.util.ContentMaxWidth
+import com.primortex.color.ui.util.ListCellMinWidth
+import com.primortex.color.ui.util.WideContentMaxWidth
+import com.primortex.color.ui.util.WidthClass
+import com.primortex.color.ui.util.windowWidthClass
 import com.primortex.color.ui.theme.swatchMat
 import com.primortex.color.ui.components.SwatchSection
 import com.primortex.color.ui.TestTags
 import com.primortex.color.ui.components.BuddyMood
 import com.primortex.color.ui.components.ColorBuddy
 import kotlinx.coroutines.delay
+import com.primortex.color.ui.util.ltr
 
 
 @Composable
@@ -118,17 +132,51 @@ fun PaletteRoute(
 fun PaletteListRoute(
     innerPadding: PaddingValues,
     onBack: () -> Unit,
-    onOpenPalette: (String) -> Unit
+    onOpenPalette: (String) -> Unit,
+    onOpenColorDetail: (PickedColor) -> Unit
 ) {
     val viewModel: PaletteListViewModel = hiltViewModel()
-    PaletteListScreen(
-        innerPadding = innerPadding,
-        onBack = onBack,
-        onOpenPalette = { palette ->
-            viewModel.selectPalette(palette)
-            onOpenPalette(palette.id)
+    // Wide windows show the chosen palette beside the list, not on a screen of its own.
+    if (windowWidthClass() != WidthClass.Expanded) {
+        PaletteListScreen(
+            innerPadding = innerPadding,
+            onBack = onBack,
+            onOpenPalette = { palette ->
+                viewModel.selectPalette(palette)
+                onOpenPalette(palette.id)
+            }
+        )
+        return
+    }
+    val palettes by viewModel.savedPalettes.collectAsState()
+    var chosenId by rememberSaveable { mutableStateOf<String?>(null) }
+    val chosen = palettes.firstOrNull { it.id == chosenId } ?: palettes.firstOrNull()
+    Row(Modifier.fillMaxSize()) {
+        Box(Modifier.weight(2f)) {
+            PaletteListScreen(
+                innerPadding = innerPadding,
+                onBack = onBack,
+                onOpenPalette = { palette ->
+                    viewModel.selectPalette(palette)
+                    chosenId = palette.id
+                },
+                selectedId = chosen?.id
+            )
         }
-    )
+        Box(Modifier.weight(3f)) {
+            if (chosen != null) {
+                PaletteDetailScreen(
+                    innerPadding = innerPadding,
+                    paletteId = chosen.id,
+                    startInEditMode = false,
+                    // After a delete the pane moves on to the first palette.
+                    onBack = { chosenId = null },
+                    onOpenColorDetail = onOpenColorDetail,
+                    showBack = false
+                )
+            }
+        }
+    }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -157,7 +205,6 @@ fun PaletteScreen(
     }
     var detailPick by remember { mutableStateOf<PickedColor?>(null) }
     var showClearPalettesDialog by remember { mutableStateOf(false) }
-    val paletteThreshold = 3
 
     // Lists load a moment after launch; wait before calling the collection empty.
     val isEmpty = recents.isEmpty() && savedColors.isEmpty() && savedPalettes.isEmpty()
@@ -167,114 +214,93 @@ fun PaletteScreen(
         showWelcome = isEmpty
     }
 
-    ScreenScaffold(
-        R.string.my_colors,
-        innerPadding,
-        contentBehindBottomBar = true,
-        actions = {
-            IconButton(
-                onClick = onOpenSettings,
-                modifier = Modifier.testTag(TestTags.SHELF_SETTINGS_BUTTON)
-            ) {
-                Icon(
-                    imageVector = Icons.Outlined.Settings,
-                    contentDescription = stringResource(R.string.settings_title)
-                )
-            }
+    // Wide windows: colors on the left, palettes on the right. Without palettes one column is enough.
+    val twoColumns = windowWidthClass() == WidthClass.Expanded && savedPalettes.isNotEmpty()
+    val paletteThreshold = if (twoColumns) 6 else 3
+    val colorItems: LazyListScope.() -> Unit = {
+        item {
+            ColorSearchBar(
+                query = searchQuery,
+                onQueryChange = { searchQuery = it },
+                onSubmit = {
+                    val top = suggestions.firstOrNull() ?: return@ColorSearchBar
+                    viewModel.addSearchPick(PickedColor(argb = top.argb, name = top.name))
+                    searchQuery = ""
+                },
+                onClear = { searchQuery = "" }
+            )
         }
-    ) {
-        LazyColumn(
-            modifier = Modifier.fillMaxSize(),
-            // The list runs behind the floating tab bar; this lets its end scroll clear of it.
-            contentPadding = PaddingValues(
-                top = 4.dp,
-                bottom = innerPadding.calculateBottomPadding() + 8.dp
-            ),
-            verticalArrangement = Arrangement.spacedBy(0.dp)
-        ) {
+
+        if (suggestions.isNotEmpty()) {
+            item { Spacer(Modifier.height(10.dp)) }
+
             item {
-                ColorSearchBar(
-                    query = searchQuery,
-                    onQueryChange = { searchQuery = it },
-                    onSubmit = {
-                        val top = suggestions.firstOrNull() ?: return@ColorSearchBar
-                        viewModel.addSearchPick(PickedColor(argb = top.argb, name = top.name))
-                        searchQuery = ""
-                    },
-                    onClear = { searchQuery = "" }
-                )
-            }
-
-            if (suggestions.isNotEmpty()) {
-                item { Spacer(Modifier.height(10.dp)) }
-
-                item {
-                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Text(
-                            stringResource(R.string.suggestions),
-                            style = MaterialTheme.typography.titleSmall
-                        )
-                    }
-                }
-
-                item { Spacer(Modifier.height(6.dp)) }
-
-                items(suggestions) { s ->
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clickable {
-                                detailPick = s
-                                viewModel.addSearchPick(PickedColor(argb = s.argb, name = s.name))
-                                searchQuery = ""
-                            }
-                            .padding(vertical = 8.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Box(
-                            Modifier
-                                .size(32.dp)
-                                .background(MaterialTheme.colorScheme.swatchMat, CircleShape)
-                                .padding(3.dp)
-                                .background(Color(s.argb), CircleShape)
-                        )
-
-                        Spacer(Modifier.width(12.dp))
-
-                        Column {
-                            Text(
-                                text = s.name,
-                                style = MaterialTheme.typography.bodyMedium,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis
-                            )
-                            Text(
-                                text = argbToHex(s.argb),
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                    }
-                }
-            }
-
-            if (showWelcome) {
-                item { Spacer(Modifier.height(16.dp)) }
-                item { WelcomeCard(onStartPicking = onOpenLiveCameraPicker) }
-            }
-
-            if (recents.isNotEmpty()) {
-                item { Spacer(Modifier.height(16.dp)) }
-                item {
-                    RecentCard(
-                        recents = recents,
-                        onOpenColor = { pick -> detailPick = pick },
-                        onSeeMore = onOpenRecentColors
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        stringResource(R.string.suggestions),
+                        style = MaterialTheme.typography.titleSmall
                     )
                 }
             }
 
-            if (savedColors.isNotEmpty()) {
+            item { Spacer(Modifier.height(6.dp)) }
+
+            items(suggestions) { s ->
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable {
+                            detailPick = s
+                            viewModel.addSearchPick(PickedColor(argb = s.argb, name = s.name))
+                            searchQuery = ""
+                        }
+                        .padding(vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Box(
+                        Modifier
+                            .size(32.dp)
+                            .background(MaterialTheme.colorScheme.swatchMat, CircleShape)
+                            .padding(3.dp)
+                            .background(Color(s.argb), CircleShape)
+                    )
+
+                    Spacer(Modifier.width(12.dp))
+
+                    Column {
+                        Text(
+                            text = s.name,
+                            style = MaterialTheme.typography.bodyMedium,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Text(
+                            text = ltr(argbToHex(s.argb)),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+        }
+
+        if (showWelcome) {
+            item { Spacer(Modifier.height(16.dp)) }
+            item { WelcomeCard(onStartPicking = onOpenLiveCameraPicker) }
+        }
+
+        if (recents.isNotEmpty()) {
+            item { Spacer(Modifier.height(16.dp)) }
+            item {
+                RecentCard(
+                    recents = recents,
+                    onOpenColor = { pick -> detailPick = pick },
+                    onSeeMore = onOpenRecentColors
+                )
+            }
+        }
+
+        if (savedColors.isNotEmpty()) {
             item { Spacer(Modifier.height(16.dp)) }
             item {
                 SwatchSection(
@@ -296,10 +322,12 @@ fun PaletteScreen(
                     }
                 )
             }
-            }
+        }
+    }
 
-            if (savedPalettes.isNotEmpty()) {
-            item { Spacer(Modifier.height(16.dp)) }
+    val paletteItems: LazyListScope.(first: Boolean) -> Unit = { first ->
+        if (savedPalettes.isNotEmpty()) {
+            if (!first) item { Spacer(Modifier.height(16.dp)) }
 
             item {
                 Row(
@@ -349,9 +377,45 @@ fun PaletteScreen(
                     }
                 }
             }
-            }
+        }
+    }
 
-            item { Spacer(Modifier.height(16.dp)) }
+    ScreenScaffold(
+        R.string.my_colors,
+        innerPadding,
+        contentBehindBottomBar = true,
+        contentMaxWidth = if (twoColumns) WideContentMaxWidth else ContentMaxWidth,
+        actions = {
+            IconButton(
+                onClick = onOpenSettings,
+                modifier = Modifier.testTag(TestTags.SHELF_SETTINGS_BUTTON)
+            ) {
+                Icon(
+                    imageVector = Icons.Outlined.Settings,
+                    contentDescription = stringResource(R.string.settings_title)
+                )
+            }
+        }
+    ) {
+        // The lists run behind the floating tab bar; this lets their ends scroll clear of it.
+        val listPadding = PaddingValues(top = 4.dp, bottom = innerPadding.calculateBottomPadding() + 8.dp)
+        if (twoColumns) {
+            Row(Modifier.fillMaxSize(), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+                LazyColumn(Modifier.weight(1f).fillMaxHeight(), contentPadding = listPadding) {
+                    colorItems()
+                    item { Spacer(Modifier.height(16.dp)) }
+                }
+                LazyColumn(Modifier.weight(1f).fillMaxHeight(), contentPadding = listPadding) {
+                    paletteItems(true)
+                    item { Spacer(Modifier.height(16.dp)) }
+                }
+            }
+        } else {
+            LazyColumn(modifier = Modifier.fillMaxSize(), contentPadding = listPadding) {
+                colorItems()
+                paletteItems(false)
+                item { Spacer(Modifier.height(16.dp)) }
+            }
         }
     }
 
@@ -382,6 +446,8 @@ fun PaletteListScreen(
     innerPadding: PaddingValues,
     onBack: () -> Unit,
     onOpenPalette: (Palette) -> Unit,
+    /** The palette that shows beside the list, on wide windows; it gets a highlight. */
+    selectedId: String? = null,
 ) {
     val viewModel: PaletteListViewModel = hiltViewModel()
     val savedPalettes by viewModel.savedPalettes.collectAsState()
@@ -404,6 +470,7 @@ fun PaletteListScreen(
         titleRes = R.string.saved_palettes,
         innerPadding = innerPadding,
         onBack = onBack,
+        contentMaxWidth = WideContentMaxWidth,
         actions = {
             Box(Modifier.wrapContentSize(Alignment.TopEnd)) {
                 IconButton(
@@ -447,7 +514,7 @@ fun PaletteListScreen(
             placeholder = { Text(stringResource(R.string.search_placeholder)) },
             singleLine = true,
             shape = MaterialTheme.shapes.large,
-            modifier = Modifier.fillMaxWidth()
+            modifier = Modifier.widthIn(max = ContentMaxWidth).fillMaxWidth()
         )
 
         Spacer(Modifier.height(12.dp))
@@ -463,15 +530,18 @@ fun PaletteListScreen(
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         } else {
-            LazyColumn(
+            LazyVerticalGrid(
+                columns = GridCells.Adaptive(ListCellMinWidth),
                 modifier = Modifier.fillMaxWidth(),
                 contentPadding = PaddingValues(bottom = 16.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 items(filteredPalettes) { palette ->
                     PaletteCard(
                         palette = palette,
-                        onOpen = { onOpenPalette(palette) }
+                        onOpen = { onOpenPalette(palette) },
+                        selected = palette.id == selectedId
                     )
                 }
             }
@@ -618,13 +688,13 @@ private fun RecentCard(
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     Text(
-                        latest.name.ifBlank { argbToHex(latest.argb) },
+                        latest.name.ifBlank { ltr(argbToHex(latest.argb)) },
                         style = MaterialTheme.typography.headlineSmall,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
-                        argbToHex(latest.argb),
+                        ltr(argbToHex(latest.argb)),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -705,12 +775,14 @@ private fun PaletteCard(
     palette: Palette,
     onOpen: () -> Unit,
     modifier: Modifier = Modifier,
+    selected: Boolean = false,
 ) {
     Surface(
         onClick = onOpen,
         shape = MaterialTheme.shapes.large,
         color = MaterialTheme.colorScheme.surfaceContainerLowest,
         shadowElevation = 1.dp,
+        border = if (selected) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null,
         modifier = modifier.fillMaxWidth()
     ) {
         Column {

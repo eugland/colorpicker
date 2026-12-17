@@ -1,0 +1,5 @@
+Ginawa para sa mga tablet at Chromebook:
+• Dalawang column sa malalapad na screen
+• Bumubukas ang mga na-save na kulay at paleta katabi ng kanilang mga detalye
+• Kinokopya ng Ctrl+C ang HEX code ng kulay
+• Arabic, Hebrew at Urdu: tama na ang pagpapakita ng mga HEX code at ng slider ng kulay

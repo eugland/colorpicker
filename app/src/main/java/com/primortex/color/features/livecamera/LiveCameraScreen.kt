@@ -28,6 +28,7 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
@@ -74,6 +75,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ViewModel
 import com.primortex.color.R
+import com.primortex.color.ui.util.ContentMaxWidth
 import com.primortex.color.app.PickedColor
 import com.primortex.color.data.enums.PickerSensitivity
 import com.primortex.color.service.ColorService
@@ -364,6 +366,8 @@ fun LiveCameraScreen(
                 .align(Alignment.BottomCenter)
                 .navigationBarsPadding()
                 .padding(horizontal = 14.dp, vertical = 12.dp)
+                // Wide windows: a dock of phone width, centered, keeps the controls together.
+                .widthIn(max = ContentMaxWidth)
                 .fillMaxWidth(),
             picked = pickedColor,
             palette = palette,

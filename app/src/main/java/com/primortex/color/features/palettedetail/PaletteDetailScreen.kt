@@ -92,6 +92,7 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.delay
 import javax.inject.Inject
+import com.primortex.color.ui.util.ltr
 
 private const val TAG = "PaletteDetailDebug"
 
@@ -183,6 +184,8 @@ fun PaletteDetailScreen(
     onBack: () -> Unit,
     onOpenColorDetail: (PickedColor) -> Unit,
     onPaletteMissing: () -> Unit = onBack,
+    /** false in the pane beside the palette list, on wide windows: there is nothing to go back to. */
+    showBack: Boolean = true,
 ) {
     val viewModel: PaletteDetailViewModel = hiltViewModel()
     val clipboard = LocalClipboardManager.current
@@ -258,7 +261,7 @@ fun PaletteDetailScreen(
     ScreenScaffold(
         titleRes = R.string.palette_details,
         innerPadding = innerPadding,
-        onBack = onBack
+        onBack = onBack.takeIf { showBack }
     ) {
         if (paletteSnapshot == null) {
             if (!uiState.isInitialized) {
@@ -731,7 +734,7 @@ private fun PaletteColorCard(
                     overflow = TextOverflow.Ellipsis
                 )
                 Text(
-                    argbToHex(color.argb),
+                    ltr(argbToHex(color.argb)),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

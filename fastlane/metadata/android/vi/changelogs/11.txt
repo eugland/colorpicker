@@ -1,0 +1,5 @@
+Dành cho máy tính bảng và Chromebook:
+• Màn hình rộng hiển thị hai cột
+• Màu và bảng màu đã lưu mở ngay cạnh phần chi tiết
+• Ctrl+C sao chép mã HEX của màu
+• Tiếng Ả Rập, Do Thái và Urdu: mã HEX và thanh trượt màu nay hiển thị đúng

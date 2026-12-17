@@ -25,14 +25,16 @@ class ColorDetailsViewModel @Inject constructor(
     private val colorDetailsService: ColorDetailsService,
     private val recentPicksService: RecentPicksService
 ) : ViewModel() {
-    private val argb: Int = savedStateHandle.get<Int>("argb") ?: 0
-    private val nameHint: String? = savedStateHandle.get<String>("name")
-        ?.takeIf { it.isNotBlank() }
-        ?.let { encoded -> runCatching { java.net.URLDecoder.decode(encoded, "UTF-8") }.getOrDefault(encoded) }
+    /** The color on show, with its name. */
+    private class Shown(val details: ColorDetails, val displayName: String) {
+        val pickedColor = PickedColor(details.argb, displayName)
+    }
 
-    private val details: ColorDetails = colorDetailsService.details(argb, similarLimit = 10)
-    private val displayName = details.name.ifBlank { nameHint?.takeIf { it.isNotBlank() } ?: AppStrings.get(R.string.color_label) }
-    private val pickedColor = PickedColor(details.argb, displayName)
+    private var shown = shownFor(
+        argb = savedStateHandle.get<Int>("argb") ?: 0,
+        nameHint = savedStateHandle.get<String>("name")
+            ?.let { encoded -> runCatching { java.net.URLDecoder.decode(encoded, "UTF-8") }.getOrDefault(encoded) }
+    )
     private val _uiState = MutableStateFlow(buildUiState(savedColors = recentPicksService.saved.value))
     val uiState: StateFlow<ColorDetailsUiState> = _uiState.asStateFlow()
 
@@ -47,11 +49,24 @@ class ColorDetailsViewModel @Inject constructor(
         }
     }
 
+    /** Shows another color: the details pane next to a list changes color without a new screen. */
+    fun show(argb: Int, nameHint: String?) {
+        if (argb == shown.details.argb) return
+        shown = shownFor(argb, nameHint)
+        _uiState.value = buildUiState(recentPicksService.saved.value)
+    }
+
+    private fun shownFor(argb: Int, nameHint: String?): Shown {
+        val details = colorDetailsService.details(argb, similarLimit = 10)
+        val name = details.name.ifBlank { nameHint?.takeIf { it.isNotBlank() } ?: AppStrings.get(R.string.color_label) }
+        return Shown(details, name)
+    }
+
     fun onAction(action: ColorDetailsUiAction) {
         when (action) {
             ColorDetailsUiAction.CopyHexClicked -> viewModelScope.launch {
                 _effects.emit(
-                    ColorDetailsEffect.CopyText(details.hex, AppStrings.get(R.string.hex_copied))
+                    ColorDetailsEffect.CopyText(shown.details.hex, AppStrings.get(R.string.hex_copied))
                 )
             }
 
@@ -62,7 +77,7 @@ class ColorDetailsViewModel @Inject constructor(
 
             ColorDetailsUiAction.ToggleSavedClicked -> {
                 recentPicksService.toggleSaved(
-                    pick = pickedColor,
+                    pick = shown.pickedColor,
                     isCurrentlySaved = _uiState.value.isSaved
                 )
                 val message = if (_uiState.value.isSaved) AppStrings.get(R.string.removed_from_my_colors)
@@ -73,11 +88,11 @@ class ColorDetailsViewModel @Inject constructor(
     }
 
     private fun buildUiState(savedColors: List<PickedColor>): ColorDetailsUiState {
-        val isSaved = savedColors.any { it.argb == pickedColor.argb }
+        val isSaved = savedColors.any { it.argb == shown.details.argb }
         return ColorDetailsUiState(
-            details = details,
-            displayName = displayName,
-            pickedColor = pickedColor,
+            details = shown.details,
+            displayName = shown.displayName,
+            pickedColor = shown.pickedColor,
             isSaved = isSaved
         )
     }

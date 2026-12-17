@@ -1,0 +1,5 @@
+Feito para tablets e Chromebooks:
+• Telas largas mostram duas colunas
+• Cores e paletas salvas abrem ao lado dos detalhes
+• Ctrl+C copia o código HEX de uma cor
+• Árabe, hebraico e urdu: códigos HEX e o controle deslizante de cor agora aparecem corretamente
