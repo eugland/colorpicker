@@ -3,10 +3,13 @@
 Usage (from the repo root, after capture.py):
     python scripts/store/compose.py                 # all languages that have raw captures
     python scripts/store/compose.py en-US de-DE
+    python scripts/store/compose.py --device=tablet10 en-US   # from capture.py --device=tablet10
 
 Output, under fastlane/metadata/android/<play folder>/images/:
-    phoneScreenshots/1.jpg ... 8.jpg   1080 x 1920
-    featureGraphic.jpg                 1024 x 500
+    phoneScreenshots/1.jpg ... 8.jpg       1080 x 1920
+    featureGraphic.jpg                     1024 x 500 (phone run only)
+    sevenInchScreenshots/1.jpg ... 8.jpg   1080 x 1920 (--device=tablet7)
+    tenInchScreenshots/1.jpg ... 8.jpg     2560 x 1440 (--device=tablet10)
 
 Chrome draws the text, so that every script (Arabic, Hindi, Thai, ...) has the correct shapes.
 Needs Google Chrome and Pillow.
@@ -23,13 +26,20 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-RAW = os.path.join(ROOT, "build", "store", "raw")
+# Device: raw folder (see capture.py --device), fastlane folder, width and height of one image
+DEVICES = {
+    "phone": ("raw", "phoneScreenshots", 1080, 1920),
+    "tablet7": ("raw-tablet7", "sevenInchScreenshots", 1080, 1920),
+    "tablet10": ("raw-tablet10", "tenInchScreenshots", 2560, 1440),
+}
+DEVICE = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--device=")), "phone")
+RAW = os.path.join(ROOT, "build", "store", DEVICES[DEVICE][0])
 META = os.path.join(ROOT, "fastlane", "metadata", "android")
 FONT = os.path.join(ROOT, "app", "src", "main", "res", "font", "fredoka.ttf")
 ICON = os.path.join(ROOT, "app", "src", "main", "ic_launcher-playstore.png")
 RTL = {"ar", "iw-IL", "ur"}
 # One soft background color per screenshot, in the app's own pastel colors.
-TINTS = ["#F9D9D2", "#FBE3C2", "#CFE6EE", "#DDD6F3", "#F3EADB", "#FAD4DC", "#E0DAF7", "#D5EAD8"]
+TINTS = ["#F9D9D2", "#FBE3C2", "#CFE6EE", "#DDD6F3", "#F3EADB", "#FBEFC8", "#D9E6F7", "#D5EAD8"]
 COCOA = "#3B2A22"
 
 CHROME_PATHS = [
@@ -54,6 +64,12 @@ body { font-family: Brand, 'Segoe UI', 'Nirmala UI', 'Leelawadee UI', 'Yu Gothic
          border-radius: 64px; background: %(cocoa)s; padding: 16px;
          box-shadow: 0 30px 60px rgba(59, 42, 34, .28); }
 .phone img { width: 702px; height: 1564px; border-radius: 50px; display: block; object-fit: cover; }
+.tablet7 .phone { top: 300px; width: 968px; height: 1530px; margin-left: -484px; border-radius: 48px; }
+.tablet7 .phone img { width: 936px; height: 1498px; border-radius: 34px; }
+.shot.tablet10 { width: 2560px; height: 1440px; }
+.tablet10 h1 { top: 50px; left: 200px; right: 200px; font-size: 76px; }
+.tablet10 .phone { top: 280px; width: 1728px; height: 1092px; margin-left: -864px; border-radius: 48px; }
+.tablet10 .phone img { width: 1696px; height: 1060px; border-radius: 34px; }
 .feature { width: 1024px; height: 500px; position: relative; overflow: hidden; background: #F3EADB; }
 .feature .text { position: absolute; top: 0; bottom: 0; inset-inline-start: 56px; width: 430px; display: flex;
                  flex-direction: column; justify-content: center; gap: 20px; }
@@ -94,33 +110,41 @@ def page(folder, body):
     # The page itself stays left to right, so that panel 1 is always the leftmost one.
     direction = "rtl" if folder in RTL else "ltr"
     return '<!doctype html><html lang="%s"><meta charset="utf-8"><style>%s</style><body>%s</body></html>' % (
-        folder, style, body.replace("<div class=\"shot\"", "<div dir=\"%s\" class=\"shot\"" % direction)
+        folder, style, body.replace("<div class=\"shot", "<div dir=\"%s\" class=\"shot" % direction)
                            .replace("<div class=\"feature\"", "<div dir=\"%s\" class=\"feature\"" % direction))
 
 
 def compose(folder, captions, work):
     raw = os.path.join(RAW, folder)
     images = os.path.join(META, folder, "images")
-    shots_dir = os.path.join(images, "phoneScreenshots")
+    _, kind, width, height = DEVICES[DEVICE]
+    shots_dir = os.path.join(images, kind)
     os.makedirs(shots_dir, exist_ok=True)
 
     panels = "".join(
-        '<div class="shot" style="background:%s"><h1>%s</h1><div class="phone"><img src="%s"></div></div>' % (
-            TINTS[i], html.escape(captions[i]), url(os.path.join(raw, "%d.png" % (i + 1))))
+        '<div class="shot %s" style="background:%s"><h1>%s</h1><div class="phone"><img src="%s"></div></div>' % (
+            DEVICE, TINTS[i], html.escape(captions[i]), url(os.path.join(raw, "%d.png" % (i + 1))))
         for i in range(8))
-    strip = os.path.join(work, "strip.png")
-    render(page(folder, panels), 1080 * 8, 1920, strip, work)
-    with Image.open(strip) as sheet:
+    # Eight panels in a row, or two rows of four when one row would be too wide for Chrome
+    columns = 8 if width * 8 <= 9000 else 4
+    sheet_png = os.path.join(work, "sheet.png")
+    render(page(folder, panels).replace("display: flex;", "display: flex; flex-wrap: wrap; width: %dpx;"
+                                        % (width * columns), 1),
+           width * columns, height * (8 // columns), sheet_png, work)
+    with Image.open(sheet_png) as sheet:
         for i in range(8):
-            sheet.crop((1080 * i, 0, 1080 * (i + 1), 1920)).convert("RGB").save(
+            x, y = width * (i % columns), height * (i // columns)
+            sheet.crop((x, y, x + width, y + height)).convert("RGB").save(
                 os.path.join(shots_dir, "%d.jpg" % (i + 1)), quality=90)
+    if DEVICE != "phone":
+        return
 
     with open(os.path.join(META, folder, "title.txt"), encoding="utf-8") as handle:
         title = handle.read().strip()
     feature = ('<div class="feature"><div class="text"><img class="icon" src="%s"><h1>%s</h1><p>%s</p></div>'
                '<div class="phone a"><img src="%s"></div><div class="phone b"><img src="%s"></div></div>') % (
         url(ICON), html.escape(title), html.escape(captions[0]),
-        url(os.path.join(raw, "5.png")), url(os.path.join(raw, "2.png")))
+        url(os.path.join(raw, "3.png")), url(os.path.join(raw, "5.png")))
     feature_png = os.path.join(work, "feature.png")
     render(page(folder, feature), 1024, 500, feature_png, work)
     with Image.open(feature_png) as image:
@@ -130,7 +154,7 @@ def compose(folder, captions, work):
 def main():
     with open(os.path.join(HERE, "captions.json"), encoding="utf-8") as handle:
         captions = json.load(handle)
-    folders = sys.argv[1:] or sorted(f for f in os.listdir(RAW) if os.path.exists(os.path.join(RAW, f, "8.png")))
+    folders = [a for a in sys.argv[1:] if not a.startswith("--")] or sorted(f for f in os.listdir(RAW) if os.path.exists(os.path.join(RAW, f, "8.png")))
     for folder in folders:
         with tempfile.TemporaryDirectory() as work:
             compose(folder, captions[folder], work)

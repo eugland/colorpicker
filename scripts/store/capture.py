@@ -3,9 +3,18 @@
 Usage (from the repo root, with a debug build installed and the demo data in place):
     python scripts/store/capture.py                 # all languages
     python scripts/store/capture.py en-US de-DE     # only these Play folders
-    python scripts/store/capture.py --scene en-US   # also set the emulator camera scene first
+    python scripts/store/capture.py --resume        # go on after a stop: skip the finished languages
+    python scripts/store/capture.py --device=tablet10 en-US   # a tablet: its own output and camera file
 
-Output: build/store/raw/<play folder>/1.png ... 8.png. Run compose.py after this.
+With more than one emulator running, set ANDROID_SERIAL to the one to use, for example emulator-5554.
+
+The emulator camera shows a photo: start the emulator with
+    emulator -avd <name> -camera-back imagefile:<repo root>/build/store/camera.jpg
+(camera-<device>.jpg with --device). Before each camera screen this script writes the photo for that
+screen to that file.
+
+Output: build/store/raw/<play folder>/1.png ... 8.png (raw-<device>/ with --device). Run compose.py
+after this.
 See scripts/store/README.md for the demo data that the screens need.
 """
 import io
@@ -24,8 +33,15 @@ ACTIVITY = PACKAGE + "/.MainActivity"
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 RES = os.path.join(ROOT, "app", "src", "main", "res")
-OUT = os.path.join(ROOT, "build", "store", "raw")
+# The phone by default; --device=<name> (tablet7, tablet10) keeps another device's files apart.
+DEVICE = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--device=")), "phone")
+SUFFIX = "" if DEVICE == "phone" else "-" + DEVICE
+OUT = os.path.join(ROOT, "build", "store", "raw" + SUFFIX)
+CAMERA_FILE = os.path.join(ROOT, "build", "store", "camera%s.jpg" % SUFFIX)
+DONE_FILE = os.path.join(OUT, "done.txt")  # the languages that this run has finished
 DEMO_PALETTE = "Sunset"
+DEMO_PHOTO = os.path.join(HERE, "assets", "demo_photo.jpg")
+LIME_MACARON = (0.64, 0.344)  # where screenshot 5 picks, as a part of the photo's width and height
 
 # Play folder -> (Android resource folder suffix, locale tag for `cmd locale`)
 LOCALES = {
@@ -90,19 +106,34 @@ def tap(x, y, wait=1.5):
 
 def tap_label(label, wait=2.0, last=False):
     """Tap the node whose text or content description is `label`."""
-    matches = [n for n in nodes() if label in (n[0], n[1])]
+    # The screen dump can come back empty while the camera picture moves: try again
+    for _ in range(3):
+        matches = [n for n in nodes() if label in (n[0], n[1])]
+        if matches:
+            break
+        time.sleep(1.5)
     if not matches:
         raise SystemExit("Screen has no element with the label %r" % label)
     node = matches[-1] if last else matches[0]
     tap(node[2], node[3], wait)
 
 
+def screen():
+    return Image.open(io.BytesIO(adb("exec-out", "screencap", "-p", raw=True))).convert("RGB")
+
+
+def density():
+    """Pixels per dp."""
+    return int(re.findall(r"\d+", shell("wm density"))[-1]) / 160
+
+
 def blank():
     """True while the screen is one flat color: the splash screen, or a camera with no picture yet."""
-    image = Image.open(io.BytesIO(adb("exec-out", "screencap", "-p", raw=True))).convert("RGB").resize((54, 96))
-    pixels = list(image.getdata())
-    # A good screen has at most 54 % of one color; a camera screen with a black picture has 78 %.
-    return max(pixels.count(color) for color in set(pixels)) > 0.7 * len(pixels)
+    pixels = list(screen().resize((54, 96)).getdata())
+    top = max(set(pixels), key=pixels.count)
+    # A camera screen with a black picture is 78 % black. The splash screen is almost all one color,
+    # but a good screen on a tablet can be 77 % background.
+    return pixels.count(top) > (0.7 if max(top) < 12 else 0.9) * len(pixels)
 
 
 def start(*intent_args, wait=5.0, fresh=True):
@@ -119,6 +150,11 @@ def start(*intent_args, wait=5.0, fresh=True):
 
 
 def shot(folder, number):
+    # On a busy machine the app sometimes starts again just before the shot: wait out its splash screen
+    for _ in range(10):
+        if not blank():
+            break
+        time.sleep(2)
     path = os.path.join(OUT, folder, "%d.png" % number)
     with open(path, "wb") as handle:
         handle.write(adb("exec-out", "screencap", "-p", raw=True))
@@ -143,14 +179,43 @@ def prepare():
     shell("pm grant %s android.permission.CAMERA" % PACKAGE)
 
 
-def set_scene():
-    """Emulator only: hang the flower poster on the wall of the virtual camera scene and walk to it."""
-    adb("emu", "virtualscene-image", "wall", os.path.join(HERE, "assets", "poster.png"))
-    macro = os.path.join(os.path.dirname(os.path.dirname(ADB[0])), "emulator", "resources", "macros",
-                         "Walk_to_image_room")
-    start("-a", PACKAGE + ".action.LIVE_CAMERA", wait=4)
-    adb("emu", "automation", "play", macro)
-    time.sleep(25)
+def camera_photo(name):
+    """Emulator only: show the photo assets/<name> in the camera. The emulator reads CAMERA_FILE
+    each time the camera opens, and turns it 90 degrees clockwise, so the file is turned back."""
+    os.makedirs(os.path.dirname(CAMERA_FILE), exist_ok=True)
+    with Image.open(os.path.join(HERE, "assets", name)) as photo:
+        photo.rotate(90, expand=True).save(CAMERA_FILE, quality=92)
+
+
+def open_first_saved_color(text):
+    """Open the details of the first saved color; return the x and y of its Harmonies heading.
+    On a large screen the details show next to the list. Starts again when the details do not
+    show: once the tap came before the list."""
+    for _ in range(3):
+        start("-a", PACKAGE + ".action.SAVED_COLORS", wait=4)
+        tap_label(text["more_details"], wait=3)
+        heading = next(((n[2], n[3]) for n in nodes() if n[0] == text["harmonies"]), None)
+        if heading:
+            return heading
+    raise SystemExit("The color details show no %r heading" % text["harmonies"])
+
+
+def photo_box(image):
+    """Left, top, width and height of the photo on the photo screen. The photo fits in a black area:
+    with black at the sides it fills the area's height, otherwise its width."""
+    width, height = image.size
+    dark = lambda x, y: max(image.getpixel((x, y))) < 12
+    left = next(x for x in range(width) if not dark(x, height // 2))
+    right = next(x for x in range(width - 1, -1, -1) if not dark(x, height // 2))
+    with Image.open(DEMO_PHOTO) as photo:
+        shown = (right - left + 1, round((right - left + 1) * photo.height / photo.width))
+    if left > 2:
+        # Down the black side: the status bar, then the light top bar, then the black area
+        side = [dark(left - 2, y) for y in range(height)]
+        top = side.index(True, side.index(False))
+    else:
+        top = next(y for y in range(height // 2, height) if dark(2, y)) - shown[1]
+    return left, top, shown[0], shown[1]
 
 
 def capture(folder):
@@ -158,33 +223,46 @@ def capture(folder):
     text = strings(suffix)
     os.makedirs(os.path.join(OUT, folder), exist_ok=True)
     shell("cmd locale set-app-locales %s --locales %s" % (PACKAGE, tag))
+    # The new language can reach the app late and start it again: let that happen before the first screen
+    shell("am force-stop " + PACKAGE)
+    time.sleep(2)
     photo = "file:///data/user/0/%s/files/demo_photo.jpg" % PACKAGE
 
-    # 1 Live camera
+    # 1 Live camera: the crosshair is on the armchair
+    camera_photo("camera_live.jpg")
     start("-a", PACKAGE + ".action.LIVE_CAMERA", wait=7)
     shot(folder, 1)
-    # 2 Photo picking: tap a petal of the flower
-    start("-a", "android.intent.action.SEND", "-t", "image/jpeg", "--eu", "android.intent.extra.STREAM", photo)
-    tap(540, 933)
+    # "Add color" puts this color on top of the recent colors of screenshot 3; then empty the new palette
+    tap_label(text["palette_bar_add_color"])
+    tap_label(text["palette_bar_clear"])
+    # 2 Color details of the first saved color: the color that screenshot 1 picks
+    open_first_saved_color(text)
     shot(folder, 2)
-    # 3 Color details, 4 harmonies: the first saved color
-    start("-a", PACKAGE + ".action.SAVED_COLORS", wait=4)
-    tap(540, 494, wait=3)
-    shot(folder, 3)
-    shell("input swipe 540 1900 540 760 600")
-    time.sleep(1.5)
-    shot(folder, 4)
-    # 5 Home
+    # 3 Home
     start()
-    shot(folder, 5)
-    # 6 Palette details with the copy menu open
+    shot(folder, 3)
+    # 4 Palette details with the copy menu open
     tap_label(DEMO_PALETTE, wait=3)
     tap_label(text["copy"])
+    shot(folder, 4)
+    # 5 Photo picking: tap the lime macaron
+    start("-a", "android.intent.action.SEND", "-t", "image/jpeg", "--eu", "android.intent.extra.STREAM", photo)
+    left, top, width, height = photo_box(screen())
+    tap(left + LIME_MACARON[0] * width, top + LIME_MACARON[1] * height)
+    shot(folder, 5)
+    # 6 Harmonies of the first saved color: scroll slowly until the heading is below the top bar
+    x, heading = open_first_saved_color(text)
+    below_bar = round(126 * density())
+    if heading - below_bar > 20:
+        start_y = int(screen().height * 0.875)
+        shell("input swipe %d %d %d %d 1500" % (x, start_y, x, start_y - (heading - below_bar)))
+        time.sleep(1.5)
     shot(folder, 6)
     # 7 Color slider
     start("-a", PACKAGE + ".action.COLOR_SLIDER", wait=4)
     shot(folder, 7)
-    # 8 Color-blind enhancer
+    # 8 Color-blind enhancer (Drastic mode) on the fruit market
+    camera_photo("camera_colorblind.jpg")
     start()
     tap_label(text["camera"], last=True)
     tap_label(text["color_blind_enhancer"], wait=7)
@@ -213,20 +291,28 @@ def odd_screenshots():
 
 
 def main():
-    args = sys.argv[1:]
-    scene = "--scene" in args
-    folders = [a for a in args if not a.startswith("--")] or list(LOCALES)
+    resume = "--resume" in sys.argv
+    folders = [a for a in sys.argv[1:] if not a.startswith("--")] or list(LOCALES)
     unknown = [f for f in folders if f not in LOCALES]
     if unknown:
         raise SystemExit("Unknown Play folder: %s" % ", ".join(unknown))
+    os.makedirs(OUT, exist_ok=True)
+    done = set()
+    if resume and os.path.exists(DONE_FILE):
+        with open(DONE_FILE) as handle:
+            done = set(handle.read().split())
+    elif not resume:
+        open(DONE_FILE, "w").close()
     prepare()
-    if scene:
-        set_scene()
     demo_mode(True)
     try:
         for folder in folders:
+            if folder in done:
+                continue
             started = time.time()
             capture(folder)
+            with open(DONE_FILE, "a") as handle:
+                handle.write(folder + "\n")
             print("%s done in %ds" % (folder, time.time() - started), flush=True)
     finally:
         demo_mode(False)

@@ -10,16 +10,17 @@ need, the demo data that must be in the app, and what each script writes.
 
 ## Steps
 
-1. Start an emulator with a visible window and the virtual scene camera, Android 13 or later:
-   `emulator -avd <name> -camera-back virtualscene`. Do not use a headless emulator: if its
-   window closes during a run, the capture stops.
+1. Start an emulator with a visible window and a photo as the camera, Android 13 or later:
+   `emulator -avd <name> -camera-back imagefile:<repo root>/build/store/camera.jpg`
+   (README, section "Camera photo"). Do not use a headless emulator: if its window closes during
+   a run, the capture stops.
 2. Install the debug build: `./gradlew :app:installDebug`. The scripts use `run-as`, so a release
    build does not work.
 3. Make sure the demo data is in the app (README, section "Demo data"). The palette `Sunset`
-   must exist.
+   must exist, and the first saved color must be the color that the live camera picks.
 4. Capture and compose. Set `ANDROID_SERIAL` if more than one device is connected.
    ```
-   python scripts/store/capture.py --scene
+   python scripts/store/capture.py
    python scripts/store/compose.py
    ```
    One language takes about one minute. To do only some languages, give their Play folder names:

@@ -114,9 +114,9 @@ CAPTIONS = json.load(open(os.path.join(compose.HERE, "captions.json"), encoding=
 SCENES = [
     ("camera", ("-a", P + ".action.LIVE_CAMERA"), camera, CAPTIONS[0], "", "right"),
     ("photo", ("-a", "android.intent.action.SEND", "-t", "image/jpeg", "--eu", "android.intent.extra.STREAM", PHOTO),
-     photo, CAPTIONS[1], "", "left"),
-    ("details", ("-a", P + ".action.SAVED_COLORS"), details, CAPTIONS[2], CAPTIONS[3], "right"),
-    ("palettes", (), palettes, CAPTIONS[4], CAPTIONS[5], "left"),
+     photo, CAPTIONS[4], "", "left"),
+    ("details", ("-a", P + ".action.SAVED_COLORS"), details, CAPTIONS[1], CAPTIONS[5], "right"),
+    ("palettes", (), palettes, CAPTIONS[2], CAPTIONS[3], "left"),
     ("sliders", ("-a", P + ".action.COLOR_SLIDER"), sliders, CAPTIONS[6], "", "right"),
 ]
 TINTS = [compose.TINTS[i] for i in (0, 1, 2, 3, 7)]
@@ -127,6 +127,7 @@ def record():
     global RECORDING
     os.makedirs(RAW, exist_ok=True)
     capture.prepare()
+    capture.camera_photo("camera_live.jpg")
     capture.shell("cmd locale set-app-locales %s --locales en-US" % P)
     capture.demo_mode(True)
     capture.shell("settings put system show_touches 1")  # the video shows where the finger taps
