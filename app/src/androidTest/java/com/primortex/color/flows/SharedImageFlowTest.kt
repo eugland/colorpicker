@@ -44,6 +44,20 @@ class SharedImageFlowTest : FlowTestBase() {
         pickTheColorOfTheImage()
     }
 
+    @Test
+    fun aShareThatStartsANewActivity_opensThePhotoPicker_too() {
+        image = insertSolidImage(Color.rgb(0x33, 0x66, 0xCC))
+        val share = Intent(targetContext, MainActivity::class.java)
+            .setAction(Intent.ACTION_SEND)
+            .setType("image/png")
+            .putExtra(Intent.EXTRA_STREAM, image)
+
+        // As a gallery app's share: a new activity with the share as its starting intent.
+        ActivityScenario.launch<MainActivity>(share).use {
+            pickTheColorOfTheImage()
+        }
+    }
+
     private fun pickTheColorOfTheImage() {
         waitForText(string(R.string.photo_picking))
         // The image loads in the background, so a tap can come too early: tap again every second.

@@ -76,11 +76,12 @@ class ColorDetailsViewModel @Inject constructor(
             }
 
             ColorDetailsUiAction.ToggleSavedClicked -> {
-                recentPicksService.toggleSaved(
-                    pick = shown.pickedColor,
-                    isCurrentlySaved = _uiState.value.isSaved
-                )
-                val message = if (_uiState.value.isSaved) AppStrings.get(R.string.removed_from_my_colors)
+                val wasSaved = _uiState.value.isSaved
+                recentPicksService.toggleSaved(pick = shown.pickedColor, isCurrentlySaved = wasSaved)
+                // At once, not when the write shows: a quick second tap then undoes the first
+                // instead of saving again. The saved list sets the state again after the write.
+                _uiState.value = _uiState.value.copy(isSaved = !wasSaved)
+                val message = if (wasSaved) AppStrings.get(R.string.removed_from_my_colors)
                 else AppStrings.get(R.string.saved_to_my_colors)
                 viewModelScope.launch { _effects.emit(ColorDetailsEffect.ShowMessage(message)) }
             }

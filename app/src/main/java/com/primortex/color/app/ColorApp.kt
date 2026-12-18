@@ -57,6 +57,7 @@ import com.primortex.color.ui.components.CozyTabBar
 import com.primortex.color.ui.components.CozyToastHost
 import com.primortex.color.ui.rememberSnackbarController
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 
 @SuppressLint("NewApi")
@@ -94,12 +95,15 @@ fun ColorApp(
     }
 
     LaunchedEffect(launchRequest) {
+        if (launchRequest == null) return@LaunchedEffect
+        // The NavHost sets its graph when the Scaffold lays out its content. A request in the
+        // intent that started the activity can come before that; wait for the first screen.
+        nav.currentBackStackEntryFlow.first()
         when (launchRequest) {
             is LaunchRequest.Photo -> navigator.openPhotoPick(launchRequest.uri)
             LaunchRequest.LiveCamera -> navigator.openLiveCamera()
             LaunchRequest.SavedColors -> navigator.openSavedColors()
             LaunchRequest.ColorSlider -> navigator.openColorSlider()
-            null -> return@LaunchedEffect
         }
         onLaunchRequestHandled()
     }

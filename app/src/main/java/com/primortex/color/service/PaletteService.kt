@@ -19,6 +19,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import java.security.MessageDigest
 import java.util.UUID
 
@@ -42,7 +44,18 @@ class PaletteService @Inject constructor(
     }
 
     private val appContext = context.applicationContext
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO.limitedParallelism(1))
+
+    // One write at a time, in the order of the calls.
+    private val writeLock = Mutex()
+
+    private fun write(block: suspend () -> Unit) {
+        scope.launch { writeLock.withLock { block() } }
+    }
+
+    // Palettes made by create() whose write has not shown in `palettes` yet. A second create()
+    // with the same colors before that would otherwise make a second palette.
+    private val unshown = mutableListOf<Palette>()
     private val dao = appDatabase.paletteDao()
     private val prefs = appContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
@@ -82,10 +95,16 @@ class PaletteService @Inject constructor(
             updatedAt = now
         )
         val hash = paletteHash(p)
-        val existing = palettes.value.firstOrNull { paletteHash(it) == hash }
-        if (existing != null) return existing
+        synchronized(unshown) {
+            val shown = palettes.value
+            unshown.removeAll { pending -> shown.any { it.id == pending.id } }
+            val existing = shown.firstOrNull { paletteHash(it) == hash }
+                ?: unshown.firstOrNull { paletteHash(it) == hash }
+            if (existing != null) return existing
+            unshown += p
+        }
 
-        scope.launch { dao.upsert(p.toEntity()) }
+        write { dao.upsert(p.toEntity()) }
 
         analyticsTracker.logPaletteCreated(p, creationSource)
         if (!firstPaletteLogged) {
@@ -111,27 +130,35 @@ class PaletteService @Inject constructor(
             note = note ?: current.note,
             updatedAt = System.currentTimeMillis()
         )
-        scope.launch { dao.upsert(updated.toEntity()) }
+        write { dao.upsert(updated.toEntity()) }
         analyticsTracker.logPaletteUpdated(updated)
     }
 
     fun toggleSaved(palette: Palette, isCurrentlySaved: Boolean) {
         val targetHash = paletteHash(palette)
         if (isCurrentlySaved) {
+            // Also a palette that create() made a moment ago and that does not show yet.
             val existing = palettes.value.firstOrNull { paletteHash(it) == targetHash }
-            existing?.let { scope.launch { dao.deletePaletteById(it.id) } }
+                ?: synchronized(unshown) { unshown.firstOrNull { paletteHash(it) == targetHash } }
+            existing?.let { forget(it.id); write { dao.deletePaletteById(it.id) } }
         } else {
-            scope.launch { dao.upsert(palette.toEntity()) }
+            write { dao.upsert(palette.toEntity()) }
         }
     }
 
     fun delete(id: String) {
-        scope.launch { dao.deletePaletteById(id) }
+        forget(id)
+        write { dao.deletePaletteById(id) }
         analyticsTracker.logPaletteDeleted(id)
     }
 
     fun clear() {
-        scope.launch { dao.clearPalettes() }
+        synchronized(unshown) { unshown.clear() }
+        write { dao.clearPalettes() }
+    }
+
+    private fun forget(id: String) {
+        synchronized(unshown) { unshown.removeAll { it.id == id } }
     }
 
     fun addColorToDraftPalette(

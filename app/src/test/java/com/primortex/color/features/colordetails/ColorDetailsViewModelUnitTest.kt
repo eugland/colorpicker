@@ -186,6 +186,32 @@ class ColorDetailsViewModelUnitTest {
     }
 
     @Test
+    fun aQuickSecondTap_removesTheColorAgain_insteadOfSavingTwice() {
+        val vm = viewModel(argb = red, name = null)
+        collectEffects(vm)
+
+        // Two taps before the first write reaches the database.
+        vm.onAction(ColorDetailsUiAction.ToggleSavedClicked)
+        assertTrue("the heart changes at once", vm.uiState.value.isSaved)
+        vm.onAction(ColorDetailsUiAction.ToggleSavedClicked)
+        assertFalse(vm.uiState.value.isSaved)
+
+        // A later write: when it shows, the two writes before it have landed.
+        picks.addSaved(PickedColor(blue, "Blue"))
+        waitUntil { picks.saved.value.any { it.argb == blue } }
+        waitUntil { effects.size == 2 }
+        assertTrue(picks.saved.value.none { it.argb == red })
+        assertFalse(vm.uiState.value.isSaved)
+        assertEquals(
+            listOf(
+                ColorDetailsEffect.ShowMessage(context.getString(R.string.saved_to_my_colors)),
+                ColorDetailsEffect.ShowMessage(context.getString(R.string.removed_from_my_colors))
+            ),
+            effects.toList()
+        )
+    }
+
+    @Test
     fun aColorSavedElsewhere_showsAsSaved_andRemovedElsewhere_asNotSaved() {
         val vm = viewModel(argb = red, name = null)
 

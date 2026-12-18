@@ -100,6 +100,24 @@ class RecentPicksServiceLimitsUnitTest {
         assertEquals(2, events.count { it.startsWith("picked") })
     }
 
+    @Test
+    fun anUnsaveThenASave_ofTheSameColor_endsSaved_everyTime() {
+        val service = newService()
+        repeat(30) { round ->
+            val c = color(round + 1)
+            service.addSaved(c)
+            waitUntil { service.saved.value.any { it.argb == c.argb } }
+
+            service.removeSaved(c.argb)
+            service.addSaved(c)
+            // A later write: when it shows, the two before it have landed.
+            val marker = color(1000 + round)
+            service.addSaved(marker)
+            waitUntil { service.saved.value.any { it.argb == marker.argb } }
+            assertTrue("round $round: the saved color was lost", service.saved.value.any { it.argb == c.argb })
+        }
+    }
+
     private fun color(i: Int) = PickedColor(argb = 0xFF000000.toInt() or i, name = "C$i")
 
     private fun newService() = RecentPicksService(

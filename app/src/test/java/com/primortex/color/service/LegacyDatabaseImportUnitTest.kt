@@ -129,6 +129,47 @@ class LegacyDatabaseImportUnitTest {
     }
 
     @Test
+    fun anOldFileWithoutTheHistoryTable_stillGivesItsSavedColors() {
+        // The first table is missing: the second must still be copied.
+        SQLiteDatabase.openOrCreateDatabase(
+            context.getDatabasePath("recent_picks.db").apply { parentFile?.mkdirs() }, null
+        ).use {
+            it.execSQL(SAVED_TABLE)
+            it.execSQL("INSERT INTO saved_pick VALUES (-65536, 'Red', 30)")
+        }
+
+        withDatabase(open()) { db ->
+            assertEquals(listOf(listOf("-65536")), rows(db, "SELECT argb FROM saved_pick"))
+        }
+    }
+
+    @Test
+    fun aRowThatDoesNotFit_isSkippedAndLogged_andTheRowsAfterItAreCopied() {
+        // An old file where a name is missing: the new table does not allow that.
+        SQLiteDatabase.openOrCreateDatabase(
+            context.getDatabasePath("recent_picks.db").apply { parentFile?.mkdirs() }, null
+        ).use {
+            it.execSQL("CREATE TABLE recent_pick_history (argb INTEGER NOT NULL PRIMARY KEY, name TEXT, updatedAt INTEGER NOT NULL)")
+            it.execSQL("INSERT INTO recent_pick_history VALUES (1, 'One', 10)")
+            it.execSQL("INSERT INTO recent_pick_history VALUES (2, NULL, 20)")
+            it.execSQL("INSERT INTO recent_pick_history VALUES (3, 'Three', 30)")
+            it.execSQL(SAVED_TABLE)
+            it.execSQL("INSERT INTO saved_pick VALUES (-65536, 'Red', 40)")
+        }
+        ShadowLog.clear()
+
+        withDatabase(open()) { db ->
+            assertEquals(
+                listOf(listOf("1", "One"), listOf("3", "Three")),
+                rows(db, "SELECT argb, name FROM recent_pick_history ORDER BY argb")
+            )
+            assertEquals(listOf(listOf("-65536")), rows(db, "SELECT argb FROM saved_pick"))
+        }
+        val warnings = ShadowLog.getLogsForTag("LegacyDatabaseImport").map { it.msg }
+        assertEquals(listOf("Skipped 1 of 3 rows of recent_pick_history in recent_picks.db"), warnings)
+    }
+
+    @Test
     fun theOldFiles_stayWhereTheyAre() {
         writeLegacyPalettes()
         writeLegacyPicks()

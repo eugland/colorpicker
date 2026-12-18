@@ -18,6 +18,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import java.util.concurrent.atomic.AtomicLong
 
 @Singleton
@@ -37,6 +39,14 @@ class RecentPicksService @Inject constructor(
     private val appContext = context.applicationContext
     // One write at a time, in call order: two quick picks must not swap places in the history.
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO.limitedParallelism(1))
+
+    // One write at a time, from start to end. Every Room call suspends, and without the lock the
+    // next write could run in the middle of this one (an unsave reads, then deletes).
+    private val writeLock = Mutex()
+
+    private fun write(block: suspend () -> Unit) {
+        scope.launch { writeLock.withLock { block() } }
+    }
     private val dao = appDatabase.recentPicksDao()
     private val prefs = appContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
     private val timestampCounter = AtomicLong(System.currentTimeMillis())
@@ -65,7 +75,7 @@ class RecentPicksService @Inject constructor(
             firstPickLogged = true
             prefs.edit().putBoolean(PREF_KEY_FIRST_PICK_LOGGED, true).apply()
         }
-        scope.launch {
+        write {
             dao.upsertHistory(
                 RecentPickHistoryEntity(argb = pick.argb, name = pick.name, updatedAt = nextTimestamp())
             )
@@ -75,16 +85,16 @@ class RecentPicksService @Inject constructor(
 
     fun clear() {
         analyticsTracker.logRecentsCleared()
-        scope.launch { dao.clearHistory() }
+        write { dao.clearHistory() }
     }
 
     fun clearSaved() {
         analyticsTracker.logSavedCleared()
-        scope.launch { dao.clearSaved() }
+        write { dao.clearSaved() }
     }
 
     fun addSaved(pick: PickedColor) {
-        scope.launch {
+        write {
             dao.upsertSaved(
                 SavedPickEntity(argb = pick.argb, name = pick.name, updatedAt = nextTimestamp())
             )
@@ -99,7 +109,7 @@ class RecentPicksService @Inject constructor(
     }
 
     fun removeSaved(argb: Int) {
-        scope.launch {
+        write {
             val removed = dao.getSavedByArgb(argb)?.toPickedColor()
             dao.deleteSavedByArgb(argb)
             removed?.let { analyticsTracker.logColorSaved(it, action = "removed") }
@@ -107,7 +117,7 @@ class RecentPicksService @Inject constructor(
     }
 
     fun toggleSaved(pick: PickedColor, isCurrentlySaved: Boolean) {
-        scope.launch {
+        write {
             if (isCurrentlySaved) {
                 dao.deleteSavedByArgb(pick.argb)
                 analyticsTracker.logColorSaved(pick, action = "removed")

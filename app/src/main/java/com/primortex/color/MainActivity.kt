@@ -121,7 +121,10 @@ class MainActivity : ComponentActivity() {
                         settingsService = settingsService,
                         launchRequest = pendingLaunchRequest,
                         onLaunchRequestHandled = { launchRequest.value = null },
-                        onLanguageChanged = ::recreate,
+                        // From Android 13 the system rebuilds the activity for the new language.
+                        onLanguageChanged = {
+                            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) recreate()
+                        },
                         onBarIconStyle = { dark ->
                             darkBarIcons = dark
                             applyBarIconStyle()

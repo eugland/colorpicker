@@ -190,6 +190,57 @@ class PaletteServiceRulesUnitTest {
         )
     }
 
+    @Test
+    fun create_twiceQuickly_withTheSameColors_makesOnePalette() {
+        // The second call comes before the first write shows in `palettes`.
+        val first = service.create(name = "A", colors = listOf(color(1), color(2)))
+        val second = service.create(name = "B", colors = listOf(color(2), color(1)))
+        assertEquals(first.id, second.id)
+
+        // A later palette: when it shows, the writes before it have landed.
+        val later = service.create(name = "Later", colors = listOf(color(9)))
+        waitUntil { service.palettes.value.any { it.id == later.id } }
+        assertEquals(listOf(first.id, later.id).sorted(), service.palettes.value.map { it.id }.sorted())
+        assertEquals(listOf("created:unknown", "first_palette", "created:unknown"), events.toList())
+    }
+
+    @Test
+    fun aPaletteDeletedBeforeItShows_canBeMadeAgain() {
+        val first = service.create(name = "A", colors = listOf(color(1)))
+        service.delete(first.id)
+        val again = service.create(name = "A", colors = listOf(color(1)))
+
+        assertTrue(again.id != first.id)
+        waitUntil { service.palettes.value.map { it.id } == listOf(again.id) }
+    }
+
+    @Test
+    fun unsavingAPaletteRightAfterItWasMade_removesIt() {
+        // The unsave comes before the new palette shows in `palettes`.
+        val made = service.create(name = "A", colors = listOf(color(1), color(2)))
+        service.toggleSaved(made, isCurrentlySaved = true)
+
+        val later = service.create(name = "Later", colors = listOf(color(9)))
+        waitUntil { service.palettes.value.any { it.id == later.id } }
+        assertEquals(listOf(later.id), service.palettes.value.map { it.id })
+    }
+
+    @Test
+    fun anUpdateThenADelete_endsDeleted_everyTime() {
+        repeat(30) { round ->
+            val p = service.create(name = "P$round", colors = listOf(color(round + 1)))
+            waitUntil { service.palettes.value.any { it.id == p.id } }
+
+            service.update(p.id, name = "Renamed")
+            service.delete(p.id)
+            // A later write: when it shows, the update and the delete have landed.
+            val marker = service.create(name = "M$round", colors = listOf(color(1000 + round)))
+            waitUntil { service.palettes.value.any { it.id == marker.id } }
+            assertTrue("round $round: the deleted palette came back", service.palettes.value.none { it.id == p.id })
+            service.delete(marker.id)
+        }
+    }
+
     private fun color(i: Int) = PickedColor(argb = 0xFF000000.toInt() or i, name = "C$i")
 
     private fun palette(id: String, name: String, colors: List<PickedColor>) =

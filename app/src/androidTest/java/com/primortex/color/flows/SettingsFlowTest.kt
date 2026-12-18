@@ -100,6 +100,34 @@ class SettingsFlowTest : FlowTestBase() {
         }
     }
 
+    @Test
+    fun aLanguageChange_rebuildsTheScreenOnce() {
+        // From Android 13 the system rebuilds the activity when the app's language changes.
+        assumeTrue("Android 13 or later", Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU)
+        assumeFalse("the phone is in Spanish", phoneLocales[0].language == "es")
+        val created = AtomicInteger()
+        val counter = ActivityLifecycleCallback { activity, stage ->
+            if (activity is MainActivity && stage == Stage.CREATED) created.incrementAndGet()
+        }
+        ActivityLifecycleMonitorRegistry.getInstance().addLifecycleCallback(counter)
+        try {
+            openSettings()
+            composeRule.onNodeWithText(string(R.string.language)).performClick()
+            waitForText(string(R.string.language_spanish))
+            composeRule.onNodeWithText(string(R.string.language_spanish)).performClick()
+
+            composeRule.waitUntil(TIMEOUT_MS) {
+                composeRule.activity.resources.configuration.locales[0].language == "es"
+            }
+            waitForText(spanishString(R.string.language_system_default))
+            // Long enough for a further rebuild to show.
+            Thread.sleep(1_500)
+            assertEquals(1, created.get())
+        } finally {
+            ActivityLifecycleMonitorRegistry.getInstance().removeLifecycleCallback(counter)
+        }
+    }
+
     private fun openSettings() {
         openPaletteTab()
         waitForTag(TestTags.SHELF_SETTINGS_BUTTON).performClick()

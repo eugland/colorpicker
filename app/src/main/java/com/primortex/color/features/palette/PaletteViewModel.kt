@@ -28,21 +28,31 @@ object ColorQueryResolver {
         val q = query.trim()
         if (q.isBlank()) return emptyList()
 
-        if (isHex(q)) {
-            val rgb = q.removePrefix("#").toLong(16).toInt() and 0x00FFFFFF
-            val argb = (0xFF shl 24) or rgb
-            val nearest = nearestName(argb)
-            Log.d("ColorSearch", "HEX pressed, top=${nearest} #${argb.toString(16)}")
-            return listOf(PickedColor(argb = argb, name = nearest))
-        }
+        val argb = parseCode(q) ?: return searchByName(q, limit)
+        val nearest = nearestName(argb)
+        Log.d("ColorSearch", "HEX pressed, top=${nearest} #${argb.toString(16)}")
+        val code = PickedColor(argb = argb, name = nearest)
 
-        return searchByName(q, limit)
+        // A word of the letters a to f, such as "decade", is also a name: names first.
+        if (!q.startsWith("#") && q.none { it.isDigit() } && limit > 1) {
+            return searchByName(q, limit - 1).take(limit - 1) + code
+        }
+        return listOf(code)
     }
 
-    private fun isHex(input: String): Boolean {
+    /**
+     * The opaque color of a code of 3, 6 or 8 hex digits, with or without "#", else null.
+     * 3 digits are doubled as in CSS (#abc is #aabbcc); 8 digits are #AARRGGBB, and the alpha
+     * is dropped.
+     */
+    private fun parseCode(input: String): Int? {
         val s = input.removePrefix("#")
-        return s.length in setOf(3, 6, 8) &&
-                s.all { it.isDigit() || it.lowercaseChar() in 'a'..'f' }
+        if (s.length !in setOf(3, 6, 8) || !s.all { it.isDigit() || it.lowercaseChar() in 'a'..'f' }) {
+            return null
+        }
+        val digits = if (s.length == 3) s.map { "$it$it" }.joinToString("") else s
+        val rgb = digits.toLong(16).toInt() and 0x00FFFFFF
+        return (0xFF shl 24) or rgb
     }
 }
 
