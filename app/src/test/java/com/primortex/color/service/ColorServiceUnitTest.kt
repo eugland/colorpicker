@@ -48,6 +48,7 @@ class ColorServiceUnitTest {
         val service = ColorService(
             listOf(ColorSeed(name = "OldColor", hex = "#112233"))
         )
+        assertEquals("#112233", service.hexFromName("OldColor"))
         assertEquals("OldColor", service.nameFromArgb(0xFF112233.toInt()))
 
         service.setColors(listOf(ColorSeed(name = "NewColor", hex = "#445566")))

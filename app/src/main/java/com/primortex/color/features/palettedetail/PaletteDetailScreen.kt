@@ -80,7 +80,6 @@ import com.primortex.color.i18n.stringResource
 import com.primortex.color.service.PaletteSelectionStore
 import com.primortex.color.service.PaletteService
 import com.primortex.color.service.argbToHex
-import com.primortex.color.service.argbToRgb
 import com.primortex.color.ui.LocalSnackbarController
 import com.primortex.color.ui.TestTags
 import com.primortex.color.ui.components.ColorBuddy
@@ -311,36 +310,15 @@ fun PaletteDetailScreen(
                         )
                     },
                     onCopyAll = {
-                        clipboard.setText(AnnotatedString(editableColors.joinToString(", ") {
-                            argbToHex(
-                                it.argb
-                            )
-                        }))
+                        clipboard.setText(AnnotatedString(PaletteExport.hexList(editableColors)))
                         snackbarController.showMessage(R.string.copied_all_hex)
                     },
                     onExportCss = {
-                        val css = buildString {
-                            appendLine(":root {")
-                            editableColors.forEachIndexed { index, color ->
-                                append("    --color-${index + 1}: ${argbToHex(color.argb)};")
-                                append('\n')
-                            }
-                            append("}")
-                        }
-                        clipboard.setText(AnnotatedString(css))
+                        clipboard.setText(AnnotatedString(PaletteExport.css(editableColors)))
                         snackbarController.showMessage(R.string.exported_css)
                     },
                     onExportCsv = {
-                        val csv = buildString {
-                            append("name,hex,r,g,b")
-                            editableColors.forEach { color ->
-                                val rgb = argbToRgb(color.argb)
-                                val name = color.name.replace("\"", "\"\"")
-                                append('\n')
-                                append("\"$name\",${argbToHex(color.argb)},${rgb.r},${rgb.g},${rgb.b}")
-                            }
-                        }
-                        clipboard.setText(AnnotatedString(csv))
+                        clipboard.setText(AnnotatedString(PaletteExport.csv(editableColors)))
                         snackbarController.showMessage(R.string.exported_csv)
                     },
                     onDelete = {

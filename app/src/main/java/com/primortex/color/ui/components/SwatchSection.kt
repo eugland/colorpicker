@@ -34,6 +34,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.platform.testTag
+import com.primortex.color.service.argbToHex
+import com.primortex.color.ui.TestTags
 import com.primortex.color.ui.theme.swatchMat
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
@@ -182,6 +185,7 @@ fun Swatch(
         modifier = Modifier
             .width(size)
             .clickable(onClick = onClick)
+            .testTag(TestTags.SWATCH_PREFIX + argbToHex(argb))
     ) {
         Box(
             modifier = Modifier

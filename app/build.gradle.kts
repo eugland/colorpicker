@@ -7,6 +7,7 @@ plugins {
 
     alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.google.services)
+    jacoco
 }
 
 android {
@@ -47,6 +48,14 @@ android {
             )
             signingConfig = signingConfigs.getByName("release")
         }
+        // Coverage of the unit tests: ./gradlew :app:createDebugUnitTestCoverageReport,
+        // then python scripts/test/coverage.py. See docs/test-plan.md.
+        debug {
+            enableUnitTestCoverage = true
+            // Coverage of the device tests only when asked (-PdeviceCoverage=true): it changes the
+            // debug APK, which the store screenshot scripts also use.
+            enableAndroidTestCoverage = findProperty("deviceCoverage") == "true"
+        }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -60,6 +69,8 @@ android {
     }
     testOptions {
         unitTests.isIncludeAndroidResources = true
+        // Device tests: no animations, so a screen is ready when Compose is idle.
+        animationsDisabled = true
     }
     androidResources {
         generateLocaleConfig = true
@@ -122,6 +133,15 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+}
+
+// Robolectric loads the app classes in its own class loader; without these settings JaCoCo
+// records almost nothing for tests that run with Robolectric.
+tasks.withType<Test>().configureEach {
+    extensions.configure<JacocoTaskExtension> {
+        isIncludeNoLocationClasses = true
+        excludes = listOf("jdk.internal.*")
+    }
 }
 
 kapt {

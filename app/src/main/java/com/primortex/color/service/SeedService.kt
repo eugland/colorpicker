@@ -15,8 +15,9 @@ class SeedService @Inject constructor(
     @ApplicationContext context: Context,
     private val colorService: ColorService,
     private val colorCatalogCoordinator: ColorCatalogCoordinator,
-    private val paletteService: PaletteService,
-    private val recentPicksService: RecentPicksService
+    // Internal, not private: the device tests reset the app's data through them.
+    internal val paletteService: PaletteService,
+    internal val recentPicksService: RecentPicksService
 ) {
     companion object {
         private const val PREFS_NAME = "seed_flags"

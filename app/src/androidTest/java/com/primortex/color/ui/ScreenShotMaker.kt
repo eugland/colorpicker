@@ -44,13 +44,36 @@ import com.primortex.color.service.Rgb
 import com.primortex.color.ui.theme.ColorTheme
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertTrue
+import org.junit.Assume.assumeTrue
 import org.junit.Rule
+import org.junit.rules.TestRule
+import org.junit.runners.model.Statement
 import java.io.File
 import java.io.FileOutputStream
 
+/**
+ * Saves screenshots of every screen in every language. This was the store screenshot tool before
+ * scripts/store/capture.py; it checks only that the files are written, so it is not a test of the
+ * app. It runs only when asked:
+ *   ./gradlew :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.storeScreenshots=true
+ */
 abstract class ScreenShotMakerBase {
     companion object {
         private const val LOG_TAG = "ScreenShotMaker"
+    }
+
+    // Before the activity starts: without the argument the screenshot tests are skipped.
+    @get:Rule(order = 0)
+    val onlyWhenAsked = TestRule { base, _ ->
+        object : Statement() {
+            override fun evaluate() {
+                assumeTrue(
+                    "Screenshot suite: pass storeScreenshots=true to run it",
+                    InstrumentationRegistry.getArguments().getString("storeScreenshots") == "true"
+                )
+                base.evaluate()
+            }
+        }
     }
 
     protected val localeEn = "en"
@@ -63,7 +86,7 @@ abstract class ScreenShotMakerBase {
         }
         .distinct()
 
-    @get:Rule
+    @get:Rule(order = 1)
     val composeRule = createAndroidComposeRule<MainActivity>()
     private var stageCounter: Int = 0
     private var activeLocaleTag: String = localeEn

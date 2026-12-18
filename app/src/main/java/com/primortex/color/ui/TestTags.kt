@@ -15,6 +15,9 @@ object TestTags {
 
     const val PALETTE_SAVED_CARD_PREFIX = "palette_saved_card_"
 
+    /** A color swatch, followed by its code, for example "swatch_#A9D6E5". */
+    const val SWATCH_PREFIX = "swatch_"
+
     const val PALETTE_DETAIL_COLOR_CARD_PREFIX = "palette_detail_color_card_"
     const val COLOR_DETAILS_SHOW_MORE_BUTTON = "color_details_show_more_button"
 }
